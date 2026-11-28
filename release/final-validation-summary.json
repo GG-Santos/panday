@@ -5,98 +5,98 @@
     {
       "skill": "panday-augment",
       "passed_strict_validation": true,
-      "archive_sha256": "5197bbe5eaeb864926deef0f27cee793ef9de9724738befac442e9b7a250070f",
-      "archive_bytes": 15361,
+      "archive_sha256": "c926727c99a361177634797a9728451f4da11e2a6bcf9539dbd6c58219d54b57",
+      "archive_bytes": 14551,
       "files": 17,
-      "unpacked_bytes": 25308
+      "unpacked_bytes": 23689
     },
     {
       "skill": "panday-card",
       "passed_strict_validation": true,
-      "archive_sha256": "3376f18efb5e39dcd97a750f8bea377443f476db2cc0648afd572b198f11bfba",
-      "archive_bytes": 16248,
+      "archive_sha256": "0f39677c2e9c0034d2d2e07f1aecf0664b5b67a4809702f9a446d67f1f324641",
+      "archive_bytes": 15853,
       "files": 17,
-      "unpacked_bytes": 28525
+      "unpacked_bytes": 27561
     },
     {
       "skill": "panday-connect",
       "passed_strict_validation": true,
-      "archive_sha256": "4d1b0ea87600c91d68e2daa724dec43fe456f675306b1b54a2ad9c4614f44ef1",
-      "archive_bytes": 12577,
+      "archive_sha256": "e6ba6e4034b894cd0109b3f7896579fd3335d9d7ff372dc3170876673a2ef73a",
+      "archive_bytes": 12450,
       "files": 16,
-      "unpacked_bytes": 20368
+      "unpacked_bytes": 20358
     },
     {
       "skill": "panday-create",
       "passed_strict_validation": true,
-      "archive_sha256": "afdced7d59485abcde32aa6e9dd1b4c01f68e9d7d3d593763e3d2defde134e4f",
-      "archive_bytes": 22010,
+      "archive_sha256": "ca077aecdac57b800c2d867123e521144b32963b91dbe3ddfd953ab1db48d22f",
+      "archive_bytes": 21042,
       "files": 16,
-      "unpacked_bytes": 50378
+      "unpacked_bytes": 47774
     },
     {
       "skill": "panday-discover",
       "passed_strict_validation": true,
-      "archive_sha256": "714c117056906a47687c61fcbd23b7b940dbd061f262015626440250cf064e42",
-      "archive_bytes": 50371,
+      "archive_sha256": "f0d5da0a32f1ea14a2b3cc8229a1a43f455b2ce27cd315193c0f698161ac5219",
+      "archive_bytes": 50228,
       "files": 32,
-      "unpacked_bytes": 107193
+      "unpacked_bytes": 107103
     },
     {
       "skill": "panday-evaluate",
       "passed_strict_validation": true,
-      "archive_sha256": "990460a38319afe63edc2892e5e2e66cf514455cd3cc89699f1751d5e25ea086",
-      "archive_bytes": 19975,
+      "archive_sha256": "4ea02eae341e79a4c26cfc7817a7a208ba9cda380685ab8925ee2def8dfc9db1",
+      "archive_bytes": 19972,
       "files": 18,
-      "unpacked_bytes": 36601
+      "unpacked_bytes": 36617
     },
     {
       "skill": "panday-fix",
       "passed_strict_validation": true,
-      "archive_sha256": "f51b6434976ba95c210346560d25d426c49398f7c6384618d863fbaa91a1c87d",
-      "archive_bytes": 14083,
+      "archive_sha256": "5b74af1458914bd4cf3d8221563297719ad4bf8cee5aee5ffc6d481f2d59ad1b",
+      "archive_bytes": 13755,
       "files": 15,
-      "unpacked_bytes": 24439
+      "unpacked_bytes": 24000
     },
     {
       "skill": "panday-inspect",
       "passed_strict_validation": true,
-      "archive_sha256": "95327572e271580339eddbe16415c81313760f82ae04b2b73313c340a43d57c6",
-      "archive_bytes": 16849,
+      "archive_sha256": "841e0ca777f36a5ca9ce41928ce05d6d398ad4633a559f456af6f199b9453e16",
+      "archive_bytes": 16246,
       "files": 17,
-      "unpacked_bytes": 28096
+      "unpacked_bytes": 27536
     },
     {
       "skill": "panday-install",
       "passed_strict_validation": true,
-      "archive_sha256": "ad74fdcca266aa7791295ed64520757752571f23fe926d31a32a51aab78ea16e",
-      "archive_bytes": 17978,
+      "archive_sha256": "0cbeba5df6b65df814914d0588d2cd869d9cd86c7e1a383dfc1eb6f748bfe389",
+      "archive_bytes": 18396,
       "files": 26,
-      "unpacked_bytes": 27892
+      "unpacked_bytes": 28435
     },
     {
       "skill": "panday-migrate",
       "passed_strict_validation": true,
-      "archive_sha256": "4896252aeff2d2bb58515e6fe6f5c6c6677b4e7993255caaf985eb922e4f2dbb",
-      "archive_bytes": 18997,
+      "archive_sha256": "abcc47ddcc24b53722193ec5e93aeacaaf0b68f35ac45e2d3785d2bfc319c974",
+      "archive_bytes": 16946,
       "files": 20,
-      "unpacked_bytes": 35939
+      "unpacked_bytes": 29718
     },
     {
       "skill": "panday-optimize",
       "passed_strict_validation": true,
-      "archive_sha256": "aae05f7bc80de969fcf0f6f95b3cdc66b22cbbbb0d79238e5a1a053aafdabbed",
-      "archive_bytes": 16342,
+      "archive_sha256": "370f915fde4ce612f54d88ce47b1c4ebf069d58ebe0daac3cc39741115eeeffa",
+      "archive_bytes": 15496,
       "files": 17,
-      "unpacked_bytes": 28595
+      "unpacked_bytes": 26962
     },
     {
       "skill": "panday-synthesize",
       "passed_strict_validation": true,
-      "archive_sha256": "5cd7c8cda3fab5e19183da45bde685934880fce042cf03c99be4373aa89671ab",
-      "archive_bytes": 15998,
+      "archive_sha256": "cafde11919f8d109b4624b1cd0a5ce3c467966870f39792f969c81f809e513e8",
+      "archive_bytes": 13662,
       "files": 16,
-      "unpacked_bytes": 26644
+      "unpacked_bytes": 21963
     }
   ]
 }
