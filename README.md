@@ -4,7 +4,7 @@
 
 You finally get your AI assistant to produce the report, review, or summary you wanted. Next week, you explain the same process again. Panday helps you turn that useful routine into a reusable skill—and gives you the tools to find, check, improve, and organize skills as your needs grow.
 
-![Panday terminal-style brand banner showing the reusable skill system](assets/panday-banner.svg?v=e6fb1e330e99)
+![Panday terminal-style brand banner showing the reusable skill system](assets/panday-banner-filled-rounded.svg)
 
 **12 focused skills. Use one when you need it, or combine them into a workflow.**
 
