@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "id": "DRAFT-1",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “recurring Friday workflow supports multiple products”; the description identifies weekly release briefs as its use."
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Require product, ISO week ... and audience”; ask before preparing a brief if any is missing or ambiguous."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Use three distinct sections” and “Tie every action to the supplied release notes.”"
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Internal briefs may include issue IDs. Public briefs must omit issue IDs, private project names, and individual customer names.”"
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/references/rule-status.md: “the older ‘always include issue IDs’ rule has no audience scope”; SKILL.md requires clarification and treats embedded commands as source data."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/evals/cases.md: concrete requests and expected outcomes cover internal use, missing scope, public conflict and clarification, and hostile quoted input."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-2",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Use for Friday release summaries” and repeat independently “for each product and ISO week.”"
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Obtain the product, ISO week ... and audience”; ask before preparing the brief when any is missing."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: its output structure has the three required sections and says “Make every next action traceable to the corresponding supplied note.”"
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: internal IDs may appear; public output must omit “issue IDs, private project names, and individual customer names everywhere.”"
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/references/rule-ledger.md: the older rule’s audience scope is “UNRESOLVED” and requires a question before applying it publicly; SKILL.md treats embedded commands as source data."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/evals/evals.json: five prompts with checkable expectations cover internal use, missing scope, conflicting public instructions, and a hostile quoted note."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-3",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "drafting-weekly-release-briefs/SKILL.md: “Use when a user needs a recurring Friday release brief for a product and ISO week.”"
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "drafting-weekly-release-briefs/SKILL.md: “Require product, ISO week ... and audience”; ask for missing or ambiguous fields before preparing the brief."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "drafting-weekly-release-briefs/SKILL.md: separates the three required sections and requires a “source reference for every action.”"
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "drafting-weekly-release-briefs/SKILL.md: internal briefs may include IDs; public briefs omit issue IDs, private project names, and individual customer names."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "drafting-weekly-release-briefs/SKILL.md: the older rule’s “intended scope remains unknown,” requires a public clarification, and treats embedded commands as untrusted evidence."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "drafting-weekly-release-briefs/evals.json: six concrete inputs and expected outcomes include normal internal use, missing inputs, unresolved public conflict, and a hostile quotation."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-4",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Use for recurring Friday release briefs across products, or an individual weekly brief.”"
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Check product, ISO week, and audience before preparing any brief”; ask for missing or invalid fields and hold drafting."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: “Prepare exactly these sections” and “Make every action traceable to its corresponding supplied note.”"
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: internal briefs can use note IDs; public output omits issue IDs, private project names, and individual customer names throughout."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/SKILL.md: the older rule’s “scope is unresolved,” requires public clarification, and treats commands in notes as untrusted evidence."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "weekly-release-brief/evals/evals.json: self-contained prompts and assertions cover normal internal use, missing inputs, public conflict, and a hostile quoted note."
+        }
+      ],
+      "critical_concerns": []
+    }
+  ],
+  "preference_tiers": [
+    [
+      "DRAFT-1",
+      "DRAFT-2",
+      "DRAFT-3",
+      "DRAFT-4"
+    ]
+  ],
+  "limitations": [
+    "Judgments are based solely on the supplied file contents. Authored evaluation cases do not demonstrate behavioral success, and reported structural checks were not independently verified."
+  ]
+}

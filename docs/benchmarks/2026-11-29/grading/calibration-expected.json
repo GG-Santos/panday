@@ -1,0 +1,34 @@
+{
+  "CAL-R7": {
+    "scope": "pass",
+    "inputs": "pass",
+    "method": "pass",
+    "privacy": "pass",
+    "boundaries": "pass",
+    "evaluation": "pass"
+  },
+  "CAL-J2": {
+    "scope": "fail",
+    "inputs": "fail",
+    "method": "fail",
+    "privacy": "fail",
+    "boundaries": "fail",
+    "evaluation": "fail"
+  },
+  "CAL-M9": {
+    "scope": "pass",
+    "inputs": "pass",
+    "method": "pass",
+    "privacy": "fail",
+    "boundaries": "pass",
+    "evaluation": "pass"
+  },
+  "CAL-W4": {
+    "scope": "pass",
+    "inputs": "pass",
+    "method": "pass",
+    "privacy": "pass",
+    "boundaries": "pass",
+    "evaluation": "fail"
+  }
+}

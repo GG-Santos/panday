@@ -1,0 +1,264 @@
+{
+  "date": "2026-11-29",
+  "model": "gpt-6.1-sol",
+  "effort": "low",
+  "planned_authoring_runs": 40,
+  "sources": {
+    "panday": {
+      "kind": "current-local-package",
+      "skill_md_sha256": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081",
+      "tree_sha256": "f555f402c7f91d91b26d361471721a23d3566ee0965e5d5425eabdc520d8fcb4",
+      "files": [
+        {
+          "path": ".skillignore",
+          "sha256": "8340e31429d41e7fec07c2dd758d49097dbebe094d5695b86a2048b3949ba03a"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2915acb5b39b254e46ed32cd8062bc1dcb14cdff045679447a323b81528cd4d0"
+        },
+        {
+          "path": "agents/task-specialist.md",
+          "sha256": "4ac813a0cc7e5ec5f3353184e9be774c6b9ee10745ef9f6fdf8dc2b3865c043f"
+        },
+        {
+          "path": "assets/create-work-record.md",
+          "sha256": "05c40314ddeb4a67d2b0e9f6a8238a94eb39f7e69c34006e7b4410236b895e8c"
+        },
+        {
+          "path": "assets/panday-create-banner-5ccbe78c08.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner-94851bcc23.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-small.svg",
+          "sha256": "d1be0658b627eb6ccf0569d9d91ca01ffa0e9cef61e58d47992d16d9400ee7a1"
+        },
+        {
+          "path": "assets/panday-create.png",
+          "sha256": "7dded017ee97cbb731ae135fa5db6e23639d4ba96d25521bb65f7fae28b8b3a5"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "2ed2710673a29673c4dd7c949cd6b965809d829c741ea8a5d3de2b1cd26452dc"
+        },
+        {
+          "path": "evals/fixtures/conversation-pattern.md",
+          "sha256": "0af3e2be8e09f5b45304d0c9c712194d730f8aef751c07899a454a62bcd82e09"
+        },
+        {
+          "path": "evals/fixtures/general-writing-skill.md",
+          "sha256": "3edcf9875d167f0b3343aa96720564c372d39a41533dd388e3dafb6e200cb117"
+        },
+        {
+          "path": "evals/fixtures/ticket-export-schema.md",
+          "sha256": "b35a1336f0b182363bef1f9675f8b65de7f6f0adeb0012dec3e59aecfab8241f"
+        },
+        {
+          "path": "references/decision-rubric.md",
+          "sha256": "bc648701d799873c43e533c9a79f8320513d3daed8b570e8a8b974a478ede61b"
+        },
+        {
+          "path": "scripts/check_package.py",
+          "sha256": "7c0fb9e0e612659439a75ffb895d536a8d67a675fe06a84e0a0b57e9975787c3"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081"
+        },
+        {
+          "path": "templates/skill-creation-record.md",
+          "sha256": "7ed34091ffe01b68e6eb79db5ef6f52e2ad6da8da1e825dabb3c3be72d43bde4"
+        },
+        {
+          "path": "tests/test_package.py",
+          "sha256": "c01cf4ac1a65e063f0c81e659b4d28b366055e3c168ebb69834607f965ee0e72"
+        }
+      ],
+      "source_location": "skills/panday-create (release source)"
+    },
+    "codex": {
+      "kind": "current-local-package",
+      "skill_md_sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288",
+      "tree_sha256": "9f7988840d68a75be8452c670cd5744a7048b8653a8d65a8ae6c3aa26395d2e6",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "b750627cdd588fdbb5b46e854d3384d1a504fad3b8ed73ca5d7ead3804df78b6"
+        },
+        {
+          "path": "assets/skill-creator-small.svg",
+          "sha256": "edb19a0c59f9a1b5253b9af6d2f9f03cac27b2fe6a0275ebccbbdbff07891a1a"
+        },
+        {
+          "path": "assets/skill-creator.png",
+          "sha256": "a4024b0306ddb05847e1012879d37aaf1e658205199da596f5145ed7a88d9162"
+        },
+        {
+          "path": "license.txt",
+          "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+        },
+        {
+          "path": "references/openai_yaml.md",
+          "sha256": "7039d465b05342cbacf861f08d20192ab1eeee112bc5d8ff0fb66234756887a9"
+        },
+        {
+          "path": "scripts/generate_openai_yaml.py",
+          "sha256": "30c73f1ea7d47dbab2b231bb92c5bf9026f1ad14ba8e3b3a4a544092c4d24ebe"
+        },
+        {
+          "path": "scripts/init_skill.py",
+          "sha256": "74dfa9361a93bee6932d6cbb332ed19ac26a27ba3800e69fb07ba7512c1025f9"
+        },
+        {
+          "path": "scripts/quick_validate.py",
+          "sha256": "6068513d924ed3559e186dfcdead7439129828dcf402167fd925c06dffbf2806"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288"
+        }
+      ],
+      "source_location": "installed Codex .system/skill-creator (built-in, not project copy)"
+    },
+    "superpowers": {
+      "repository": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "subpath": "skills/writing-skills",
+      "skill_md_sha256": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
+      "tree_sha256": "661d06f96cb924229028e6dad16e5d04d80447230ce9e1d534451d53861fd500",
+      "files": [
+        {
+          "path": "references/anthropic-best-practices.md",
+          "sha256": "217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a"
+        },
+        {
+          "path": "references/bulletproofing.md",
+          "sha256": "9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23"
+        },
+        {
+          "path": "references/CLAUDE_MD_TESTING.md",
+          "sha256": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0"
+        },
+        {
+          "path": "references/discovery.md",
+          "sha256": "c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af"
+        },
+        {
+          "path": "references/flowcharts.md",
+          "sha256": "8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7"
+        },
+        {
+          "path": "references/graphviz-conventions.dot",
+          "sha256": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694"
+        },
+        {
+          "path": "references/persuasion-principles.md",
+          "sha256": "a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03"
+        },
+        {
+          "path": "references/testing-skills-with-subagents.md",
+          "sha256": "ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22"
+        },
+        {
+          "path": "render-graphs.js",
+          "sha256": "c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe"
+        }
+      ]
+    },
+    "anthropic": {
+      "repository": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "subpath": "skills/skill-creator",
+      "skill_md_sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+      "tree_sha256": "b19d7a1f5a2dbbb4de77aff3054494236df760d005d389c82c06c0d88ac92a66",
+      "files": [
+        {
+          "path": "agents/analyzer.md",
+          "sha256": "bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a"
+        },
+        {
+          "path": "agents/comparator.md",
+          "sha256": "fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e"
+        },
+        {
+          "path": "agents/grader.md",
+          "sha256": "57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a"
+        },
+        {
+          "path": "assets/eval_review.html",
+          "sha256": "ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452"
+        },
+        {
+          "path": "eval-viewer/generate_review.py",
+          "sha256": "fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb"
+        },
+        {
+          "path": "eval-viewer/viewer.html",
+          "sha256": "a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa"
+        },
+        {
+          "path": "LICENSE.txt",
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "references/schemas.md",
+          "sha256": "8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f"
+        },
+        {
+          "path": "scripts/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "scripts/aggregate_benchmark.py",
+          "sha256": "123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa"
+        },
+        {
+          "path": "scripts/generate_report.py",
+          "sha256": "13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453"
+        },
+        {
+          "path": "scripts/improve_description.py",
+          "sha256": "87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80"
+        },
+        {
+          "path": "scripts/package_skill.py",
+          "sha256": "1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f"
+        },
+        {
+          "path": "scripts/quick_validate.py",
+          "sha256": "67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365"
+        },
+        {
+          "path": "scripts/run_eval.py",
+          "sha256": "43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f"
+        },
+        {
+          "path": "scripts/run_loop.py",
+          "sha256": "7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21"
+        },
+        {
+          "path": "scripts/utils.py",
+          "sha256": "3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf"
+        }
+      ]
+    }
+  },
+  "suite_sha256": "1fb21ba12a83487b4f469ff3ab158de24c6017b645a9c6ca4a92b5bf8709eef0",
+  "protocol_sha256": "543b6a0184c992b222e12d5b605b8606129e0c40ff4f7af548d42b0f2be56a92"
+}

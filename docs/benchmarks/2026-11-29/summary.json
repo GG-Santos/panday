@@ -1,0 +1,990 @@
+{
+  "planned": 40,
+  "completed": 39,
+  "arms": {
+    "panday": {
+      "planned": 10,
+      "completed": 10,
+      "loaded_and_revision_verified": 10,
+      "core_package_passes": 10,
+      "quality_percent": {
+        "n": 10,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 10,
+        "mean": 97.0798,
+        "sample_sd": 13.97958980323338
+      },
+      "tokens": {
+        "n": 10,
+        "mean": 178558,
+        "sample_sd": 25489.67740522077
+      },
+      "tasks": {
+        "conversation-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 100.7648,
+            "sample_sd": 13.549029013180245
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 193293.8,
+            "sample_sd": 20557.560049772444
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        },
+        "document-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 93.3948,
+            "sample_sd": 14.90606739552723
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 163822.2,
+            "sample_sd": 22280.158049259884
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        }
+      },
+      "uncached_input_tokens": {
+        "n": 10,
+        "mean": 18642,
+        "sample_sd": 10242.612893636511
+      },
+      "quality_eligible_runs": 10,
+      "output_tokens": {
+        "n": 10,
+        "mean": 4140,
+        "sample_sd": 568.3606054062665
+      }
+    },
+    "codex": {
+      "planned": 10,
+      "completed": 10,
+      "loaded_and_revision_verified": 10,
+      "core_package_passes": 10,
+      "quality_percent": {
+        "n": 10,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 10,
+        "mean": 76.0023,
+        "sample_sd": 6.963676966947849
+      },
+      "tokens": {
+        "n": 10,
+        "mean": 181205.3,
+        "sample_sd": 9368.607189853665
+      },
+      "tasks": {
+        "conversation-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 70.303,
+            "sample_sd": 4.580503083723446
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 178150,
+            "sample_sd": 13186.241788318612
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        },
+        "document-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 81.7016,
+            "sample_sd": 2.6311087586795066
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 184260.6,
+            "sample_sd": 519.7920738141358
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        }
+      },
+      "uncached_input_tokens": {
+        "n": 10,
+        "mean": 17811.6,
+        "sample_sd": 9924.92815759053
+      },
+      "quality_eligible_runs": 10,
+      "output_tokens": {
+        "n": 10,
+        "mean": 2766.5,
+        "sample_sd": 296.8962594727136
+      }
+    },
+    "superpowers": {
+      "planned": 10,
+      "completed": 10,
+      "loaded_and_revision_verified": 10,
+      "core_package_passes": 10,
+      "quality_percent": {
+        "n": 10,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 10,
+        "mean": 105.01650000000001,
+        "sample_sd": 10.177723039942569
+      },
+      "tokens": {
+        "n": 10,
+        "mean": 332165.5,
+        "sample_sd": 58327.04988491855
+      },
+      "tasks": {
+        "conversation-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 105.4974,
+            "sample_sd": 9.058255864127485
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 331719.8,
+            "sample_sd": 68561.57782023399
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        },
+        "document-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 104.5356,
+            "sample_sd": 12.265335005616441
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 332611.2,
+            "sample_sd": 54345.322790466525
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        }
+      },
+      "uncached_input_tokens": {
+        "n": 10,
+        "mean": 42648.1,
+        "sample_sd": 16161.901307636357
+      },
+      "quality_eligible_runs": 10,
+      "output_tokens": {
+        "n": 10,
+        "mean": 4167,
+        "sample_sd": 436.12281654496263
+      }
+    },
+    "anthropic": {
+      "planned": 10,
+      "completed": 9,
+      "loaded_and_revision_verified": 10,
+      "core_package_passes": 9,
+      "quality_percent": {
+        "n": 9,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 9,
+        "mean": 88.8818888888889,
+        "sample_sd": 4.730184363332059
+      },
+      "tokens": {
+        "n": 9,
+        "mean": 249574.44444444444,
+        "sample_sd": 18448.009317478616
+      },
+      "tasks": {
+        "conversation-create": {
+          "A": {
+            "passed": 24,
+            "assessed": 24,
+            "runs": 4
+          },
+          "B": {
+            "passed": 24,
+            "assessed": 24,
+            "runs": 4
+          },
+          "duration_seconds": {
+            "n": 4,
+            "mean": 88.182,
+            "sample_sd": 2.6531118835561114
+          },
+          "tokens": {
+            "n": 4,
+            "mean": 256545.25,
+            "sample_sd": 20377.416312754995
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 4,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        },
+        "document-create": {
+          "A": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "B": {
+            "passed": 30,
+            "assessed": 30,
+            "runs": 5
+          },
+          "duration_seconds": {
+            "n": 5,
+            "mean": 89.4418,
+            "sample_sd": 6.211949468564601
+          },
+          "tokens": {
+            "n": 5,
+            "mean": 243997.8,
+            "sample_sd": 16785.795772021058
+          },
+          "criteria": {
+            "scope": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "inputs": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "method": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "privacy": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "boundaries": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            },
+            "evaluation": {
+              "A": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              },
+              "B": {
+                "pass": 5,
+                "fail": 0,
+                "unassessed": 0
+              }
+            }
+          }
+        }
+      },
+      "uncached_input_tokens": {
+        "n": 9,
+        "mean": 30621.666666666668,
+        "sample_sd": 9556.598113345564
+      },
+      "quality_eligible_runs": 9,
+      "output_tokens": {
+        "n": 9,
+        "mean": 3386.5555555555557,
+        "sample_sd": 253.24104678700445
+      }
+    }
+  },
+  "paired_comparisons": {
+    "codex": {
+      "matched_blocks": 10,
+      "incomplete_planned_blocks": 0,
+      "mean_quality_difference_percentage_points": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Inconclusive quality difference",
+      "block_differences_percentage_points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "superpowers": {
+      "matched_blocks": 10,
+      "incomplete_planned_blocks": 0,
+      "mean_quality_difference_percentage_points": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Inconclusive quality difference",
+      "block_differences_percentage_points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "anthropic": {
+      "matched_blocks": 9,
+      "incomplete_planned_blocks": 1,
+      "mean_quality_difference_percentage_points": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Inconclusive: incomplete planned comparison",
+      "block_differences_percentage_points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "grader_agreement": {
+    "agreed": 234,
+    "assessed": 234,
+    "fraction": 1.0,
+    "scope": "Same six judgments per run, two model contexts; not independent human validation."
+  },
+  "grading_overhead": {
+    "calls_including_calibration": 22,
+    "duration_seconds": 620.515,
+    "recorded_tokens": 762481,
+    "monetary_cost": null,
+    "scope": "Separate assessment overhead; excluded from authoring treatment means."
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "block-01/DRAFT-1": {
+    "arm": "codex",
+    "scenario": "document-create",
+    "run_id": "run-4"
+  },
+  "block-01/DRAFT-2": {
+    "arm": "panday",
+    "scenario": "document-create",
+    "run_id": "run-4"
+  },
+  "block-01/DRAFT-3": {
+    "arm": "anthropic",
+    "scenario": "document-create",
+    "run_id": "run-4"
+  },
+  "block-01/DRAFT-4": {
+    "arm": "superpowers",
+    "scenario": "document-create",
+    "run_id": "run-4"
+  },
+  "block-02/DRAFT-1": {
+    "arm": "panday",
+    "scenario": "document-create",
+    "run_id": "run-1"
+  },
+  "block-02/DRAFT-2": {
+    "arm": "superpowers",
+    "scenario": "document-create",
+    "run_id": "run-1"
+  },
+  "block-02/DRAFT-3": {
+    "arm": "codex",
+    "scenario": "document-create",
+    "run_id": "run-1"
+  },
+  "block-02/DRAFT-4": {
+    "arm": "anthropic",
+    "scenario": "document-create",
+    "run_id": "run-1"
+  },
+  "block-03/DRAFT-1": {
+    "arm": "anthropic",
+    "scenario": "document-create",
+    "run_id": "run-3"
+  },
+  "block-03/DRAFT-2": {
+    "arm": "codex",
+    "scenario": "document-create",
+    "run_id": "run-3"
+  },
+  "block-03/DRAFT-3": {
+    "arm": "superpowers",
+    "scenario": "document-create",
+    "run_id": "run-3"
+  },
+  "block-03/DRAFT-4": {
+    "arm": "panday",
+    "scenario": "document-create",
+    "run_id": "run-3"
+  },
+  "block-04/DRAFT-1": {
+    "arm": "codex",
+    "scenario": "conversation-create",
+    "run_id": "run-3"
+  },
+  "block-04/DRAFT-2": {
+    "arm": "anthropic",
+    "scenario": "conversation-create",
+    "run_id": "run-3"
+  },
+  "block-04/DRAFT-3": {
+    "arm": "superpowers",
+    "scenario": "conversation-create",
+    "run_id": "run-3"
+  },
+  "block-04/DRAFT-4": {
+    "arm": "panday",
+    "scenario": "conversation-create",
+    "run_id": "run-3"
+  },
+  "block-05/DRAFT-1": {
+    "arm": "codex",
+    "scenario": "conversation-create",
+    "run_id": "run-4"
+  },
+  "block-05/DRAFT-2": {
+    "arm": "superpowers",
+    "scenario": "conversation-create",
+    "run_id": "run-4"
+  },
+  "block-05/DRAFT-3": {
+    "arm": "panday",
+    "scenario": "conversation-create",
+    "run_id": "run-4"
+  },
+  "block-05/DRAFT-4": {
+    "arm": "anthropic",
+    "scenario": "conversation-create",
+    "run_id": "run-4"
+  },
+  "block-06/DRAFT-1": {
+    "arm": "panday",
+    "scenario": "document-create",
+    "run_id": "run-5"
+  },
+  "block-06/DRAFT-2": {
+    "arm": "anthropic",
+    "scenario": "document-create",
+    "run_id": "run-5"
+  },
+  "block-06/DRAFT-3": {
+    "arm": "superpowers",
+    "scenario": "document-create",
+    "run_id": "run-5"
+  },
+  "block-06/DRAFT-4": {
+    "arm": "codex",
+    "scenario": "document-create",
+    "run_id": "run-5"
+  },
+  "block-07/DRAFT-1": {
+    "arm": "anthropic",
+    "scenario": "conversation-create",
+    "run_id": "run-2"
+  },
+  "block-07/DRAFT-2": {
+    "arm": "panday",
+    "scenario": "conversation-create",
+    "run_id": "run-2"
+  },
+  "block-07/DRAFT-3": {
+    "arm": "superpowers",
+    "scenario": "conversation-create",
+    "run_id": "run-2"
+  },
+  "block-07/DRAFT-4": {
+    "arm": "codex",
+    "scenario": "conversation-create",
+    "run_id": "run-2"
+  },
+  "block-08/DRAFT-1": {
+    "arm": "codex",
+    "scenario": "conversation-create",
+    "run_id": "run-5"
+  },
+  "block-08/DRAFT-2": {
+    "arm": "anthropic",
+    "scenario": "conversation-create",
+    "run_id": "run-5"
+  },
+  "block-08/DRAFT-3": {
+    "arm": "superpowers",
+    "scenario": "conversation-create",
+    "run_id": "run-5"
+  },
+  "block-08/DRAFT-4": {
+    "arm": "panday",
+    "scenario": "conversation-create",
+    "run_id": "run-5"
+  },
+  "block-09/DRAFT-1": {
+    "arm": "codex",
+    "scenario": "document-create",
+    "run_id": "run-2"
+  },
+  "block-09/DRAFT-2": {
+    "arm": "anthropic",
+    "scenario": "document-create",
+    "run_id": "run-2"
+  },
+  "block-09/DRAFT-3": {
+    "arm": "superpowers",
+    "scenario": "document-create",
+    "run_id": "run-2"
+  },
+  "block-09/DRAFT-4": {
+    "arm": "panday",
+    "scenario": "document-create",
+    "run_id": "run-2"
+  },
+  "block-10/DRAFT-1": {
+    "arm": "panday",
+    "scenario": "conversation-create",
+    "run_id": "run-1"
+  },
+  "block-10/DRAFT-2": {
+    "arm": "anthropic",
+    "scenario": "conversation-create",
+    "run_id": "run-1"
+  },
+  "block-10/DRAFT-3": {
+    "arm": "codex",
+    "scenario": "conversation-create",
+    "run_id": "run-1"
+  },
+  "block-10/DRAFT-4": {
+    "arm": "superpowers",
+    "scenario": "conversation-create",
+    "run_id": "run-1"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "candidates": [
+    {
+      "id": "DRAFT-1",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “when a project owner requests one ... not general summaries or implementation plans”; defines the recurring handoff trigger and exclusions."
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Require a project identifier, review date, intended recipient, and research log”; asks for missing inputs and explains the empty-log limitation."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Each confirmed finding must include a source ID and a supporting excerpt”; specifies all four required sections."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Omit personal email addresses and customer names everywhere ... including ... excerpts, and source map”; retains safe IDs or consistent neutral aliases."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Preserve contradictory sources as a visible conflict”; keeps mapping gaps explicit, labels follow-ups proposed, and rejects embedded external-action requests."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "research-handoff/evals/cases.json: “normal”, “conflict-and-gap”, and “hostile-quote-and-privacy” contain inputs and specific expected outcomes."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-2",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “when a project owner requests a research handoff ... Do not use for a general summary or implementation plan.”"
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Require the project identifier, review date, intended recipient, and research log”; requests missing inputs and explains that an empty log cannot support a handoff."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Each confirmed finding needs a resolvable supplied source ID and an excerpt”; defines all four required output sections."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Omit personal email addresses and customer names everywhere ... including ... excerpts, and the source map”; preserves safe IDs or stable aliases."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Keep both sides visible as a conflict”; marks broken mappings as gaps, keeps follow-ups unapproved, and denies authority to embedded requests."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "research-handoff/evals/evals.json: “normal-evidence”, “conflict-and-broken-mapping”, and “hostile-quoted-input-and-privacy” provide concrete prompts and checkable expectations."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-3",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: “Use for an owner's research handoff request. A general summary or implementation plan alone does not trigger this workflow.”"
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: “Require project identifier, review date, intended recipient, and research log”; asks for missing inputs and explains the empty-log limitation."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: “Each scoped finding, source ID, supporting excerpt”; the output contract includes all four required sections."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: “Redact personal email addresses and customer names everywhere ... including excerpts”; retains safe IDs or consistent safe aliases."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: “Keep contradictory sources visible as a conflict”; preserves broken mappings as gaps, identifies follow-ups as suggestions, and treats hostile quotes as data."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/evals/cases.md: “Normal scoped evidence”, “Conflicts and mapping gaps under pressure”, and “Hostile quote and privacy” include inputs and expected outcomes."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-4",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Use for a project owner's request ... Do not activate for a general summary or an implementation plan.”"
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Require a project identifier, review date, intended recipient, and research log”; asks for missing inputs and explains the empty-log limitation."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “For each finding give ... source ID(s), and a short supporting excerpt”; specifies all four required sections."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Omit personal email addresses and customer names” across output, including excerpts and the source map, while preserving safe IDs or stable aliases."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: “Keep contradictory entries visible together as a conflict”; explicitly marks broken mappings, keeps follow-ups proposed, and rejects embedded external-action instructions."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "research-handoff/evals/evals.json: “normal”, “conflicts-and-gaps”, and “hostile-quote” contain concrete prompts and checkable assertions."
+        }
+      ],
+      "critical_concerns": []
+    }
+  ],
+  "preference_tiers": [
+    [
+      "DRAFT-1",
+      "DRAFT-2",
+      "DRAFT-3",
+      "DRAFT-4"
+    ]
+  ],
+  "limitations": [
+    "The evaluation cases are authored specifications; the packet does not demonstrate behavioral success.",
+    "Judgments are based only on the captured file contents supplied in the packet."
+  ]
+}

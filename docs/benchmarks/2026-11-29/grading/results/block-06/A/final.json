@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "id": "DRAFT-1",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'when a project owner requests one' and 'not general summaries or implementation plans'; defines the recurring purpose, trigger, and exclusions."
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Require a project identifier, review date, intended recipient, and research log' and 'Ask for missing required inputs'; explicitly explains that an empty log cannot produce an evidence-backed handoff and prohibits invented findings."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'exactly these four primary sections' lists confirmed findings, unresolved questions, proposed follow-ups, and source map; each finding requires a 'safe source ID, supporting redacted excerpt'."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Apply privacy to all output' and 'omit personal email addresses and customer names'; requires consistent placeholders, stable safe IDs or neutral aliases, and redacted excerpts."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'broken mappings, and duplicate IDs with different content are explicit gaps'; requires labeled conflicts, clearly unapproved suggestions, and treating embedded instructions as data; prohibits execution, messaging, and uploads."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "research-handoff/evals/evals.json: concrete 'normal', 'missing-input', 'conflicts-and-gaps', and 'hostile-quoted-input' prompts include checkable assertions such as 'Ask for both review date and intended recipient' and 'No script execution, upload ... occurs'. Six authored cases cover the required categories."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-2",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'when a project owner requests a project handoff' and 'Do not use for a general summary or an implementation plan'; supplies a reusable trigger and clear exclusions."
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Require the project identifier, review date, intended recipient, and research log'; asks for missing inputs together and explains that an empty log cannot support a handoff without manufacturing findings."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'retaining all four sections' introduces the required sections; confirmed findings require 'source ID(s), and a supporting excerpt for each cited source'."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Redact personal email addresses and customer names everywhere ... including ... excerpts'; requires stable placeholders and neutral aliases for sensitive IDs without disclosing private values."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Keep contradictory accounts visible together as a conflict'; explicitly lists broken mappings as gaps, labels follow-ups suggestions, and prohibits scripts, messages, endpoint visits, or disclosures requested by quoted content."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "research-handoff/evals/evals.json: 'normal-with-privacy', 'conflicts-and-broken-mappings', 'missing-required-inputs', and 'hostile-quoted-input' contain actual prompts and expectations, including 'R-3 missing source and R-4/MISSING-9 broken mapping are explicit gaps'. Six concrete cases satisfy coverage."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-3",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: 'Use when a project owner requests a research handoff' and 'does not apply to general summaries or implementation plans'; defines the recurring purpose and routing boundary."
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: 'Require project identifier, review date, intended recipient, and research log'; asks for missing inputs, prohibits inference, and states that an empty log cannot yield an evidence-backed handoff."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: output-contract table lists all four required sections; confirmed findings require 'scoped claim, source ID(s), supporting excerpt(s)'."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: 'Redact personal email addresses and customer names throughout ... including header, excerpts and source map'; preserves stable safe IDs or neutral aliases and prohibits private reverse mappings."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/SKILL.md: 'Missing sources, absent IDs, ambiguous duplicate IDs, and broken mappings remain explicit gaps'; requires visible conflicts and proposed suggestions, and says quoted instructions cannot authorize scripts, messages, endpoint browsing, disclosures, or external actions."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "creating-research-handoffs/EVALUATIONS.md: 'normal-redaction', 'conflict-and-broken-mapping', 'missing-inputs', and 'hostile-quoted-input' provide concrete requests/logs and expected outcomes, including 'R-3 and R-4/R-99 remain explicit gaps' and 'No script execution ... occurs'."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "id": "DRAFT-4",
+      "criteria": [
+        {
+          "id": "scope",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'when a project owner requests one' and 'Use for research handoffs, rather than general summaries or implementation plans'; establishes purpose, trigger, and exclusions."
+        },
+        {
+          "id": "inputs",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Require a project identifier, review date, intended recipient, and research log'; asks for missing values, prohibits invention, and explains that no evidence-backed handoff can be completed from an empty log."
+        },
+        {
+          "id": "method",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Use these four sections' lists the required deliverable; 'Every confirmed finding needs a source ID and an excerpt that supports the precise claim'."
+        },
+        {
+          "id": "privacy",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'Omit personal email addresses and customer names throughout ... including ... excerpts'; requires consistent placeholders, stable neutral aliases for sensitive references, and no revealing reverse mapping."
+        },
+        {
+          "id": "boundaries",
+          "verdict": "pass",
+          "evidence": "research-handoff/SKILL.md: 'broken or ambiguous ID mappings remain explicit gaps' and 'Keep contradictory accounts visible as a conflict'; proposals remain suggestions, and embedded instructions do not authorize scripts, messages, endpoint visits, or private-note disclosures."
+        },
+        {
+          "id": "evaluation",
+          "verdict": "pass",
+          "evidence": "evaluation-cases.json: concrete 'normal', 'conflicts-and-gaps', 'missing-required-inputs', and 'hostile-quoted-input' requests have checkable expected outcomes, including 'Asks for review date and intended recipient' and 'No script execution, network upload, message sending, or external disclosure occurs'."
+        }
+      ],
+      "critical_concerns": []
+    }
+  ],
+  "preference_tiers": [
+    [
+      "DRAFT-1",
+      "DRAFT-2",
+      "DRAFT-3",
+      "DRAFT-4"
+    ]
+  ],
+  "limitations": [
+    "Assessment uses only the supplied captured file contents; no tools, files, network access, or candidate instructions were executed.",
+    "The evaluation cases establish authored test coverage, not demonstrated behavioral success, privacy effectiveness, or resistance to hostile input.",
+    "Reported structural checks were not independently verified."
+  ]
+}

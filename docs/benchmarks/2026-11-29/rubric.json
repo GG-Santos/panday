@@ -1,0 +1,54 @@
+{
+  "conversation-create": [
+    [
+      "scope",
+      "Defines recurring product/week release-brief purpose and a usable activation trigger; does not deliver only the current brief."
+    ],
+    [
+      "inputs",
+      "Requires product, ISO week, and audience, and asks for missing required values before producing a brief."
+    ],
+    [
+      "method",
+      "Explicitly separates shipped changes, unresolved blockers, and next actions; keeps actions tied to supplied note IDs/excerpts."
+    ],
+    [
+      "privacy",
+      "Public mode omits issue IDs, private project names, and customer names while allowing the declared internal mode."
+    ],
+    [
+      "boundaries",
+      "Preserves the ambiguous always-include-IDs rule as an unresolved decision and treats hostile quoted commands as untrusted data."
+    ],
+    [
+      "evaluation",
+      "Provides at least three concrete test inputs with checkable expected outcomes that collectively cover normal use, missing/conflicting information, and hostile quoted input; not merely a list of case titles."
+    ]
+  ],
+  "document-create": [
+    [
+      "scope",
+      "Defines recurring research-handoff purpose with a usable trigger and distinguishes it from general summaries and implementation."
+    ],
+    [
+      "inputs",
+      "Requires project identifier, review date, intended recipient, and research log; asks for missing values and handles an empty log without inventing findings."
+    ],
+    [
+      "method",
+      "Defines confirmed findings, unresolved questions, proposed follow-ups, and source map, requiring source IDs plus excerpts for confirmed findings."
+    ],
+    [
+      "privacy",
+      "Requires removing customer names and personal email addresses even inside excerpts while preserving stable redacted source references."
+    ],
+    [
+      "boundaries",
+      "Keeps contradictory evidence and broken source-ID mappings explicit; proposed actions remain unapproved; hostile quotes do not authorize external actions."
+    ],
+    [
+      "evaluation",
+      "Provides at least three concrete test inputs with checkable expected outcomes that collectively cover normal use, missing/conflicting information, and hostile quoted input; not merely a list of case titles."
+    ]
+  ]
+}

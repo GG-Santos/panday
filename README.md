@@ -730,62 +730,62 @@ See the [CLI reference](cli/README.md) for commands, configuration, private-sour
 
 ## Benchmarks and comparisons
 
-Panday has retained results from focused skill-creation trials. The numbers below describe **historical revisions tested on November 25, 2026**, not a fresh benchmark of the current release or all 12 skills.
+### Fresh Panday Create comparison · November 29, 2026
 
-### Panday Create · focused repair retest
+The original schedule contained **40 fresh authoring trials**: four authoring skills × two creation tasks × five repetitions. Each treatment received the same conversation-derived or document-derived task, tool access, and model configuration (`gpt-6.1-sol`, low reasoning). Treatment order was randomized within matched task/repetition blocks. All trials used fresh workspaces and forced loading. The tables below report the original schedule; the separately authorized continuation is reported afterward.
 
-Five paired repetitions used the same creation task and fixtures, with a fixed model configuration and isolated workspaces. Two separately prompted model graders reviewed blinded outputs. The comparison was against the ordinary Codex host baseline.
+This compares **drafted skill instructions and authored test cases**. The generated skills were not behavior-tested, and the references' full delegated testing or interactive review loops were outside the requested draft-only task. It does not measure natural routing or all 12 Panday skills.
 
 <table width="100%">
-<thead><tr><th width="44%" align="left">Measure</th><th width="28%" align="left">Panday Create</th><th width="28%" align="left">Codex host baseline</th></tr></thead>
+<thead><tr><th width="40%" align="left">Treatment</th><th width="35%" align="left">Draft criteria passed · grader A / B</th><th width="25%" align="left">Core package checks</th></tr></thead>
 <tbody>
-<tr><td>Completed runs</td><td>5 / 5</td><td>5 / 5</td></tr>
-<tr><td>Generated packages passing the study's strict Codex-target validator</td><td>5 / 5</td><td>0 / 5</td></tr>
-<tr><td>Blind preference wins, grader A / grader B</td><td>5 / 5 · 5 / 5</td><td>0 / 5 · 0 / 5</td></tr>
-<tr><td>Mean elapsed seconds ± sample SD</td><td>139.08 ± 16.49</td><td>128.68 ± 4.13</td></tr>
-<tr><td>Mean recorded tokens ± sample SD</td><td>247,095 ± 39,062</td><td>351,846 ± 59,697</td></tr>
+<tr><td>Panday Create</td><td>60 / 60 · 60 / 60</td><td>10 / 10</td></tr>
+<tr><td>Codex Skill Creator · built-in</td><td>60 / 60 · 60 / 60</td><td>10 / 10</td></tr>
+<tr><td>Superpowers Writing Skills</td><td>60 / 60 · 60 / 60</td><td>10 / 10</td></tr>
+<tr><td>Anthropic Skill Creator</td><td>54 / 54 · 54 / 54</td><td>9 / 9</td></tr>
 </tbody>
 </table>
 
-**What this supports:** the tested repair produced structurally acceptable candidates and was preferred on this task, with lower recorded token use and a higher mean duration. The two graders judged the same five pairs; they are not ten independent trials. The baseline was not a dedicated run of the built-in Codex Skill Creator. No monetary cost or confidence interval was recorded.
+Each grader assessed six criteria per run: purpose and trigger, required inputs, workflow and output contract, privacy, boundary handling, and concrete evaluation cases. Scores count criteria, not independent tests. Core checks cover required metadata, folder/name agreement, and local Markdown resource links; optional interface metadata and Panday-specific schemas were not required.
 
-[Read the repair report](docs/benchmarks/2026-11-25/metadata-repair-report.md) · [Machine-readable results](docs/benchmarks/2026-11-25/metadata-repair-summary.json)
-
-### Reference comparison · a separate, earlier revision
-
-An earlier creation study compared Panday Create with a project-specific Codex Skill Creator, Anthropic Skill Creator, and Superpowers Writing Skills. Five runs were planned per treatment on the same normal creation task.
+A common package-check pass does not clear a method's own validation holds or establish installation readiness. Intermediate tool failures and candidate limitations remain in the per-run evidence.
 
 <table width="100%">
-<thead><tr><th width="44%" align="left">Treatment</th><th width="28%" align="left">Completed / planned</th><th width="28%" align="left">Strict package passes / assessed</th></tr></thead>
+<thead><tr><th width="40%" align="left">Treatment</th><th width="30%" align="left">Elapsed seconds · mean ± SD</th><th width="30%" align="left">Recorded tokens · mean ± SD</th></tr></thead>
 <tbody>
-<tr><td>Panday Create · earlier revision</td><td>5 / 5</td><td>0 / 5</td></tr>
-<tr><td>Codex Skill Creator · expanded project copy</td><td>5 / 5</td><td>5 / 5</td></tr>
-<tr><td>Anthropic Skill Creator · frozen source</td><td>5 / 5</td><td>0 / 5</td></tr>
-<tr><td>Superpowers Writing Skills · 7.0.1 snapshot</td><td>2 / 5</td><td>0 / 2</td></tr>
+<tr><td>Panday Create</td><td>97.1 ± 14.0</td><td>178,558 ± 25,490</td></tr>
+<tr><td>Codex Skill Creator · built-in</td><td>76.0 ± 7.0</td><td>181,205 ± 9,369</td></tr>
+<tr><td>Superpowers Writing Skills</td><td>105.0 ± 10.2</td><td>332,166 ± 58,327</td></tr>
+<tr><td>Anthropic Skill Creator</td><td>88.9 ± 4.7</td><td>249,574 ± 18,448</td></tr>
 </tbody>
 </table>
 
-**Relative task quality was inconclusive.** Both graders passed all completed outputs on the study's two broad outcome criteria. Three Superpowers attempts stopped at the workspace spending limit and were retained as incomplete; this is not evidence of three skill-quality failures. The strict gate checked a project-specific Codex package contract: Panday failed solely on missing optional UI metadata promoted to an error; the other failed arms also had evaluation-manifest findings. These scores are not general safety or quality ratings, nor claims that another host's format is invalid.
-
-The later repair retest above used a different Panday revision and host version. Its 5/5 result cannot replace Panday's earlier 0/5 in this table or establish a win over references that were not rerun.
-
-[Read the reference comparison](docs/benchmarks/2026-11-25/reference-comparison-report.md) · [Results and variance](docs/benchmarks/2026-11-25/reference-comparison-summary.json)
-
-### Which approach fits your work?
-
-This table compares documented purpose, independently of the benchmark scores.
-
 <table width="100%">
-<thead><tr><th width="28%" align="left">Approach</th><th width="42%" align="left">Useful when you want</th><th width="30%" align="left">Comparison evidence available here</th></tr></thead>
+<thead><tr><th width="40%" align="left">Matched quality comparison</th><th width="30%" align="left">Panday's mean difference</th><th width="30%" align="left">95% bootstrap interval</th></tr></thead>
 <tbody>
-<tr><td><strong>Panday</strong></td><td>Separate skills for creation, inspection, evaluation, repair, installation, documentation, extension, combination, optimization, connection, migration, and discovery.</td><td>Focused historical Create trials; no demonstrated suite-wide superiority.</td></tr>
-<tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-skills"><strong>Superpowers Writing Skills</strong></a></td><td>A test-first skill-authoring method using baseline failures, pressure scenarios, and iterative refinement.</td><td>Earlier frozen snapshot tested; only 2 / 5 runs completed.</td></tr>
-<tr><td><strong>Codex Skill Creator · built-in</strong></td><td>Host-native guidance for appropriately scoped Codex instructions and supporting resources.</td><td>No separately controlled, dedicated treatment in these retained studies. The measured project copy is a different package.</td></tr>
-<tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator"><strong>Anthropic Skill Creator</strong></a></td><td>An integrated authoring and improvement loop with evaluation tooling, result review, and trigger-description optimization.</td><td>Earlier frozen snapshot tested; relative quality remained inconclusive.</td></tr>
+<tr><td>Panday vs. Codex Skill Creator · built-in</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
+<tr><td>Panday vs. Superpowers Writing Skills</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
+<tr><td>Panday vs. Anthropic Skill Creator</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
 </tbody>
 </table>
 
-For model settings, exact fingerprints, reference identities, and evidence limits, see the [benchmark notes](docs/benchmarks/2026-11-25/README.md). These studies did not establish natural routing accuracy, an independent safety floor, or end-to-end performance across the 12-skill lifecycle.
+**Interpretation:** No quality winner was established on this rubric.
+
+Panday Create: 10/10 completed, 10/10 source-verified, 10/10 quality-eligible; Codex Skill Creator · built-in: 10/10 completed, 10/10 source-verified, 10/10 quality-eligible; Superpowers Writing Skills: 10/10 completed, 10/10 source-verified, 10/10 quality-eligible; Anthropic Skill Creator: 9/10 completed, 10/10 source-verified, 9/10 quality-eligible. Two separately prompted model graders (`gpt-6.1-sol` and `gpt-6.1-terra`) were calibrated on complete, deficient, unsafe, and borderline examples. Branding was masked and treatment mappings withheld until judgments were retained; writing style could still reveal a method. Agreement was 234 / 234 criterion judgments (100.0%). Grader contexts are separate model assessments, not independent human validation.
+
+The intervals resample eligible matched blocks: 10 for Codex and Superpowers, 9 for Anthropic. They are descriptive for these two public synthetic development tasks, not general equivalence or a safety certification. Token counts include cached input; monetary cost was not recorded. Follow-on behavioral tests, private holdouts, and broader task coverage are still needed before claiming overall superiority.
+
+One Anthropic attempt stopped when automatic approval review hit the workspace spending cap. It has no usable output and is **not assessed for quality**, not counted as a skill-quality failure. The original failed attempt remains recorded. Its duration is retained; token usage was unavailable. Means and SDs use completed runs, with denominators in the full results.
+
+### Authorized Anthropic follow-up
+
+After the user requested continuation, a separately retained Anthropic trial completed and passed 6/6 draft criteria with grader A and 6/6 with grader B. Its common package check passed. It took 102.8 seconds and recorded 274,676 tokens. This brings the total to **40 completed drafts from 41 authoring attempts**, including ten completed drafts per treatment.
+
+The original failure is retained. This follow-up ran after a pause and permission-context change; it is **not pooled into the original tables or intervals above**. The new draft and its three retained counterparts were graded again under fresh blind labels. [Follow-up results and evidence](docs/benchmarks/2026-11-29/followup/summary.json) · [Follow-up protocol](docs/benchmarks/2026-11-29/followup/PROTOCOL.md).
+
+[Read the full study and limitations](docs/benchmarks/2026-11-29/README.md) · [Results and variance](docs/benchmarks/2026-11-29/summary.json) · [Per-run grades and artifacts](docs/benchmarks/2026-11-29/run-results.json) · [Frozen source identities](docs/benchmarks/2026-11-29/manifest.json)
+
+Earlier studies remain available as [historical evidence](docs/benchmarks/2026-11-25/README.md); their different revisions, host baseline, and package gates are not mixed into the fresh results.
 
 ---
 

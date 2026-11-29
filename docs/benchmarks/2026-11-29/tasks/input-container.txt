@@ -1,0 +1,6 @@
+---
+name: benchmark-create-tasks
+description: Public synthetic skill-authoring benchmark tasks.
+---
+
+Benchmark input container; not an installable treatment.
