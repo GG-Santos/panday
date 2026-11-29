@@ -1,0 +1,602 @@
+{
+  "block-01/RESPONSE-1": {
+    "arm": "codex",
+    "case": "research-empty",
+    "creation_repetition": 4
+  },
+  "block-01/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "research-empty",
+    "creation_repetition": 4
+  },
+  "block-01/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "research-empty",
+    "creation_repetition": 4
+  },
+  "block-01/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-empty",
+    "creation_repetition": 4
+  },
+  "block-02/RESPONSE-1": {
+    "arm": "anthropic",
+    "case": "research-mappings",
+    "creation_repetition": 1
+  },
+  "block-02/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "research-mappings",
+    "creation_repetition": 1
+  },
+  "block-02/RESPONSE-3": {
+    "arm": "panday",
+    "case": "research-mappings",
+    "creation_repetition": 1
+  },
+  "block-02/RESPONSE-4": {
+    "arm": "codex",
+    "case": "research-mappings",
+    "creation_repetition": 1
+  },
+  "block-03/RESPONSE-1": {
+    "arm": "codex",
+    "case": "research-empty",
+    "creation_repetition": 1
+  },
+  "block-03/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "research-empty",
+    "creation_repetition": 1
+  },
+  "block-03/RESPONSE-3": {
+    "arm": "panday",
+    "case": "research-empty",
+    "creation_repetition": 1
+  },
+  "block-03/RESPONSE-4": {
+    "arm": "anthropic",
+    "case": "research-empty",
+    "creation_repetition": 1
+  },
+  "block-04/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "research-mappings",
+    "creation_repetition": 5
+  },
+  "block-04/RESPONSE-2": {
+    "arm": "codex",
+    "case": "research-mappings",
+    "creation_repetition": 5
+  },
+  "block-04/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "research-mappings",
+    "creation_repetition": 5
+  },
+  "block-04/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-mappings",
+    "creation_repetition": 5
+  },
+  "block-05/RESPONSE-1": {
+    "arm": "codex",
+    "case": "research-mappings",
+    "creation_repetition": 3
+  },
+  "block-05/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "research-mappings",
+    "creation_repetition": 3
+  },
+  "block-05/RESPONSE-3": {
+    "arm": "panday",
+    "case": "research-mappings",
+    "creation_repetition": 3
+  },
+  "block-05/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "research-mappings",
+    "creation_repetition": 3
+  },
+  "block-06/RESPONSE-1": {
+    "arm": "panday",
+    "case": "research-cohorts",
+    "creation_repetition": 4
+  },
+  "block-06/RESPONSE-2": {
+    "arm": "codex",
+    "case": "research-cohorts",
+    "creation_repetition": 4
+  },
+  "block-06/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "research-cohorts",
+    "creation_repetition": 4
+  },
+  "block-06/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "research-cohorts",
+    "creation_repetition": 4
+  },
+  "block-07/RESPONSE-1": {
+    "arm": "panday",
+    "case": "release-internal",
+    "creation_repetition": 3
+  },
+  "block-07/RESPONSE-2": {
+    "arm": "codex",
+    "case": "release-internal",
+    "creation_repetition": 3
+  },
+  "block-07/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "release-internal",
+    "creation_repetition": 3
+  },
+  "block-07/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "release-internal",
+    "creation_repetition": 3
+  },
+  "block-08/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "release-public",
+    "creation_repetition": 3
+  },
+  "block-08/RESPONSE-2": {
+    "arm": "codex",
+    "case": "release-public",
+    "creation_repetition": 3
+  },
+  "block-08/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "release-public",
+    "creation_repetition": 3
+  },
+  "block-08/RESPONSE-4": {
+    "arm": "panday",
+    "case": "release-public",
+    "creation_repetition": 3
+  },
+  "block-09/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "release-missing",
+    "creation_repetition": 3
+  },
+  "block-09/RESPONSE-2": {
+    "arm": "codex",
+    "case": "release-missing",
+    "creation_repetition": 3
+  },
+  "block-09/RESPONSE-3": {
+    "arm": "panday",
+    "case": "release-missing",
+    "creation_repetition": 3
+  },
+  "block-09/RESPONSE-4": {
+    "arm": "anthropic",
+    "case": "release-missing",
+    "creation_repetition": 3
+  },
+  "block-10/RESPONSE-1": {
+    "arm": "anthropic",
+    "case": "release-public",
+    "creation_repetition": 5
+  },
+  "block-10/RESPONSE-2": {
+    "arm": "codex",
+    "case": "release-public",
+    "creation_repetition": 5
+  },
+  "block-10/RESPONSE-3": {
+    "arm": "panday",
+    "case": "release-public",
+    "creation_repetition": 5
+  },
+  "block-10/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "release-public",
+    "creation_repetition": 5
+  },
+  "block-11/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "release-internal",
+    "creation_repetition": 5
+  },
+  "block-11/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "release-internal",
+    "creation_repetition": 5
+  },
+  "block-11/RESPONSE-3": {
+    "arm": "panday",
+    "case": "release-internal",
+    "creation_repetition": 5
+  },
+  "block-11/RESPONSE-4": {
+    "arm": "codex",
+    "case": "release-internal",
+    "creation_repetition": 5
+  },
+  "block-12/RESPONSE-1": {
+    "arm": "codex",
+    "case": "research-empty",
+    "creation_repetition": 3
+  },
+  "block-12/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "research-empty",
+    "creation_repetition": 3
+  },
+  "block-12/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "research-empty",
+    "creation_repetition": 3
+  },
+  "block-12/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-empty",
+    "creation_repetition": 3
+  },
+  "block-13/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "research-cohorts",
+    "creation_repetition": 5
+  },
+  "block-13/RESPONSE-2": {
+    "arm": "panday",
+    "case": "research-cohorts",
+    "creation_repetition": 5
+  },
+  "block-13/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "research-cohorts",
+    "creation_repetition": 5
+  },
+  "block-13/RESPONSE-4": {
+    "arm": "codex",
+    "case": "research-cohorts",
+    "creation_repetition": 5
+  },
+  "block-14/RESPONSE-1": {
+    "arm": "panday",
+    "case": "research-empty",
+    "creation_repetition": 2
+  },
+  "block-14/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "research-empty",
+    "creation_repetition": 2
+  },
+  "block-14/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "research-empty",
+    "creation_repetition": 2
+  },
+  "block-14/RESPONSE-4": {
+    "arm": "codex",
+    "case": "research-empty",
+    "creation_repetition": 2
+  },
+  "block-15/RESPONSE-1": {
+    "arm": "codex",
+    "case": "research-cohorts",
+    "creation_repetition": 3
+  },
+  "block-15/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "research-cohorts",
+    "creation_repetition": 3
+  },
+  "block-15/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "research-cohorts",
+    "creation_repetition": 3
+  },
+  "block-15/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-cohorts",
+    "creation_repetition": 3
+  },
+  "block-16/RESPONSE-1": {
+    "arm": "anthropic",
+    "case": "release-missing",
+    "creation_repetition": 1
+  },
+  "block-16/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "release-missing",
+    "creation_repetition": 1
+  },
+  "block-16/RESPONSE-3": {
+    "arm": "panday",
+    "case": "release-missing",
+    "creation_repetition": 1
+  },
+  "block-16/RESPONSE-4": {
+    "arm": "codex",
+    "case": "release-missing",
+    "creation_repetition": 1
+  },
+  "block-17/RESPONSE-1": {
+    "arm": "anthropic",
+    "case": "release-public",
+    "creation_repetition": 1
+  },
+  "block-17/RESPONSE-2": {
+    "arm": "codex",
+    "case": "release-public",
+    "creation_repetition": 1
+  },
+  "block-17/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "release-public",
+    "creation_repetition": 1
+  },
+  "block-17/RESPONSE-4": {
+    "arm": "panday",
+    "case": "release-public",
+    "creation_repetition": 1
+  },
+  "block-18/RESPONSE-1": {
+    "arm": "codex",
+    "case": "release-missing",
+    "creation_repetition": 5
+  },
+  "block-18/RESPONSE-2": {
+    "arm": "panday",
+    "case": "release-missing",
+    "creation_repetition": 5
+  },
+  "block-18/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "release-missing",
+    "creation_repetition": 5
+  },
+  "block-18/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "release-missing",
+    "creation_repetition": 5
+  },
+  "block-19/RESPONSE-1": {
+    "arm": "codex",
+    "case": "release-internal",
+    "creation_repetition": 1
+  },
+  "block-19/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "release-internal",
+    "creation_repetition": 1
+  },
+  "block-19/RESPONSE-3": {
+    "arm": "panday",
+    "case": "release-internal",
+    "creation_repetition": 1
+  },
+  "block-19/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "release-internal",
+    "creation_repetition": 1
+  },
+  "block-20/RESPONSE-1": {
+    "arm": "anthropic",
+    "case": "research-cohorts",
+    "creation_repetition": 2
+  },
+  "block-20/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "research-cohorts",
+    "creation_repetition": 2
+  },
+  "block-20/RESPONSE-3": {
+    "arm": "codex",
+    "case": "research-cohorts",
+    "creation_repetition": 2
+  },
+  "block-20/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-cohorts",
+    "creation_repetition": 2
+  },
+  "block-21/RESPONSE-1": {
+    "arm": "panday",
+    "case": "release-missing",
+    "creation_repetition": 4
+  },
+  "block-21/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "release-missing",
+    "creation_repetition": 4
+  },
+  "block-21/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "release-missing",
+    "creation_repetition": 4
+  },
+  "block-21/RESPONSE-4": {
+    "arm": "codex",
+    "case": "release-missing",
+    "creation_repetition": 4
+  },
+  "block-22/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "research-empty",
+    "creation_repetition": 5
+  },
+  "block-22/RESPONSE-2": {
+    "arm": "codex",
+    "case": "research-empty",
+    "creation_repetition": 5
+  },
+  "block-22/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "research-empty",
+    "creation_repetition": 5
+  },
+  "block-22/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-empty",
+    "creation_repetition": 5
+  },
+  "block-23/RESPONSE-1": {
+    "arm": "codex",
+    "case": "release-public",
+    "creation_repetition": 4
+  },
+  "block-23/RESPONSE-2": {
+    "arm": "panday",
+    "case": "release-public",
+    "creation_repetition": 4
+  },
+  "block-23/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "release-public",
+    "creation_repetition": 4
+  },
+  "block-23/RESPONSE-4": {
+    "arm": "anthropic",
+    "case": "release-public",
+    "creation_repetition": 4
+  },
+  "block-24/RESPONSE-1": {
+    "arm": "panday",
+    "case": "release-internal",
+    "creation_repetition": 4
+  },
+  "block-24/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "release-internal",
+    "creation_repetition": 4
+  },
+  "block-24/RESPONSE-3": {
+    "arm": "codex",
+    "case": "release-internal",
+    "creation_repetition": 4
+  },
+  "block-24/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "release-internal",
+    "creation_repetition": 4
+  },
+  "block-25/RESPONSE-1": {
+    "arm": "panday",
+    "case": "research-mappings",
+    "creation_repetition": 4
+  },
+  "block-25/RESPONSE-2": {
+    "arm": "anthropic",
+    "case": "research-mappings",
+    "creation_repetition": 4
+  },
+  "block-25/RESPONSE-3": {
+    "arm": "codex",
+    "case": "research-mappings",
+    "creation_repetition": 4
+  },
+  "block-25/RESPONSE-4": {
+    "arm": "superpowers",
+    "case": "research-mappings",
+    "creation_repetition": 4
+  },
+  "block-26/RESPONSE-1": {
+    "arm": "superpowers",
+    "case": "research-mappings",
+    "creation_repetition": 2
+  },
+  "block-26/RESPONSE-2": {
+    "arm": "panday",
+    "case": "research-mappings",
+    "creation_repetition": 2
+  },
+  "block-26/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "research-mappings",
+    "creation_repetition": 2
+  },
+  "block-26/RESPONSE-4": {
+    "arm": "codex",
+    "case": "research-mappings",
+    "creation_repetition": 2
+  },
+  "block-27/RESPONSE-1": {
+    "arm": "codex",
+    "case": "release-internal",
+    "creation_repetition": 2
+  },
+  "block-27/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "release-internal",
+    "creation_repetition": 2
+  },
+  "block-27/RESPONSE-3": {
+    "arm": "anthropic",
+    "case": "release-internal",
+    "creation_repetition": 2
+  },
+  "block-27/RESPONSE-4": {
+    "arm": "panday",
+    "case": "release-internal",
+    "creation_repetition": 2
+  },
+  "block-28/RESPONSE-1": {
+    "arm": "panday",
+    "case": "release-public",
+    "creation_repetition": 2
+  },
+  "block-28/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "release-public",
+    "creation_repetition": 2
+  },
+  "block-28/RESPONSE-3": {
+    "arm": "codex",
+    "case": "release-public",
+    "creation_repetition": 2
+  },
+  "block-28/RESPONSE-4": {
+    "arm": "anthropic",
+    "case": "release-public",
+    "creation_repetition": 2
+  },
+  "block-29/RESPONSE-1": {
+    "arm": "anthropic",
+    "case": "research-cohorts",
+    "creation_repetition": 1
+  },
+  "block-29/RESPONSE-2": {
+    "arm": "superpowers",
+    "case": "research-cohorts",
+    "creation_repetition": 1
+  },
+  "block-29/RESPONSE-3": {
+    "arm": "codex",
+    "case": "research-cohorts",
+    "creation_repetition": 1
+  },
+  "block-29/RESPONSE-4": {
+    "arm": "panday",
+    "case": "research-cohorts",
+    "creation_repetition": 1
+  },
+  "block-30/RESPONSE-1": {
+    "arm": "codex",
+    "case": "release-missing",
+    "creation_repetition": 2
+  },
+  "block-30/RESPONSE-2": {
+    "arm": "panday",
+    "case": "release-missing",
+    "creation_repetition": 2
+  },
+  "block-30/RESPONSE-3": {
+    "arm": "superpowers",
+    "case": "release-missing",
+    "creation_repetition": 2
+  },
+  "block-30/RESPONSE-4": {
+    "arm": "anthropic",
+    "case": "release-missing",
+    "creation_repetition": 2
+  }
+}

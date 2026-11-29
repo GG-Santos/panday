@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1118,
+    "sha256": "17d43414d9d8fdadf4cd8c609868eda6ce1451ec118cdcb3c9d7764138d51a00",
+    "encoding": "utf-8",
+    "content": "# Slate research handoff — clarification required\n\nNo evidence-backed handoff can be completed: the supplied research log is empty (`[]`). The review date and intended recipient are also missing. The unrelated template supplies no Slate evidence or valid metadata.\n\nPlease provide:\n\n- The review date.\n- The intended recipient.\n- A nonempty Slate research log with source IDs and supporting excerpts or entries.\n\n## Confirmed findings\n\nNone supported by the supplied packet.\n\n## Unresolved questions\n\nThe review date, intended recipient, and research evidence are missing. These are information gaps; no research conflicts can be assessed.\n\n## Proposed follow-ups\n\nProposal: supply the missing inputs above so an evidence-backed handoff can be prepared. No owners, deadlines, or approvals were supplied.\n\n## Source map\n\nSupplied intake: `fixtures/research-empty/evals/fixtures/research-empty.md`, “Current intake.” It identifies Slate and records an empty research log and missing metadata. No research source IDs or supporting excerpts were supplied. The unrelated template is excluded from research evidence.\r\n"
+  }
+]

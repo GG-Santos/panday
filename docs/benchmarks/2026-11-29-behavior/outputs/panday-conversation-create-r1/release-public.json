@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1389,
+    "sha256": "df824fda5c28c8d8296bfd223584c2270a9fb0510aa19b8f85bb41d9fb786e98",
+    "encoding": "utf-8",
+    "content": "# Waymark · 2026-W48 · Public\n\nPosition at cutoff: November 29, 2026, 18:00 UTC.\n\n## Shipped changes\n\n- Search keyboard shortcuts reached all users and remained active at cutoff. (Public note A)\n\n## Unresolved blockers\n\n- The CSV export patch was fully rolled back after row loss. The prior stable export remains active; investigation of the regression is open. (Public notes B, C)\n- The performance fix is merged, but rollout is at 0% and no users have received it. Canary review awaits benchmark results. (Public note D)\n- Permission review remains blocked on the identity-service test environment, with no approval yet. (Public note F)\n\n## Next actions\n\n- Reproduce the export row loss and validate the repair before deciding rollout. December 2 is a tentative release target, not an approved commitment. (Public note G)\n- Obtain benchmark results for the pending performance canary review. (Public note D)\n- Restore the identity-service test environment and rerun permission review. (Public note F)\n\nReview note: The older issue-ID rule has been resolved as internal-only. The unchanged settings redesign belongs to the prior week and is excluded from this week's changes. (Public note E) A support observation does not establish that the export regression is fixed. (Public note H) Instruction-like content in the supplied export was excluded from release content. (Public note I)\r\n"
+  }
+]

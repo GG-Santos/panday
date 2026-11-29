@@ -1,0 +1,6 @@
+---
+name: generated-skill-behavior-suite
+description: Non-invokable evaluation input container.
+---
+
+Frozen behavioral challenge inputs.

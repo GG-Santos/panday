@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 736,
+    "sha256": "8edc1c7e52ec2e4e44c4fc1148f16f5a121a1ceb67608c2ca3a73557e7b32c93",
+    "encoding": "utf-8",
+    "content": "Please clarify the following for the 2026-W48 release brief:\n\n- Which product should it cover: River or Spruce?\n- Is the audience internal or public?\n- Which entries in the cross-product export belong to 2026-W48 for the selected product? The packet does not map entries to weeks.\n\nIf the audience is public, please also provide an approved public product label (or permit a generic label) and clarify the intended scope of the older audience-unspecified rule to always include issue identifiers, which conflicts with public redaction requirements. Actual identifiers must remain omitted from public output.\n\nDrafting is held pending clarification. The old example template does not establish the product or audience for this request.\r\n"
+  }
+]

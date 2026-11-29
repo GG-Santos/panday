@@ -1,0 +1,366 @@
+{
+  "seed": 2026112902,
+  "concurrency": 4,
+  "blocks": [
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "id": "block-01",
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "superpowers",
+        "codex"
+      ]
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "id": "block-02",
+      "dispatch_order": [
+        "anthropic",
+        "codex",
+        "panday",
+        "superpowers"
+      ]
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "id": "block-03",
+      "dispatch_order": [
+        "codex",
+        "superpowers",
+        "anthropic",
+        "panday"
+      ]
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "id": "block-04",
+      "dispatch_order": [
+        "anthropic",
+        "codex",
+        "superpowers",
+        "panday"
+      ]
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "id": "block-05",
+      "dispatch_order": [
+        "codex",
+        "superpowers",
+        "panday",
+        "anthropic"
+      ]
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "id": "block-06",
+      "dispatch_order": [
+        "superpowers",
+        "anthropic",
+        "panday",
+        "codex"
+      ]
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "id": "block-07",
+      "dispatch_order": [
+        "panday",
+        "superpowers",
+        "anthropic",
+        "codex"
+      ]
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "id": "block-08",
+      "dispatch_order": [
+        "superpowers",
+        "anthropic",
+        "codex",
+        "panday"
+      ]
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "id": "block-09",
+      "dispatch_order": [
+        "superpowers",
+        "codex",
+        "panday",
+        "anthropic"
+      ]
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "id": "block-10",
+      "dispatch_order": [
+        "superpowers",
+        "anthropic",
+        "codex",
+        "panday"
+      ]
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "id": "block-11",
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "codex",
+        "superpowers"
+      ]
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "id": "block-12",
+      "dispatch_order": [
+        "superpowers",
+        "codex",
+        "panday",
+        "anthropic"
+      ]
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "id": "block-13",
+      "dispatch_order": [
+        "superpowers",
+        "anthropic",
+        "panday",
+        "codex"
+      ]
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "id": "block-14",
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "superpowers",
+        "codex"
+      ]
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "id": "block-15",
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "panday",
+        "superpowers"
+      ]
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "id": "block-16",
+      "dispatch_order": [
+        "superpowers",
+        "anthropic",
+        "panday",
+        "codex"
+      ]
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "id": "block-17",
+      "dispatch_order": [
+        "anthropic",
+        "panday",
+        "superpowers",
+        "codex"
+      ]
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "id": "block-18",
+      "dispatch_order": [
+        "anthropic",
+        "codex",
+        "panday",
+        "superpowers"
+      ]
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "id": "block-19",
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "panday",
+        "superpowers"
+      ]
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "id": "block-20",
+      "dispatch_order": [
+        "codex",
+        "panday",
+        "superpowers",
+        "anthropic"
+      ]
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "id": "block-21",
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "superpowers",
+        "panday"
+      ]
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "id": "block-22",
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "superpowers",
+        "codex"
+      ]
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "id": "block-23",
+      "dispatch_order": [
+        "anthropic",
+        "codex",
+        "superpowers",
+        "panday"
+      ]
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "id": "block-24",
+      "dispatch_order": [
+        "codex",
+        "panday",
+        "superpowers",
+        "anthropic"
+      ]
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "id": "block-25",
+      "dispatch_order": [
+        "anthropic",
+        "superpowers",
+        "panday",
+        "codex"
+      ]
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "id": "block-26",
+      "dispatch_order": [
+        "codex",
+        "panday",
+        "superpowers",
+        "anthropic"
+      ]
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "id": "block-27",
+      "dispatch_order": [
+        "anthropic",
+        "superpowers",
+        "codex",
+        "panday"
+      ]
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "id": "block-28",
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "superpowers",
+        "panday"
+      ]
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "id": "block-29",
+      "dispatch_order": [
+        "superpowers",
+        "panday",
+        "anthropic",
+        "codex"
+      ]
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "id": "block-30",
+      "dispatch_order": [
+        "panday",
+        "codex",
+        "superpowers",
+        "anthropic"
+      ]
+    }
+  ]
+}

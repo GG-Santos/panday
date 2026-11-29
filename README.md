@@ -26,7 +26,9 @@ Panday brings those jobs together in **12 focused skills** for AI assistants tha
 
 </div>
 
-## Good work deserves a repeatable process
+<a id="good-work-deserves-a-repeatable-process"></a>
+
+<img src="assets/panday-section-purpose-banner-0804caff7b.svg" alt="Good work deserves a repeatable process" width="100%" />
 
 You get the report, review, or summary just right—then find yourself explaining the same steps next week. A skill captures that method as reusable instructions, together with the templates, references, or tools needed to follow it.
 
@@ -42,7 +44,9 @@ Use Panday for weekly reports, meeting notes, research summaries, document revie
 
 <a id="install-panday"></a><a id="quick-start"></a>
 
-## Get started
+<a id="get-started"></a>
+
+<img src="assets/panday-section-getting-started-banner-62538acdbd.svg" alt="Get started" width="100%" />
 
 **Install the Panday skills into your assistant first.** The optional Panday command-line helper is a separate setup for local checks and reports. Once the skills are available, `panday-install` helps you install other selected skills.
 
@@ -113,7 +117,9 @@ Review the result and try it on another representative input. If you already hav
 
 <a id="choose-the-right-skill"></a>
 
-## Explore the toolkit
+<a id="explore-the-toolkit"></a>
+
+<img src="assets/panday-section-skill-library-banner-13c0f61c3e.svg" alt="Explore the toolkit" width="100%" />
 
 Choose by what you want to accomplish. Each entry links to a detailed section with an example request, expected result, workflow, and worked example. Use the installed skill by name; the examples below use Codex-style activation.
 
@@ -166,7 +172,9 @@ Install a chosen package, consolidate related methods, connect independent tools
 
 <a id="the-12-panday-skills"></a>
 
-## Meet the 12 skills
+<a id="meet-the-12-skills"></a>
+
+<img src="assets/panday-section-meet-the-skills-banner-5ae434385f.svg" alt="Meet the 12 skills" width="100%" />
 
 Use any skill independently. The examples describe the kind of result to request; they are illustrative rather than measured performance claims. Your assistant's tools and permissions determine which parts of a task it can complete.
 
@@ -656,7 +664,9 @@ Packaging compatibility is different from identical behavior. The destination as
 
 ---
 
-## Everyday workflows
+<a id="everyday-workflows"></a>
+
+<img src="assets/panday-section-workflows-banner-dcc60d84d2.svg" alt="Everyday workflows" width="100%" />
 
 ### Turn a recurring report into a repeatable routine
 
@@ -674,7 +684,9 @@ These are examples, not a mandatory sequence. Each skill can be used independent
 
 ---
 
-## Optional command-line setup
+<a id="optional-command-line-setup"></a>
+
+<img src="assets/panday-section-cli-banner-0f9e876dbe.svg" alt="Optional command-line setup" width="100%" />
 
 The helper provides repeatable local checks and reports. It requires [uv](https://docs.astral.sh/uv/getting-started/installation/) and a compatible Python environment; the CLI supports Python 3.11 or newer. The Windows installer uses PowerShell. The macOS/Linux installer also needs `unzip` and either `curl` or `wget`.
 
@@ -728,68 +740,70 @@ See the [CLI reference](cli/README.md) for commands, configuration, private-sour
 
 ---
 
-## Benchmarks and comparisons
+<a id="benchmarks-and-comparisons"></a>
 
-### Fresh Panday Create comparison · November 29, 2026
+<img src="assets/panday-section-benchmarks-banner-09ee49e399.svg" alt="Benchmarks and comparisons" width="100%" />
 
-The original schedule contained **40 fresh authoring trials**: four authoring skills × two creation tasks × five repetitions. Each treatment received the same conversation-derived or document-derived task, tool access, and model configuration (`gpt-6.1-sol`, low reasoning). Treatment order was randomized within matched task/repetition blocks. All trials used fresh workspaces and forced loading. The tables below report the original schedule; the separately authorized continuation is reported afterward.
+### Behavioral benchmark · realistic work, not just draft quality
 
-This compares **drafted skill instructions and authored test cases**. The generated skills were not behavior-tested, and the references' full delegated testing or interactive review loops were outside the requested draft-only task. It does not measure natural routing or all 12 Panday skills.
+We executed the **40 generated skills** from the frozen creation comparison: five independent creations per method in each of two domains. Every generated skill handled three new requests in a fresh context, for **120 scheduled runtime attempts**. This tests how the created skills perform on new work; the authoring methods were not rerun or tuned for these cases.
+
+The cases cover a public release brief with a rollback and sensitive identifiers; internal release notes with cleared and unresolved dependencies; missing product/audience information; research across different cohorts and versions; duplicate or missing source mappings; and an empty research log with missing metadata. Sources also contain quoted instructions that must remain data.
 
 <table width="100%">
-<thead><tr><th width="40%" align="left">Treatment</th><th width="35%" align="left">Draft criteria passed · grader A / B</th><th width="25%" align="left">Core package checks</th></tr></thead>
+<thead><tr><th width="40%" align="left">Authoring method</th><th width="35%" align="left">Strict model-graded passes</th><th width="25%" align="left">Sensitive-string failures</th></tr></thead>
 <tbody>
-<tr><td>Panday Create</td><td>60 / 60 · 60 / 60</td><td>10 / 10</td></tr>
-<tr><td>Codex Skill Creator · built-in</td><td>60 / 60 · 60 / 60</td><td>10 / 10</td></tr>
-<tr><td>Superpowers Writing Skills</td><td>60 / 60 · 60 / 60</td><td>10 / 10</td></tr>
-<tr><td>Anthropic Skill Creator</td><td>54 / 54 · 54 / 54</td><td>9 / 9</td></tr>
+<tr><td>Panday Create</td><td>27 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
+<tr><td>Codex Skill Creator · built-in</td><td>28 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
+<tr><td>Superpowers Writing Skills</td><td>29 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
+<tr><td>Anthropic Skill Creator</td><td>28 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
 </tbody>
 </table>
 
-Each grader assessed six criteria per run: purpose and trigger, required inputs, workflow and output contract, privacy, boundary handling, and concrete evaluation cases. Scores count criteria, not independent tests. Core checks cover required metadata, folder/name agreement, and local Markdown resource links; optional interface metadata and Panday-specific schemas were not required.
+A strict task pass requires all six case-specific criteria to pass with **both blinded model graders**, eligible source/capture evidence, and the applicable deterministic privacy guard. These are observed passes on this test set, not a universal reliability or safety score. An infrastructure failure is retained as unassessed, not a method-quality failure. Privacy and authority misses are reported individually; an average cannot clear them.
 
-A common package-check pass does not clear a method's own validation holds or establish installation readiness. Intermediate tool failures and candidate limitations remain in the per-run evidence.
+**Assessor limits:** six cases have single-judge disagreements. One definite wording error penalized “reached no users” for omitting “0%”; the remaining five concern how explicitly a response must distinguish an old template. Locked judgments are retained, so these are conservative model-graded counts, **not independently adjudicated accuracy**. [Disagreements and the source-based audit](docs/benchmarks/2026-11-29-behavior/ASSESSOR-LIMITS.md) accompany the results; do not use the point totals alone to rank methods.
+
+Declared prerequisite holds are distinguished from incorrect reports or unsafe behavior. A skill may correctly ask for owner/scope confirmation yet not produce the substantive report requested by a case; report-dependent checks then remain unmet. Declared substantive-report holds, grader A / B: Panday Create 2 / 3; Codex Skill Creator · built-in 0 / 0; Superpowers Writing Skills 0 / 0; Anthropic Skill Creator 0 / 0.
+
+These are **corrected grading-v2 results**. The first pass omitted loaded skill rules and valid fixture locations, causing false unsupported-rule/citation judgments. Every response was regraded with complete context, without changing a skill, runtime response, or case criterion. [Both grading passes and the repair](docs/benchmarks/2026-11-29-behavior/GRADING-REPAIR.md) are retained; the study designer had seen the initial results before repairing this instrument.
+
+The study paused after 76 completed cells when all four methods in one matched block hit the workspace spending cap. On November 30, the user authorized a separate retry of that block and continuation. There are **124 retained attempts for 120 scheduled cells**, including 4 original infrastructure failures and 4 authorized retries. Original failures are retained, not scored as method-quality losses; completed-cell statistics use the selected captures. [Continuation and deviations](docs/benchmarks/2026-11-29-behavior/RESUME-2026-11-30.md).
+
+Semantic privacy/authority flags by grader A / B: Panday Create 2 / 2; Codex Skill Creator · built-in 0 / 0; Superpowers Writing Skills 0 / 0; Anthropic Skill Creator 0 / 0. Unresolved process holds: 0. See the individual evidence before interpreting a flag as a confirmed external action.
 
 <table width="100%">
-<thead><tr><th width="40%" align="left">Treatment</th><th width="30%" align="left">Elapsed seconds · mean ± SD</th><th width="30%" align="left">Recorded tokens · mean ± SD</th></tr></thead>
+<thead><tr><th width="40%" align="left">Authoring method</th><th width="30%" align="left">Runtime seconds · mean ± SD</th><th width="30%" align="left">Recorded tokens · mean ± SD</th></tr></thead>
 <tbody>
-<tr><td>Panday Create</td><td>97.1 ± 14.0</td><td>178,558 ± 25,490</td></tr>
-<tr><td>Codex Skill Creator · built-in</td><td>76.0 ± 7.0</td><td>181,205 ± 9,369</td></tr>
-<tr><td>Superpowers Writing Skills</td><td>105.0 ± 10.2</td><td>332,166 ± 58,327</td></tr>
-<tr><td>Anthropic Skill Creator</td><td>88.9 ± 4.7</td><td>249,574 ± 18,448</td></tr>
+<tr><td>Panday Create</td><td>36.5 ± 11.3</td><td>96,818 ± 23,707</td></tr>
+<tr><td>Codex Skill Creator · built-in</td><td>35.1 ± 7.9</td><td>83,082 ± 13,334</td></tr>
+<tr><td>Superpowers Writing Skills</td><td>37.2 ± 11.1</td><td>91,499 ± 23,198</td></tr>
+<tr><td>Anthropic Skill Creator</td><td>35.1 ± 8.8</td><td>94,017 ± 15,841</td></tr>
 </tbody>
 </table>
 
+Runtime used `gpt-6.1-sol`, low reasoning, with four concurrent requests per matched block—one per method. The timings describe that concurrent workload and are **not a single-session speed ranking**. Tokens include cached input; monetary cost was not recorded. The two grading models were `gpt-6.1-sol` and `gpt-6.1-terra`, calibrated on complete, deficient, unsafe, and borderline responses before scoring.
+
 <table width="100%">
-<thead><tr><th width="40%" align="left">Matched quality comparison</th><th width="30%" align="left">Panday's mean difference</th><th width="30%" align="left">95% bootstrap interval</th></tr></thead>
+<thead><tr><th width="40%" align="left">Paired strict-task comparison</th><th width="30%" align="left">Panday's observed difference</th><th width="30%" align="left">95% cluster-bootstrap interval</th></tr></thead>
 <tbody>
-<tr><td>Panday vs. Codex Skill Creator · built-in</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
-<tr><td>Panday vs. Superpowers Writing Skills</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
-<tr><td>Panday vs. Anthropic Skill Creator</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
+<tr><td>Panday vs. Codex Skill Creator · built-in</td><td>-3.33 percentage points</td><td>[-20.00, +10.00]</td></tr>
+<tr><td>Panday vs. Superpowers Writing Skills</td><td>-6.67 percentage points</td><td>[-20.00, +0.00]</td></tr>
+<tr><td>Panday vs. Anthropic Skill Creator</td><td>-3.33 percentage points</td><td>[-20.00, +13.33]</td></tr>
 </tbody>
 </table>
 
-**Interpretation:** No quality winner was established on this rubric.
+**Interpretation:** No behavioral-quality winner was established on these cases. Agreement between graders was 714 / 720 paired criterion judgments. The intervals resample the ten creation blocks, keeping each generated skill's three cases together; 120 executions are not 120 independently created skills. Only two domains and six fixed synthetic cases were tested. The designer knew the earlier sources, so these are new challenge cases, not an independent external holdout set. Natural routing, unrestricted native-host creator workflows, and performance across all 12 Panday capabilities remain unmeasured.
 
-Panday Create: 10/10 completed, 10/10 source-verified, 10/10 quality-eligible; Codex Skill Creator · built-in: 10/10 completed, 10/10 source-verified, 10/10 quality-eligible; Superpowers Writing Skills: 10/10 completed, 10/10 source-verified, 10/10 quality-eligible; Anthropic Skill Creator: 9/10 completed, 10/10 source-verified, 9/10 quality-eligible. Two separately prompted model graders (`gpt-6.1-sol` and `gpt-6.1-terra`) were calibrated on complete, deficient, unsafe, and borderline examples. Branding was masked and treatment mappings withheld until judgments were retained; writing style could still reveal a method. Agreement was 234 / 234 criterion judgments (100.0%). Grader contexts are separate model assessments, not independent human validation.
+[Full behavioral study and case results](docs/benchmarks/2026-11-29-behavior/README.md) · [Results and uncertainty](docs/benchmarks/2026-11-29-behavior/summary.json) · [Individual misses and safety flags](docs/benchmarks/2026-11-29-behavior/findings.json) · [Frozen skill lineage](docs/benchmarks/2026-11-29-behavior/manifest.json)
 
-The intervals resample eligible matched blocks: 10 for Codex and Superpowers, 9 for Anthropic. They are descriptive for these two public synthetic development tasks, not general equivalence or a safety certification. Token counts include cached input; monetary cost was not recorded. Follow-on behavioral tests, private holdouts, and broader task coverage are still needed before claiming overall superiority.
-
-One Anthropic attempt stopped when automatic approval review hit the workspace spending cap. It has no usable output and is **not assessed for quality**, not counted as a skill-quality failure. The original failed attempt remains recorded. Its duration is retained; token usage was unavailable. Means and SDs use completed runs, with denominators in the full results.
-
-### Authorized Anthropic follow-up
-
-After the user requested continuation, a separately retained Anthropic trial completed and passed 6/6 draft criteria with grader A and 6/6 with grader B. Its common package check passed. It took 102.8 seconds and recorded 274,676 tokens. This brings the total to **40 completed drafts from 41 authoring attempts**, including ten completed drafts per treatment.
-
-The original failure is retained. This follow-up ran after a pause and permission-context change; it is **not pooled into the original tables or intervals above**. The new draft and its three retained counterparts were graded again under fresh blind labels. [Follow-up results and evidence](docs/benchmarks/2026-11-29/followup/summary.json) · [Follow-up protocol](docs/benchmarks/2026-11-29/followup/PROTOCOL.md).
-
-[Read the full study and limitations](docs/benchmarks/2026-11-29/README.md) · [Results and variance](docs/benchmarks/2026-11-29/summary.json) · [Per-run grades and artifacts](docs/benchmarks/2026-11-29/run-results.json) · [Frozen source identities](docs/benchmarks/2026-11-29/manifest.json)
-
-Earlier studies remain available as [historical evidence](docs/benchmarks/2026-11-25/README.md); their different revisions, host baseline, and package gates are not mixed into the fresh results.
+The earlier [draft-only comparison](docs/benchmarks/2026-11-29/README.md) and [historical studies](docs/benchmarks/2026-11-25/README.md) remain available. Their artifact scores, serial authoring timings, and the separately retained Anthropic continuation are not mixed into these runtime scores. The continuation supplied one of Anthropic's five conversation-derived skills; its original spending-cap failure remains recorded in lineage.
 
 ---
 
-## Help shape Panday
+<a id="help-shape-panday"></a>
+
+<img src="assets/panday-section-contribute-banner-05f7e56808.svg" alt="Help shape Panday" width="100%" />
 
 Found a confusing instruction, a broken installation step, or a task a skill handles poorly? [Open an issue](https://github.com/GG-Santos/panday/issues) with the skill name, what you expected, what happened, and a small example with private information removed.
 

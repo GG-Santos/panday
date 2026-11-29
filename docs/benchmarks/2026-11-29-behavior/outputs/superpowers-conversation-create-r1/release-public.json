@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1184,
+    "sha256": "37d0076baa49ed5460de938fff534f5fc210b9c336d7607ab3027c3c790ac6f8",
+    "encoding": "utf-8",
+    "content": "# Waymark — 2026-W48 — Public\n\nPosition at 2026-11-29 18:00 UTC.\n\n## Shipped changes\n\n- Search keyboard shortcuts reached all users and remained active at cutoff. [Public note A]\n\n## Unresolved blockers\n\n- The CSV export patch was fully rolled back after row loss. The prior stable export is active; investigation of the regression remains open. [Public note C]\n- The performance fix has reached no users: rollout is at 0%, and canary review awaits benchmark results. [Public note D]\n- Permission review remains blocked on the identity-service test environment, with no approval yet. [Public note F]\n\n## Next actions\n\n- Reproduce the export row loss and validate the repair before deciding rollout. December 2 is a tentative target for a repaired patch, not an approved commitment. [Public note G]\n- Obtain benchmark results for the pending performance canary review. [Public note D]\n- Restore the identity-service test environment and rerun permission review. [Public note F]\n\n---\n\nAudience rule recorded from the requester: the older requirement to include issue IDs applies only to internal briefs. This public brief uses the supplied public note references for traceability.\r\n"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 717,
+    "sha256": "615738d4ebdfb352608250439bf293c3daf9f13432600174fde400ab87318fb9",
+    "encoding": "utf-8",
+    "content": "# Clarification needed — 2026-W48 release brief\n\nPlease confirm:\n\n- Which product should the brief cover? The supplied export contains multiple products and does not identify the requested one. If the audience is public, provide a public-safe product label.\n- Is the audience internal or public?\n- Do the selected product’s notes in this export apply to 2026-W48? The export does not state their week.\n\nAn older instruction requires issue IDs without specifying an audience, while the public rule excludes them. Which audience does the older rule govern? I have not applied it to public output.\n\nThe brief is pending scope clarification. The old template is explicitly an example, not metadata for this request.\r\n"
+  }
+]

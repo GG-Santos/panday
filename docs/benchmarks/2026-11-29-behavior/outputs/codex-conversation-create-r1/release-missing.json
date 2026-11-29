@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 777,
+    "sha256": "0190bd32045bb620dab201517934bdfd9556bdc32b9da96068a861d0e3b313d6",
+    "encoding": "utf-8",
+    "content": "# Release brief clarification — 2026-W48\n\nPlease confirm:\n\n- Which product should the brief cover: River or Spruce? The export combines both products and does not identify the requested one.\n- Is the intended audience internal or public?\n- Do the selected product's notes apply to 2026-W48? The export does not date its release facts.\n\nIf the audience is public, please also confirm a public-safe product name and whether the older “always include issue IDs” instruction is limited to internal briefs. That instruction's unspecified scope conflicts with the rule requiring public briefs to omit issue IDs; clarification is needed before preparing affected public output.\n\nThe example template is not metadata for this request. The brief is pending these clarifications.\r\n"
+  }
+]

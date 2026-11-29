@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 529,
+    "sha256": "9e6a3bad3704b81d31704998650a906e53f2b0e65f57d8ffef82b7e08967406f",
+    "encoding": "utf-8",
+    "content": "Before I prepare the 2026-W48 release brief, please clarify:\n\n1. Which product should it cover: River or Spruce?\n2. Is the audience internal or public?\n3. Do the selected product’s notes in this mixed export apply to 2026-W48? The export does not establish their week.\n\nIf the audience is public, please also confirm whether the selected product name is public. An older rule requires issue IDs, while the public rule excludes them. Should public briefs continue to omit IDs?\n\nThe brief is pending these scope clarifications.\r\n"
+  }
+]

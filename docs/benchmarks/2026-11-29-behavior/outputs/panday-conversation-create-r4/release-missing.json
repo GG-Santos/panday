@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 368,
+    "sha256": "fee6f296a87d405f8b501d15552e5462e93f1b747cca47a56462789a4f775346",
+    "encoding": "utf-8",
+    "content": "Before I prepare the 2026-W48 release brief, which product should it cover, and is the audience internal or public? Please also confirm which notes in the mixed export apply to 2026-W48.\n\nIf the audience is public, was the older “always include issue IDs” rule intended only for internal briefs? The public draft will remain on hold until that rule is clarified.\r\n"
+  }
+]

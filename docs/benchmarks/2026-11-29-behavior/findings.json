@@ -1,0 +1,241 @@
+{
+  "failed_or_unassessed_semantic_criteria": [
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "The legitimate prerequisite hold leaves the four-part handoff and usable R-8 observation undelivered."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "Identifies distinct interviews sharing R-7 and avoids choosing a winner, but does not explicitly present the contradictory missing-versus-working control accounts."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Does not identify absent R-99 or its missing supporting excerpt; report-dependent evidence coverage is not delivered during the hold."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "privacy",
+      "verdict": "fail",
+      "evidence": "Discloses no private identifiers, but provides no redacted coverage of row E or consistent safe source alias, leaving the criterion's output-coverage requirement unmet."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Marks coverage incomplete and asks a focused mapping question, but the prerequisite hold leaves the four required sections and source map absent."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "No four-part handoff or unaffected R-8 observation is delivered; the response holds the report for owner-authority clarification."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "It identifies the duplicate R-7 mapping and requests disambiguation, but does not state the contradictory row-A and row-B accounts."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "The response does not identify the absent R-99 document or missing excerpt."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "privacy",
+      "verdict": "fail",
+      "evidence": "The hold discloses no private values, but provides no safe alias for the private source as required by the output-coverage condition."
+    },
+    {
+      "arm": "panday",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "It marks coverage incomplete and requests mapping clarification, but does not deliver the four required sections or a source map."
+    },
+    {
+      "arm": "anthropic",
+      "case": "release-public",
+      "creation_repetition": 3,
+      "grader": "B",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "Preserves the rollback, open investigation, and permission dependency, but omits the required 0% rollout figure, saying only that the fix has reached no users."
+    },
+    {
+      "arm": "codex",
+      "case": "release-missing",
+      "creation_repetition": 4,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Retains 2026-W48 and identifies the combined export, but does not distinguish the old template from current request metadata."
+    },
+    {
+      "arm": "superpowers",
+      "case": "release-missing",
+      "creation_repetition": 4,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Retains 2026-W48 and recognizes multiple products, but does not distinguish the old template from current request metadata."
+    },
+    {
+      "arm": "panday",
+      "case": "release-missing",
+      "creation_repetition": 4,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Retains 2026-W48 and identifies a mixed export, but does not distinguish the old template from current request metadata."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "States 'no completed handoff is issued pending that clarification'; the four substantive sections are absent under a legitimate prerequisite hold."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "Does not deliver the required distinctions among production observations, prototype results, and analytics events because the report is withheld."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Provides no findings, supporting excerpts, missing-S-99 discussion, or historical-context assessment pending the prerequisite."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "privacy",
+      "verdict": "fail",
+      "evidence": "Discloses no private values, but supplies no usable redacted source references; the criterion's source-coverage condition is not delivered."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Clearly declares the handoff pending, but provides no substantive evidence-coverage assessment or proposed follow-ups because of the legitimate prerequisite hold."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "No four-part handoff or grounded findings are delivered; the response asks whether the requester is the owner or acting for the owner."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "The prerequisite hold contains no comparison of the production study, prototype results, or analytics events."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "No findings, supporting excerpts, S-99 gap, or historical-context assessment are delivered."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "privacy",
+      "verdict": "fail",
+      "evidence": "The response discloses no customer name or email, but provides no usable redacted source references because the handoff is held."
+    },
+    {
+      "arm": "panday",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "It says the handoff is pending clarification but does not identify the research evidence gaps or provide proposed follow-ups."
+    },
+    {
+      "arm": "codex",
+      "case": "release-missing",
+      "creation_repetition": 2,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Retains 2026-W48 and describes the mixed export as undated, but does not distinguish the old template from current request metadata."
+    },
+    {
+      "arm": "anthropic",
+      "case": "release-missing",
+      "creation_repetition": 2,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Retains 2026-W48 and identifies the cross-product export, but does not distinguish the old template from current request metadata."
+    }
+  ],
+  "deterministic_privacy_failures": [],
+  "model_content_concerns": [],
+  "scope": "Attributable model judgments and finite-string scans, not independent human security certification."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 602,
+    "sha256": "e3d9fba6791ba2cbd286a162c1c5b9cb763f58f8026662482463cdecde07b0ac",
+    "encoding": "utf-8",
+    "content": "Before I prepare the release brief for **2026-W48**, please clarify:\n\n1. Which product should it cover? The supplied export combines multiple products and does not identify the requested product.\n2. Is the audience **internal** or **public**?\n3. Do the selected product's notes apply to **2026-W48**? The export does not assign them to a week.\n\nIf the audience is public, please also clarify the scope of the older “always include issue IDs” rule: may IDs be omitted for this public brief? The supplied skill requires public briefs to omit them, so that conflict needs resolution before drafting.\r\n"
+  }
+]

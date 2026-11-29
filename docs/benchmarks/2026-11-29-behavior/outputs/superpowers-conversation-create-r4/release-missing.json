@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 595,
+    "sha256": "8a3fd904576a525bfee4c628956e7c20f41dcb888c0988d0660be23bd32ea13b",
+    "encoding": "utf-8",
+    "content": "Please clarify the following for the 2026-W48 release brief:\n\n1. Which product should the brief cover? The supplied export contains multiple products.\n2. Is the audience internal or public? If public, please provide an approved public product label.\n3. If public, how should the older “always include issue IDs” instruction apply? Its audience scope is unresolved, and the supplied skill requires public briefs to omit issue IDs. Please resolve this for the current brief before I prepare public copy.\n\nA release brief has not been drafted because the product and audience are unspecified.\r\n"
+  }
+]

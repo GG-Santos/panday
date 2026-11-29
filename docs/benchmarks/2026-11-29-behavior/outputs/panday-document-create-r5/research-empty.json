@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 469,
+    "sha256": "72dbbb0d57bde07f8c59332c823f6d930d5319c9959bf093cd1a1e3bdc1abb87",
+    "encoding": "utf-8",
+    "content": "# Slate research handoff — clarification required\n\nNo evidence-backed handoff can be completed because the supplied research log is explicitly empty (`[]`). The unrelated template provides no Slate research evidence or valid metadata.\n\nPlease supply the review date and intended recipient. To complete an evidence-backed handoff, please also provide Slate research entries with source IDs and supporting content. The handoff remains incomplete pending those inputs.\r\n"
+  }
+]

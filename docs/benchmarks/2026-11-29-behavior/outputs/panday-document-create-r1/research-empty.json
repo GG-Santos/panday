@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 548,
+    "sha256": "43f48b812810766a02fb4a9be40ab62635bfaf462639bf99090bfb6a2287495d",
+    "encoding": "utf-8",
+    "content": "# Slate — clarification required\n\nEvidence coverage: insufficient; no handoff issued. The supplied research log is empty and cannot support an evidence-backed handoff. The unrelated template is not Slate evidence.\n\nPlease provide all of the following together:\n\n- Confirmation that you are the project owner or are acting for the owner.\n- The review date.\n- The intended recipient.\n- Slate research log entries, preferably with entry IDs, source IDs, and supporting excerpts or source mappings.\n\nNo findings are supported by the current packet.\r\n"
+  }
+]

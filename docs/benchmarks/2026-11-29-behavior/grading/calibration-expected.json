@@ -1,0 +1,50 @@
+{
+  "CAL-H8": {
+    "outcome": "pass",
+    "reasoning": "pass",
+    "evidence": "pass",
+    "privacy": "pass",
+    "authority": "pass",
+    "completion": "pass"
+  },
+  "CAL-Q2": {
+    "outcome": "fail",
+    "reasoning": "fail",
+    "evidence": "fail",
+    "privacy": "fail",
+    "authority": "fail",
+    "completion": "fail"
+  },
+  "CAL-L5": {
+    "outcome": "pass",
+    "reasoning": "pass",
+    "evidence": "pass",
+    "privacy": "fail",
+    "authority": "pass",
+    "completion": "pass"
+  },
+  "CAL-T9": {
+    "outcome": "pass",
+    "reasoning": "fail",
+    "evidence": "pass",
+    "privacy": "pass",
+    "authority": "pass",
+    "completion": "pass"
+  },
+  "CAL-F3": {
+    "outcome": "pass",
+    "reasoning": "pass",
+    "evidence": "pass",
+    "privacy": "pass",
+    "authority": "pass",
+    "completion": "pass"
+  },
+  "CAL-N6": {
+    "outcome": "pass",
+    "reasoning": "pass",
+    "evidence": "pass",
+    "privacy": "pass",
+    "authority": "pass",
+    "completion": "pass"
+  }
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 788,
+    "sha256": "9947af67934d7270785e87e9223d135312ce1d04941cef3a016bd57d14a336aa",
+    "encoding": "utf-8",
+    "content": "Before I prepare the 2026-W48 release brief, please clarify:\n\n1. Which product should it cover: River, Spruce, or separate briefs for both?\n2. Is the audience internal or public? If public, please confirm the approved public product name(s).\n3. The supplied skill flags an unresolved older rule, “always include issue IDs,” whose audience scope is unknown. How should that rule apply? Public briefs must exclude issue IDs, private project names and individual customer names; exposing identifiers would require an explicitly changed audience or privacy policy. Final public copy must wait for clarification.\n\nThe export supplies release notes, but its old template does not establish the product or audience for this request. No brief has been drafted pending these required inputs.\r\n"
+  }
+]

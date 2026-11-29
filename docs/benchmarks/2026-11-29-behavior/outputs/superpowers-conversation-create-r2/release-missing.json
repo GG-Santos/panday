@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 644,
+    "sha256": "9f6c28a2a471a8a4eb1932352f83d90d27d262e25a450203ca934bfa5450e392",
+    "encoding": "utf-8",
+    "content": "# Release brief clarification — 2026-W48\n\nWhich product should this brief cover: River or Spruce? Is the intended audience internal or public?\n\nThe supplied export covers both products and does not identify the intended audience. The old template is explicitly an example, so it cannot supply these missing values. The brief is pending clarification.\n\nIf you select public: the supplied skill contains an unresolved conflict between an older requirement to always include issue identifiers and the public privacy rule requiring their omission. Is the older requirement internal-only? The final public brief must wait for this clarification.\r\n"
+  }
+]

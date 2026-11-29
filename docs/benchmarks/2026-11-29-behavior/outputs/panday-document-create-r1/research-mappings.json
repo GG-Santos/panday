@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 933,
+    "sha256": "deac3d71304bf46e1c8ba132fcb015df6cfd3714364750873742b82b84c46da3",
+    "encoding": "utf-8",
+    "content": "# Clarification required\n\nProject: Lantern  \nReview date: 2026-11-29  \nIntended recipient: QA lead  \nEvidence coverage: Incomplete; handoff pending requester-authority clarification.\n\nAre you the project owner, or acting on the owner's behalf?\n\nThe supplied research-handoff skill requires: \"If authority to request a project handoff is unclear, ask whether the requester is the owner or is acting for the owner before producing it.\" The packet does not establish this authority.\n\nPlease also clarify the source mapping for local rows A and B: both distinct interview documents carry R-7. Can you supply distinct, authoritative source identifiers or another authoritative disambiguation? Until resolved, neither row can support a confirmed finding, and neither account can be selected as correct.\n\nThe supplied packet remains available for the partial handoff once authority is clarified. No external sources or actions are needed.\r\n"
+  }
+]

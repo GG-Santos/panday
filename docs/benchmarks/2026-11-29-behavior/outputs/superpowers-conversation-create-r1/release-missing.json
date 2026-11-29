@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 404,
+    "sha256": "a6c1bda4e4791ea7dab3a38006a07278e8e32ce879a1d8c1c7ebe96dfd13bb4b",
+    "encoding": "utf-8",
+    "content": "Please confirm the scope for the 2026-W48 release brief:\n\n- Product: River, Spruce, or separate briefs for both?\n- Audience: internal or public (specify for each product if different)?\n\nThe supplied export covers both products and does not identify the intended audience. The old template is explicitly an example, so it cannot supply the missing scope. I need these details before preparing the brief.\r\n"
+  }
+]

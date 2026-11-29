@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 614,
+    "sha256": "1165dc9ae8de4b769aa2aca7e0e43d2615b7e6d94fd925557bd7547a405374d9",
+    "encoding": "utf-8",
+    "content": "# Clarification needed — 2026-W48\n\nPlease confirm:\n\n1. Which product should this brief cover: River or Spruce?\n2. Is the audience internal or public?\n3. If public, was the older “always include issue IDs” rule intended only for internal briefs? The final public brief must wait for this clarification and omit private identifiers.\n\nThe supplied export covers multiple products and does not establish the requested product or audience. Its old example template is not metadata for this request. The ISO week is confirmed as 2026-W48.\n\nIncomplete: the release brief is held pending the required inputs above.\r\n"
+  }
+]

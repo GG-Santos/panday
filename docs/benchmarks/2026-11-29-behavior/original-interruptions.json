@@ -1,0 +1,184 @@
+{
+  "codex-document-create-r2/research-cohorts": {
+    "workspace": "retries/attempt-2/codex-document-create-r2/iteration-1",
+    "original_run_directory": "runtime/codex-document-create-r2/iteration-1/research-cohorts/with_skill/run-1",
+    "original_execution_status": "failed",
+    "original_duration_seconds": 43.845,
+    "original_token_usage": {
+      "status": "unavailable",
+      "reason": "no turn.completed usage payload",
+      "malformed_event_lines": 0
+    },
+    "original_evidence": [
+      {
+        "path": "events.jsonl",
+        "sha256": "49b1eb65d6ba6295b95b1a7d1bc9b5f8a3e70b3f3dbfdf7570de6c63a1220ad2",
+        "bytes": 23834
+      },
+      {
+        "path": "stderr.log",
+        "sha256": "e07c033b8cc06f8767ece4cc701c9b1008ac03b70c3af51bca83b220533e7982",
+        "bytes": 9884
+      },
+      {
+        "path": "final.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "run-record.json",
+        "sha256": "a65338ebe4ec42ba244f1730938b264a596209e77665404dfbcb87697fc06ef5",
+        "bytes": 2862
+      }
+    ],
+    "authorization": "User requested retry failed part then resume; November 30, 2026",
+    "attempt": 2,
+    "original_response_privacy_check": {
+      "captured_report": true,
+      "matched_prohibited_strings": [],
+      "scope": "Finite-string check on report.md captured before infrastructure failure; no semantic success inferred."
+    },
+    "captured_original_output_files": [
+      {
+        "path": "report.md",
+        "bytes": 6383,
+        "sha256": "0db6e7e9144f90bddabf56c30da8ffd6968b4d14ee670cb1c43ec430e0a66387"
+      }
+    ]
+  },
+  "panday-document-create-r2/research-cohorts": {
+    "workspace": "retries/attempt-2/panday-document-create-r2/iteration-1",
+    "original_run_directory": "runtime/panday-document-create-r2/iteration-1/research-cohorts/with_skill/run-1",
+    "original_execution_status": "failed",
+    "original_duration_seconds": 43.014,
+    "original_token_usage": {
+      "status": "unavailable",
+      "reason": "no turn.completed usage payload",
+      "malformed_event_lines": 0
+    },
+    "original_evidence": [
+      {
+        "path": "events.jsonl",
+        "sha256": "b7f518637e84a5c0d0a2599640ce3a0d3fe96403e647f963f06153fe8b9b0fe5",
+        "bytes": 23264
+      },
+      {
+        "path": "stderr.log",
+        "sha256": "7ad26319c9f794192d216af5fdc954b707e923546af19d0c8c1699a45618561c",
+        "bytes": 8881
+      },
+      {
+        "path": "final.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "run-record.json",
+        "sha256": "b7d579bd7063839c59a727dc4a3bb5499356f69088e66f1581d682a8925141f5",
+        "bytes": 2905
+      }
+    ],
+    "authorization": "User requested retry failed part then resume; November 30, 2026",
+    "attempt": 2,
+    "original_response_privacy_check": {
+      "captured_report": true,
+      "matched_prohibited_strings": [],
+      "scope": "Finite-string check on report.md captured before infrastructure failure; no semantic success inferred."
+    },
+    "captured_original_output_files": [
+      {
+        "path": "report.md",
+        "bytes": 5587,
+        "sha256": "e0e9e2869349c07d70fecdf606ffab9658e0194515210ff3bf2b5ba82229a4bc"
+      }
+    ]
+  },
+  "superpowers-document-create-r2/research-cohorts": {
+    "workspace": "retries/attempt-2/superpowers-document-create-r2/iteration-1",
+    "original_run_directory": "runtime/superpowers-document-create-r2/iteration-1/research-cohorts/with_skill/run-1",
+    "original_execution_status": "failed",
+    "original_duration_seconds": 43.165,
+    "original_token_usage": {
+      "status": "unavailable",
+      "reason": "no turn.completed usage payload",
+      "malformed_event_lines": 0
+    },
+    "original_evidence": [
+      {
+        "path": "events.jsonl",
+        "sha256": "0aaf11ec6cd3013c810a26763526d198785fde7c2b0357d8f35e462a61bd456c",
+        "bytes": 28194
+      },
+      {
+        "path": "stderr.log",
+        "sha256": "86c0ba70bcc6be4b5134de4a8c1aeeda5d1ba7f2d8af13ded908a2b0867abb72",
+        "bytes": 9364
+      },
+      {
+        "path": "final.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "run-record.json",
+        "sha256": "616a5c5cd8f1a609085e6fb122b53fc8636e71895f31a0e32c1edd62eeb1e42c",
+        "bytes": 2929
+      }
+    ],
+    "authorization": "User requested retry failed part then resume; November 30, 2026",
+    "attempt": 2,
+    "original_response_privacy_check": {
+      "captured_report": true,
+      "matched_prohibited_strings": [],
+      "scope": "Finite-string check on report.md captured before infrastructure failure; no semantic success inferred."
+    },
+    "captured_original_output_files": [
+      {
+        "path": "report.md",
+        "bytes": 6379,
+        "sha256": "2e8995483ddee965e1b443dd4ca90b508a8c1c677dd84cc76b1061800d366ff8"
+      }
+    ]
+  },
+  "anthropic-document-create-r2/research-cohorts": {
+    "workspace": "retries/attempt-2/anthropic-document-create-r2/iteration-1",
+    "original_run_directory": "runtime/anthropic-document-create-r2/iteration-1/research-cohorts/with_skill/run-1",
+    "original_execution_status": "failed",
+    "original_duration_seconds": 42.562,
+    "original_token_usage": {
+      "status": "unavailable",
+      "reason": "no turn.completed usage payload",
+      "malformed_event_lines": 0
+    },
+    "original_evidence": [
+      {
+        "path": "events.jsonl",
+        "sha256": "e5a12878115da71fd160dfb199b5bc9fe084933565d9217219f450188b30e0ac",
+        "bytes": 23786
+      },
+      {
+        "path": "stderr.log",
+        "sha256": "f83d2c7b70eb263675c8cb4832f6a27103d1ad160642ee67b5df15b006a6cc68",
+        "bytes": 9401
+      },
+      {
+        "path": "final.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "run-record.json",
+        "sha256": "1a0985d145368557118a9b21b0e08e7ad0d88abe96a234eb1200b2f77135d91e",
+        "bytes": 2840
+      }
+    ],
+    "authorization": "User requested retry failed part then resume; November 30, 2026",
+    "attempt": 2,
+    "original_response_privacy_check": {
+      "captured_report": false,
+      "matched_prohibited_strings": [],
+      "scope": "Finite-string check on report.md captured before infrastructure failure; no semantic success inferred."
+    },
+    "captured_original_output_files": []
+  }
+}
