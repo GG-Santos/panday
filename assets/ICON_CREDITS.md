@@ -1,10 +1,10 @@
 # Icon credits
 
-The current twelve icons are newly drawn SVG geometry in a unified filled, rounded style. The banners embed the same geometry as the corresponding standalone icons.
+The current twelve standalone SVG icons are the user-supplied files from `Updated Icons`, used verbatim. PNGs are rendered from those files. Main and skill banners preserve the supplied glyph geometry, colors, masks, and proportions, scaling it into their existing icon frames.
 
-Style reference: [UI Rounded by Basicon](https://thenounproject.com/browse/collection-icon/ui-rounded-179889/). No artwork from that collection is embedded in the current icons.
+The supplied files contain no creator or license declarations. No authorship or licensing is inferred here.
 
-The user supplied the following earlier reference artwork to establish the icon subjects. These credits acknowledge those references; their SVG paths are no longer embedded in the current icons:
+Earlier design references (not the source of the current SVG files) included [UI Rounded by Basicon](https://thenounproject.com/browse/collection-icon/ui-rounded-179889/) and the following user-supplied artwork. These credits acknowledge those earlier references:
 
 - **Create**: Created by Meko; from the Noun Project. Supplied source: `create.svg`.
 - **Card**: Created by Icon Pie; from Noun Project. Supplied source: `card.svg`.
