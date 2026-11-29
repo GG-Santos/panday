@@ -1,0 +1,42 @@
+{
+  "study_date": "2026-11-25",
+  "copied_report_sha256": {
+    "metadata-repair-report.md": "8a5fe8fb943340bfa0b7e81382d2a9a0cd77b79b8b9e9426a65bc7dffa87c3c8",
+    "metadata-repair-summary.json": "e07a4855a57a58adc2741bc80cfa4fc31ed99402477dbcdd2915923691f7a523",
+    "reference-comparison-report.md": "45d08902cd2651ab97b729bf593e439b7ecf0d51308befa4b86a1d9b80ca30bc",
+    "reference-comparison-summary.json": "58f861d90f30ba98586521050f878859c3cb0df29640006d164dc1285e79311a"
+  },
+  "references": [
+    {
+      "id": "anthropic-skill-creator",
+      "source": {
+        "kind": "github",
+        "repo": "anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "path": "skills/skill-creator"
+      },
+      "tree_sha256": "20a88fdfae477819d776e4199574fcf3d8b27096d37bcfcf79f12d03a8d9bd64"
+    },
+    {
+      "id": "superpowers-v7-writing-skills",
+      "source": {
+        "kind": "local-cached-github-package",
+        "repo": "obra/superpowers",
+        "tag": "7.0.1",
+        "path": "skills/writing-skills"
+      },
+      "tree_sha256": "244331210fa691dbaa6f2f5811a10e5ec59982ddb77ece05c49b47e026f0d0b9",
+      "source_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b"
+    },
+    {
+      "id": "local-skill-creator",
+      "source": {
+        "kind": "local",
+        "path": ".agents/skills/skill-creator"
+      },
+      "tree_sha256": "34f397c800aa09ce8aa526f5d179d22081c7c611a6d70bdd955803da7cc1329b"
+    }
+  ],
+  "current_create_skill_md_sha256_at_publication": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081",
+  "current_source_is_tested_revision": false
+}

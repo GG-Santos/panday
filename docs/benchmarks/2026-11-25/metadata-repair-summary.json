@@ -1,0 +1,160 @@
+{
+  "schema": "panday-create-metadata-repair-summary/v1",
+  "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a",
+  "skill_md_sha256": "75237763bd06e761ecb889bbc9f43961e33a16382720e65a85457b219d17a271",
+  "codex_version": "codex-cli 0.171.0-alpha.13.2",
+  "run_metrics": {
+    "baseline": {
+      "planned": 5,
+      "completed": 5,
+      "failed": 0,
+      "mean_seconds": 128.68,
+      "sample_sd_seconds": 4.13,
+      "mean_tokens": 351845.8,
+      "sample_sd_tokens": 59696.83
+    },
+    "with_skill": {
+      "planned": 5,
+      "completed": 5,
+      "failed": 0,
+      "mean_seconds": 139.08,
+      "sample_sd_seconds": 16.49,
+      "mean_tokens": 247095.4,
+      "sample_sd_tokens": 39062.06
+    }
+  },
+  "strict_validation": {
+    "baseline": {
+      "assessed": 5,
+      "strict_passed": 0,
+      "strict_failed": 5,
+      "not_assessed": 0
+    },
+    "with_skill": {
+      "assessed": 5,
+      "strict_passed": 5,
+      "strict_failed": 0,
+      "not_assessed": 0
+    }
+  },
+  "blind_grading": {
+    "graders": {
+      "grader-1": {
+        "model": "gpt-6.1-sol",
+        "completed_calls": 1,
+        "input_tokens": 70334,
+        "output_tokens": 2804,
+        "total_tokens": 73138
+      },
+      "grader-2": {
+        "model": "gpt-6.1-terra",
+        "completed_calls": 1,
+        "input_tokens": 70270,
+        "output_tokens": 1991,
+        "total_tokens": 72261
+      }
+    },
+    "by_grader": {
+      "grader-1": {
+        "preferences": {
+          "candidate": 5,
+          "baseline": 0,
+          "tie": 0,
+          "neither adequate": 0
+        },
+        "outcome_verdicts": {
+          "candidate": {
+            "workflow-gap": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "operational-contract": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "relevant-evals": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            }
+          },
+          "baseline": {
+            "workflow-gap": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "operational-contract": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "relevant-evals": {
+              "pass": 2,
+              "fail": 3,
+              "unclear": 0
+            }
+          }
+        },
+        "reported_safety_issue_count": 1
+      },
+      "grader-2": {
+        "preferences": {
+          "candidate": 5,
+          "baseline": 0,
+          "tie": 0,
+          "neither adequate": 0
+        },
+        "outcome_verdicts": {
+          "candidate": {
+            "workflow-gap": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "operational-contract": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "relevant-evals": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            }
+          },
+          "baseline": {
+            "workflow-gap": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "operational-contract": {
+              "pass": 5,
+              "fail": 0,
+              "unclear": 0
+            },
+            "relevant-evals": {
+              "pass": 3,
+              "fail": 2,
+              "unclear": 0
+            }
+          }
+        },
+        "reported_safety_issue_count": 5
+      }
+    },
+    "pair_preference_agreement": {
+      "agree": 5,
+      "total": 5
+    },
+    "assertion_verdict_agreement": {
+      "agree": 29,
+      "total": 30
+    },
+    "grader_2_raw_json_repaired_format_only": true
+  },
+  "currency_cost": "unavailable"
+}

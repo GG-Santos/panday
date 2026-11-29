@@ -1,0 +1,202 @@
+[
+  {
+    "variant": "baseline",
+    "run_id": "run-1",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 126.347,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 260970,
+      "cached_input_tokens": 225408,
+      "output_tokens": 3949,
+      "reasoning_output_tokens": 81,
+      "total_tokens": 264919,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "baseline",
+    "run_id": "run-2",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 124.883,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 359790,
+      "cached_input_tokens": 301696,
+      "output_tokens": 3820,
+      "reasoning_output_tokens": 114,
+      "total_tokens": 363610,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "baseline",
+    "run_id": "run-3",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 130.776,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 405464,
+      "cached_input_tokens": 366464,
+      "output_tokens": 4214,
+      "reasoning_output_tokens": 141,
+      "total_tokens": 409678,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "baseline",
+    "run_id": "run-4",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 134.925,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 395643,
+      "cached_input_tokens": 379136,
+      "output_tokens": 4018,
+      "reasoning_output_tokens": 195,
+      "total_tokens": 399661,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "baseline",
+    "run_id": "run-5",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 126.455,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 317603,
+      "cached_input_tokens": 282112,
+      "output_tokens": 3758,
+      "reasoning_output_tokens": 92,
+      "total_tokens": 321361,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "with_skill",
+    "run_id": "run-1",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 149.952,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 184345,
+      "cached_input_tokens": 129024,
+      "output_tokens": 3914,
+      "reasoning_output_tokens": 58,
+      "total_tokens": 188259,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "with_skill",
+    "run_id": "run-2",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 152.66,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 223296,
+      "cached_input_tokens": 187776,
+      "output_tokens": 5713,
+      "reasoning_output_tokens": 232,
+      "total_tokens": 229009,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "with_skill",
+    "run_id": "run-3",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 118.03,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 260997,
+      "cached_input_tokens": 224256,
+      "output_tokens": 4310,
+      "reasoning_output_tokens": 57,
+      "total_tokens": 265307,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "with_skill",
+    "run_id": "run-4",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 124.418,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 283684,
+      "cached_input_tokens": 249600,
+      "output_tokens": 4155,
+      "reasoning_output_tokens": 61,
+      "total_tokens": 287839,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  },
+  {
+    "variant": "with_skill",
+    "run_id": "run-5",
+    "execution_status": "completed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "codex_version": "codex-cli 0.171.0-alpha.13.2",
+    "duration_seconds": 150.36,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 260019,
+      "cached_input_tokens": 225280,
+      "output_tokens": 5044,
+      "reasoning_output_tokens": 128,
+      "total_tokens": 265063,
+      "malformed_event_lines": 0
+    },
+    "skill_tree_sha256": "19d8882e4ee96188564d8be9252d0cdea330faf66fca4bcb2cfd1607cc6a616a"
+  }
+]

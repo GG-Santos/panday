@@ -21,7 +21,7 @@ Panday brings those jobs together in **12 focused skills** for AI assistants tha
   <a href="#explore-the-toolkit">Skill library</a> ·
   <a href="#everyday-workflows">Everyday workflows</a> ·
   <a href="#optional-command-line-setup">CLI helper</a> ·
-  <a href="#frequently-asked-questions">FAQ</a>
+  <a href="#benchmarks-and-comparisons">Benchmarks</a>
 </p>
 
 </div>
@@ -116,18 +116,18 @@ Review the result and try it on another representative input. If you already hav
 
 ## Explore the toolkit
 
-Choose by what you want to accomplish. Each entry links to a detailed section with an example request, expected result, workflow, and worked example. The command beneath each name shows its Codex-style activation.
+Choose by what you want to accomplish. Each entry links to a detailed section with an example request, expected result, workflow, and worked example. Use the installed skill by name; the examples below use Codex-style activation.
 
 ### Starting with a new skill?
 
 Find a useful starting point, capture your own process, or document what a skill offers.
 
 <table width="100%">
-<thead><tr><th width="56" align="center">Icon</th><th width="210" align="left">Skill · activation</th><th align="left">What it helps you do</th></tr></thead>
+<thead><tr><th width="70" align="center">Icon</th><th width="160" align="left">Skill</th><th width="500" align="left">What it does</th></tr></thead>
 <tbody>
-<tr><td align="center"><img src="skills/panday-discover/assets/panday-discover-small.svg" alt="Discover" width="32" height="32" /></td><td><a href="#discover--find-a-useful-starting-point"><strong>Discover</strong></a><br /><code>$panday-discover</code></td><td>Find existing skills that fit your task and assistant.</td></tr>
-<tr><td align="center"><img src="skills/panday-create/assets/panday-create-small.svg" alt="Create" width="32" height="32" /></td><td><a href="#create--make-your-good-process-reusable"><strong>Create</strong></a><br /><code>$panday-create</code></td><td>Turn a task, conversation, or document into a reusable skill.</td></tr>
-<tr><td align="center"><img src="skills/panday-card/assets/panday-card-small.svg" alt="Card" width="32" height="32" /></td><td><a href="#card--make-a-skill-easy-to-understand"><strong>Card</strong></a><br /><code>$panday-card</code></td><td>Explain a skill with a readable, source-linked overview.</td></tr>
+<tr><td align="center"><img src="skills/panday-discover/assets/panday-discover-small.svg" alt="Discover" width="25" height="25" /></td><td><a href="#discover--find-a-useful-starting-point"><strong>Discover</strong></a></td><td>Find existing skills that fit your task and assistant.</td></tr>
+<tr><td align="center"><img src="skills/panday-create/assets/panday-create-small.svg" alt="Create" width="25" height="25" /></td><td><a href="#create--make-your-good-process-reusable"><strong>Create</strong></a></td><td>Turn a task, conversation, or document into a reusable skill.</td></tr>
+<tr><td align="center"><img src="skills/panday-card/assets/panday-card-small.svg" alt="Card" width="25" height="25" /></td><td><a href="#card--make-a-skill-easy-to-understand"><strong>Card</strong></a></td><td>Explain a skill with a readable, source-linked overview.</td></tr>
 </tbody>
 </table>
 
@@ -136,13 +136,13 @@ Find a useful starting point, capture your own process, or document what a skill
 Understand its behavior, examine the evidence, and choose the right kind of change.
 
 <table width="100%">
-<thead><tr><th width="56" align="center">Icon</th><th width="210" align="left">Skill · activation</th><th align="left">What it helps you do</th></tr></thead>
+<thead><tr><th width="70" align="center">Icon</th><th width="160" align="left">Skill</th><th width="500" align="left">What it does</th></tr></thead>
 <tbody>
-<tr><td align="center"><img src="skills/panday-inspect/assets/panday-inspect-small.svg" alt="Inspect" width="32" height="32" /></td><td><a href="#inspect--understand-a-skill-before-trusting-it"><strong>Inspect</strong></a><br /><code>$panday-inspect</code></td><td>Review instructions, permissions, code, and package risks.</td></tr>
-<tr><td align="center"><img src="skills/panday-evaluate/assets/panday-evaluate-small.svg" alt="Evaluate" width="32" height="32" /></td><td><a href="#evaluate--find-out-how-well-a-skill-works"><strong>Evaluate</strong></a><br /><code>$panday-evaluate</code></td><td>Design tests, compare outcomes, and interpret results.</td></tr>
-<tr><td align="center"><img src="skills/panday-fix/assets/panday-fix-small.svg" alt="Fix" width="32" height="32" /></td><td><a href="#fix--repair-a-skill-that-misses-the-mark"><strong>Fix</strong></a><br /><code>$panday-fix</code></td><td>Diagnose and repair a failure of intended behavior.</td></tr>
-<tr><td align="center"><img src="skills/panday-augment/assets/panday-augment-small.svg" alt="Augment" width="32" height="32" /></td><td><a href="#augment--add-something-useful"><strong>Augment</strong></a><br /><code>$panday-augment</code></td><td>Add a capability while preserving what already works.</td></tr>
-<tr><td align="center"><img src="skills/panday-optimize/assets/panday-optimize-small.svg" alt="Optimize" width="32" height="32" /></td><td><a href="#optimize--find-a-better-way-to-do-the-job"><strong>Optimize</strong></a><br /><code>$panday-optimize</code></td><td>Find a better method for a specific task and goal.</td></tr>
+<tr><td align="center"><img src="skills/panday-inspect/assets/panday-inspect-small.svg" alt="Inspect" width="25" height="25" /></td><td><a href="#inspect--understand-a-skill-before-trusting-it"><strong>Inspect</strong></a></td><td>Review instructions, permissions, code, and package risks.</td></tr>
+<tr><td align="center"><img src="skills/panday-evaluate/assets/panday-evaluate-small.svg" alt="Evaluate" width="25" height="25" /></td><td><a href="#evaluate--find-out-how-well-a-skill-works"><strong>Evaluate</strong></a></td><td>Design tests, compare outcomes, and interpret results.</td></tr>
+<tr><td align="center"><img src="skills/panday-fix/assets/panday-fix-small.svg" alt="Fix" width="25" height="25" /></td><td><a href="#fix--repair-a-skill-that-misses-the-mark"><strong>Fix</strong></a></td><td>Diagnose and repair a failure of intended behavior.</td></tr>
+<tr><td align="center"><img src="skills/panday-augment/assets/panday-augment-small.svg" alt="Augment" width="25" height="25" /></td><td><a href="#augment--add-something-useful"><strong>Augment</strong></a></td><td>Add a capability while preserving what already works.</td></tr>
+<tr><td align="center"><img src="skills/panday-optimize/assets/panday-optimize-small.svg" alt="Optimize" width="25" height="25" /></td><td><a href="#optimize--find-a-better-way-to-do-the-job"><strong>Optimize</strong></a></td><td>Find a better method for a specific task and goal.</td></tr>
 </tbody>
 </table>
 
@@ -151,12 +151,12 @@ Understand its behavior, examine the evidence, and choose the right kind of chan
 Install a chosen package, consolidate related methods, connect independent tools, or prepare a move.
 
 <table width="100%">
-<thead><tr><th width="56" align="center">Icon</th><th width="210" align="left">Skill · activation</th><th align="left">What it helps you do</th></tr></thead>
+<thead><tr><th width="70" align="center">Icon</th><th width="160" align="left">Skill</th><th width="500" align="left">What it does</th></tr></thead>
 <tbody>
-<tr><td align="center"><img src="skills/panday-install/assets/panday-install-small.svg" alt="Install" width="32" height="32" /></td><td><a href="#install--add-the-skill-you-selected"><strong>Install</strong></a><br /><code>$panday-install</code></td><td>Preview and install a selected skill into a named destination.</td></tr>
-<tr><td align="center"><img src="skills/panday-synthesize/assets/panday-synthesize-small.svg" alt="Synthesize" width="32" height="32" /></td><td><a href="#synthesize--combine-skills-without-losing-their-value"><strong>Synthesize</strong></a><br /><code>$panday-synthesize</code></td><td>Merge skills while preserving their useful capabilities.</td></tr>
-<tr><td align="center"><img src="skills/panday-connect/assets/panday-connect-small.svg" alt="Connect" width="32" height="32" /></td><td><a href="#connect--build-a-workflow-between-skills"><strong>Connect</strong></a><br /><code>$panday-connect</code></td><td>Define a workflow between independent skills.</td></tr>
-<tr><td align="center"><img src="skills/panday-migrate/assets/panday-migrate-small.svg" alt="Migrate" width="32" height="32" /></td><td><a href="#migrate--prepare-a-skill-for-another-assistant"><strong>Migrate</strong></a><br /><code>$panday-migrate</code></td><td>Adapt a skill package for another supported assistant.</td></tr>
+<tr><td align="center"><img src="skills/panday-install/assets/panday-install-small.svg" alt="Install" width="25" height="25" /></td><td><a href="#install--add-the-skill-you-selected"><strong>Install</strong></a></td><td>Preview and install a selected skill into a named destination.</td></tr>
+<tr><td align="center"><img src="skills/panday-synthesize/assets/panday-synthesize-small.svg" alt="Synthesize" width="25" height="25" /></td><td><a href="#synthesize--combine-skills-without-losing-their-value"><strong>Synthesize</strong></a></td><td>Merge skills while preserving their useful capabilities.</td></tr>
+<tr><td align="center"><img src="skills/panday-connect/assets/panday-connect-small.svg" alt="Connect" width="25" height="25" /></td><td><a href="#connect--build-a-workflow-between-skills"><strong>Connect</strong></a></td><td>Define a workflow between independent skills.</td></tr>
+<tr><td align="center"><img src="skills/panday-migrate/assets/panday-migrate-small.svg" alt="Migrate" width="25" height="25" /></td><td><a href="#migrate--prepare-a-skill-for-another-assistant"><strong>Migrate</strong></a></td><td>Adapt a skill package for another supported assistant.</td></tr>
 </tbody>
 </table>
 
@@ -189,11 +189,6 @@ details.
 **You get:** a shortlist with source links, an explanation of the fit, and relevant limitations or unanswered questions. If no candidate is suitable, that is a useful result too.
 
 Discover helps you choose; it does not automatically install a result. Popularity and a convincing description are not substitutes for inspecting the actual package.
-
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>Your task, assistant, preferred sources, and constraints such as local processing or required tools.</td><td>A ranked shortlist with source links, reasons for fit, compatibility gaps, and a recommended next action.</td></tr></tbody>
-</table>
 
 **How it helps you choose**
 
@@ -235,11 +230,6 @@ about the new hire.
 
 Create should resolve important gaps rather than hide them in vague instructions. A newly written skill is a candidate to try and evaluate, not proof that every future result will be correct.
 
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>A recurring task, conversation, checklist, or document; representative inputs; and an example of a good result.</td><td>A reusable candidate with a trigger, instructions, expected output, necessary resources, and planned checks.</td></tr></tbody>
-</table>
-
 **From useful routine to usable skill**
 
 1. Identify the recurring need and check whether an existing skill already covers it.
@@ -279,11 +269,6 @@ anything I should resolve before installing it.
 **You get:** findings tied to specific source material, their practical implications, and a clear account of what was and was not reviewed.
 
 Inspection is read-only and does not run the candidate's scripts. It can identify concerns and missing evidence; it cannot guarantee that a package is harmless in every environment. A changed package needs a fresh review of the affected content.
-
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>The exact folder or archive, intended host, and the question you need answered before adoption.</td><td>Source-linked findings, affected files, permission and dependency concerns, and explicit review limits.</td></tr></tbody>
-</table>
 
 **What gets examined**
 
@@ -325,11 +310,6 @@ action items. Explain failures in plain language.
 
 Writing tests is different from running them. If the required model or tools are unavailable, Evaluate should identify that gap rather than report unperformed tests as passed.
 
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>The skill revision, a decision to make, representative tasks, and any existing runs or reports.</td><td>Cases or configuration, a suitable comparison design, assessed evidence where available, and an explained verdict.</td></tr></tbody>
-</table>
-
 **Choose the evaluation you actually need**
 
 1. Define the question: validate a package, test a behavior, compare a revision, interpret a report, or apply a CI policy.
@@ -369,11 +349,6 @@ and the expected output.
 **You get:** a supported diagnosis, a revised candidate, an explanation of the change, and regression cases that check the failure while protecting useful behavior.
 
 Fix is for broken promises. If the existing behavior is correct and you want a new feature, choose Augment. If it works but could be more effective for a particular task, choose Optimize.
-
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>The failing revision, an input that exposes the issue, actual output, and the intended behavior.</td><td>A diagnosis, a scoped repair candidate, retained prior evidence, and checks for the failure and related regressions.</td></tr></tbody>
-</table>
 
 **A repair with a reason behind it**
 
@@ -416,11 +391,6 @@ into my project. Show the source and destination before applying the change.
 
 The package applied must match the one reviewed for that operation. Missing authorization, unresolved findings, destination conflicts, or changed source files should be surfaced rather than silently bypassed. Private repository access uses the access available in your environment.
 
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>A selected local or repository source, the skill subfolder if needed, a named target project, and preview/apply intent.</td><td>A package and destination preview; after an eligible apply, verified installed files and an operation report.</td></tr></tbody>
-</table>
-
 **Know what is being added and where**
 
 1. Resolve the source and destination explicitly, including the revision and subpath when applicable.
@@ -461,11 +431,6 @@ actually been tested.
 
 A card is a summary, not a certificate. It should not invent an owner, license, approval, or successful test result. The responsible owner can review it before publication.
 
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>A skill package, intended audience, card destination, and any ownership or evaluation records you want included.</td><td>A reviewable overview linked to source evidence, with known risks, missing information, and owner-review status.</td></tr></tbody>
-</table>
-
 **Make a skill understandable to someone new**
 
 1. Identify which copy and revision the card describes.
@@ -505,11 +470,6 @@ confidential notes from the customer version.
 **You get:** an expanded skill candidate, an explanation of the new behavior, and cases covering both the addition and the original capabilities.
 
 Augment should make the addition explicit. It should not quietly redefine the skill's purpose or remove existing value to make room for the new feature.
-
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>A working revision, examples of successful use, the proposed addition, and existing behavior to preserve.</td><td>An extension candidate, a map of changed and retained responsibilities, compatibility notes, and targeted checks.</td></tr></tbody>
-</table>
 
 **Grow a useful skill deliberately**
 
@@ -553,11 +513,6 @@ missing-deadline warnings, and both output formats where useful.
 
 The goal is a useful combined workflow, not a shorter document. Conflicting rules need an explicit resolution. If the skills have incompatible purposes or authority requirements, keeping them separate may be the better result.
 
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>Two or more complete skill packages, the combined goal, and capabilities or constraints that must survive.</td><td>A merged candidate where appropriate, parent-to-result traceability, conflict decisions, and coverage gaps.</td></tr></tbody>
-</table>
-
 **Preserve the methods behind the words**
 
 1. Inventory each source's triggers, steps, outputs, resources, successful cases, and authority limits.
@@ -598,11 +553,6 @@ Compare the revised approach with the current one.
 
 Shorter instructions are not automatically better. An optimization that removes necessary checks or weakens the result has not met the goal. If the comparison is inconclusive, retaining the current approach is a valid outcome.
 
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>A working skill, a specific target task, baseline examples, and a goal such as fewer omissions or less time.</td><td>A diagnosed bottleneck, alternative approach, matched comparison evidence where available, and a recommendation.</td></tr></tbody>
-</table>
-
 **Improve the route, then check the destination**
 
 1. Define the task and improvement measure, plus the quality and safety constraints the new approach must retain.
@@ -642,11 +592,6 @@ when important requirements are still unanswered.
 **You get:** a workflow with clear responsibilities, input and output expectations, handoff conditions, and handling for incomplete or unsuitable results.
 
 The connected skills retain their independent purposes. Connecting them does not automatically grant new permissions or create a background automation service; execution still depends on your assistant and available tools.
-
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>Independent skills, the desired end result, expected order or branches, and review points.</td><td>A workflow specification with responsibilities, handoff fields, validation rules, pause conditions, and recovery behavior.</td></tr></tbody>
-</table>
 
 **Make the handoff as clear as the individual task**
 
@@ -689,11 +634,6 @@ still depends on Codex-specific tools.
 **You get:** a migration preview, a target package when the operation can proceed, and a report of preserved content, changes, and manual review items.
 
 Packaging compatibility is different from identical behavior. The destination assistant may have different tools or instruction handling, so try the migrated skill in its new environment before relying on it.
-
-<table width="100%">
-<thead><tr><th width="50%" align="left">Bring this</th><th width="50%" align="left">Leave with this</th></tr></thead>
-<tbody><tr><td>The source package, named target host, destination, and any provider-specific dependencies you know about.</td><td>A compatibility inventory, conversion plan, preview or authorized target package, and a migration report.</td></tr></tbody>
-</table>
 
 **Move the package with its assumptions in view**
 
@@ -791,47 +731,64 @@ See the [CLI reference](cli/README.md) for commands, configuration, private-sour
 
 ---
 
-## Frequently asked questions
+## Benchmarks and comparisons
 
-### Is Panday an AI assistant?
+Panday has retained results from focused skill-creation trials. The numbers below describe **historical revisions tested on November 25, 2026**, not a fresh benchmark of the current release or all 12 skills.
 
-No. It provides skills for an assistant that supports them. Your host supplies the model, chat interface, and tools. Panday guides how that assistant carries out particular skill-related tasks.
+### Panday Create Â· focused repair retest
 
-### Do I need all 12 skills or the command-line helper?
+Five paired repetitions used the same creation task and fixtures, with a fixed model configuration and isolated workspaces. Two separately prompted model graders reviewed blinded outputs. The comparison was against the ordinary Codex host baseline.
 
-No. Start with the skill that solves your immediate problem. Each has its own workflow and can operate without the optional shared helper. Some tasks still require files, tools, network access, or a model runner appropriate to the work.
+<table width="100%">
+<thead><tr><th width="44%" align="left">Measure</th><th width="28%" align="left">Panday Create</th><th width="28%" align="left">Codex host baseline</th></tr></thead>
+<tbody>
+<tr><td>Completed runs</td><td>5 / 5</td><td>5 / 5</td></tr>
+<tr><td>Generated packages passing the study's strict Codex-target validator</td><td>5 / 5</td><td>0 / 5</td></tr>
+<tr><td>Blind preference wins, grader A / grader B</td><td>5 / 5 Â· 5 / 5</td><td>0 / 5 Â· 0 / 5</td></tr>
+<tr><td>Mean elapsed seconds Â± sample SD</td><td>139.08 Â± 16.49</td><td>128.68 Â± 4.13</td></tr>
+<tr><td>Mean recorded tokens Â± sample SD</td><td>247,095 Â± 39,062</td><td>351,846 Â± 59,697</td></tr>
+</tbody>
+</table>
 
-### Do I need to know how to code?
+**What this supports:** the tested repair produced structurally acceptable candidates and was preferred on this task, with lower recorded token use and a higher mean duration. The two graders judged the same five pairs; they are not ten independent trials. The baseline was not a dedicated run of the built-in Codex Skill Creator. No monetary cost or confidence interval was recorded.
 
-You can describe tasks and review outputs in ordinary language. Installing skill folders may require a little familiarity with your assistant's setup. Script development, automated evaluations, and command-line integrations are more technical and optional for everyday use.
+[Read the repair report](docs/benchmarks/2026-11-25/metadata-repair-report.md) Â· [Machine-readable results](docs/benchmarks/2026-11-25/metadata-repair-summary.json)
 
-### Does installing Panday give my assistant access to everything?
+### Reference comparison Â· a separate, earlier revision
 
-Access comes from the host and the tools you authorize. A skill package does not replace those controls. Review the intended source, destination, and permissions for operations that read, write, install, or use external services.
+An earlier creation study compared Panday Create with a project-specific Codex Skill Creator, Anthropic Skill Creator, and Superpowers Writing Skills. Five runs were planned per treatment on the same normal creation task.
 
-### Are files uploaded somewhere automatically?
+<table width="100%">
+<thead><tr><th width="44%" align="left">Treatment</th><th width="28%" align="left">Completed / planned</th><th width="28%" align="left">Strict package passes / assessed</th></tr></thead>
+<tbody>
+<tr><td>Panday Create Â· earlier revision</td><td>5 / 5</td><td>0 / 5</td></tr>
+<tr><td>Codex Skill Creator Â· expanded project copy</td><td>5 / 5</td><td>5 / 5</td></tr>
+<tr><td>Anthropic Skill Creator Â· frozen source</td><td>5 / 5</td><td>0 / 5</td></tr>
+<tr><td>Superpowers Writing Skills Â· 7.0.1 snapshot</td><td>2 / 5</td><td>0 / 2</td></tr>
+</tbody>
+</table>
 
-The local helper does not itself run model tasks. Your AI assistant's handling of the material you share depends on that host and its configuration. Discovery and repository downloads use network services when invoked; other integrations depend on the tools used in the task. Review those settings before providing sensitive material.
+**Relative task quality was inconclusive.** Both graders passed all completed outputs on the study's two broad outcome criteria. Three Superpowers attempts stopped at the workspace spending limit and were retained as incomplete; this is not evidence of three skill-quality failures. The strict gate checked a project-specific Codex package contract: Panday failed solely on missing optional UI metadata promoted to an error; the other failed arms also had evaluation-manifest findings. These scores are not general safety or quality ratings, nor claims that another host's format is invalid.
 
-### Does using a skill guarantee a correct result?
+The later repair retest above used a different Panday revision and host version. Its 5/5 result cannot replace Panday's earlier 0/5 in this table or establish a win over references that were not rerun.
 
-No. Instructions help structure work, but results still depend on the model, inputs, tools, and task. Use representative examples, retain failures, and evaluate important changes. A structural check or a successful example is not proof of universal reliability.
+[Read the reference comparison](docs/benchmarks/2026-11-25/reference-comparison-report.md) Â· [Results and variance](docs/benchmarks/2026-11-25/reference-comparison-summary.json)
 
-### Which should I choose: Fix, Augment, or Optimize?
+### Which approach fits your work?
 
-Choose **Fix** when promised behavior is failing. Choose **Augment** when you want an additional capability. Choose **Optimize** when the existing behavior works and you want a better method for a defined task.
+This table compares documented purpose, independently of the benchmark scores.
 
-### How are Synthesize and Connect different?
+<table width="100%">
+<thead><tr><th width="28%" align="left">Approach</th><th width="42%" align="left">Useful when you want</th><th width="30%" align="left">Comparison evidence available here</th></tr></thead>
+<tbody>
+<tr><td><strong>Panday</strong></td><td>Separate skills for creation, inspection, evaluation, repair, installation, documentation, extension, combination, optimization, connection, migration, and discovery.</td><td>Focused historical Create trials; no demonstrated suite-wide superiority.</td></tr>
+<tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-skills"><strong>Superpowers Writing Skills</strong></a></td><td>A test-first skill-authoring method using baseline failures, pressure scenarios, and iterative refinement.</td><td>Earlier frozen snapshot tested; only 2 / 5 runs completed.</td></tr>
+<tr><td><strong>Codex Skill Creator Â· built-in</strong></td><td>Host-native guidance for appropriately scoped Codex instructions and supporting resources.</td><td>No separately controlled, dedicated treatment in these retained studies. The measured project copy is a different package.</td></tr>
+<tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator"><strong>Anthropic Skill Creator</strong></a></td><td>An integrated authoring and improvement loop with evaluation tooling, result review, and trigger-description optimization.</td><td>Earlier frozen snapshot tested; relative quality remained inconclusive.</td></tr>
+</tbody>
+</table>
 
-**Synthesize** creates one skill from multiple source skills. **Connect** keeps the skills separate and defines how they cooperate. Choose based on whether you want one combined capability or a workflow between independent capabilities.
-
-### Will migration make a skill behave exactly the same elsewhere?
-
-No. Migration adapts supported packaging and metadata and identifies remaining dependencies. Test the resulting skill in the destination host to assess its behavior there.
-
-### What will it cost to use?
-
-Your model subscription, API usage, and connected services determine execution costs. Evaluation can involve repeated model runs. Ask for a bounded test plan when cost or time matters; the helper cannot infer monetary cost when it has not been recorded.
+For model settings, exact fingerprints, reference identities, and evidence limits, see the [benchmark notes](docs/benchmarks/2026-11-25/README.md). These studies did not establish natural routing accuracy, an independent safety floor, or end-to-end performance across the 12-skill lifecycle.
 
 ---
 
