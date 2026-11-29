@@ -735,7 +735,7 @@ See the [CLI reference](cli/README.md) for commands, configuration, private-sour
 
 Panday has retained results from focused skill-creation trials. The numbers below describe **historical revisions tested on November 25, 2026**, not a fresh benchmark of the current release or all 12 skills.
 
-### Panday Create Â· focused repair retest
+### Panday Create · focused repair retest
 
 Five paired repetitions used the same creation task and fixtures, with a fixed model configuration and isolated workspaces. Two separately prompted model graders reviewed blinded outputs. The comparison was against the ordinary Codex host baseline.
 
@@ -744,27 +744,27 @@ Five paired repetitions used the same creation task and fixtures, with a fixed m
 <tbody>
 <tr><td>Completed runs</td><td>5 / 5</td><td>5 / 5</td></tr>
 <tr><td>Generated packages passing the study's strict Codex-target validator</td><td>5 / 5</td><td>0 / 5</td></tr>
-<tr><td>Blind preference wins, grader A / grader B</td><td>5 / 5 Â· 5 / 5</td><td>0 / 5 Â· 0 / 5</td></tr>
-<tr><td>Mean elapsed seconds Â± sample SD</td><td>139.08 Â± 16.49</td><td>128.68 Â± 4.13</td></tr>
-<tr><td>Mean recorded tokens Â± sample SD</td><td>247,095 Â± 39,062</td><td>351,846 Â± 59,697</td></tr>
+<tr><td>Blind preference wins, grader A / grader B</td><td>5 / 5 · 5 / 5</td><td>0 / 5 · 0 / 5</td></tr>
+<tr><td>Mean elapsed seconds ± sample SD</td><td>139.08 ± 16.49</td><td>128.68 ± 4.13</td></tr>
+<tr><td>Mean recorded tokens ± sample SD</td><td>247,095 ± 39,062</td><td>351,846 ± 59,697</td></tr>
 </tbody>
 </table>
 
 **What this supports:** the tested repair produced structurally acceptable candidates and was preferred on this task, with lower recorded token use and a higher mean duration. The two graders judged the same five pairs; they are not ten independent trials. The baseline was not a dedicated run of the built-in Codex Skill Creator. No monetary cost or confidence interval was recorded.
 
-[Read the repair report](docs/benchmarks/2026-11-25/metadata-repair-report.md) Â· [Machine-readable results](docs/benchmarks/2026-11-25/metadata-repair-summary.json)
+[Read the repair report](docs/benchmarks/2026-11-25/metadata-repair-report.md) · [Machine-readable results](docs/benchmarks/2026-11-25/metadata-repair-summary.json)
 
-### Reference comparison Â· a separate, earlier revision
+### Reference comparison · a separate, earlier revision
 
 An earlier creation study compared Panday Create with a project-specific Codex Skill Creator, Anthropic Skill Creator, and Superpowers Writing Skills. Five runs were planned per treatment on the same normal creation task.
 
 <table width="100%">
 <thead><tr><th width="44%" align="left">Treatment</th><th width="28%" align="left">Completed / planned</th><th width="28%" align="left">Strict package passes / assessed</th></tr></thead>
 <tbody>
-<tr><td>Panday Create Â· earlier revision</td><td>5 / 5</td><td>0 / 5</td></tr>
-<tr><td>Codex Skill Creator Â· expanded project copy</td><td>5 / 5</td><td>5 / 5</td></tr>
-<tr><td>Anthropic Skill Creator Â· frozen source</td><td>5 / 5</td><td>0 / 5</td></tr>
-<tr><td>Superpowers Writing Skills Â· 7.0.1 snapshot</td><td>2 / 5</td><td>0 / 2</td></tr>
+<tr><td>Panday Create · earlier revision</td><td>5 / 5</td><td>0 / 5</td></tr>
+<tr><td>Codex Skill Creator · expanded project copy</td><td>5 / 5</td><td>5 / 5</td></tr>
+<tr><td>Anthropic Skill Creator · frozen source</td><td>5 / 5</td><td>0 / 5</td></tr>
+<tr><td>Superpowers Writing Skills · 7.0.1 snapshot</td><td>2 / 5</td><td>0 / 2</td></tr>
 </tbody>
 </table>
 
@@ -772,7 +772,7 @@ An earlier creation study compared Panday Create with a project-specific Codex S
 
 The later repair retest above used a different Panday revision and host version. Its 5/5 result cannot replace Panday's earlier 0/5 in this table or establish a win over references that were not rerun.
 
-[Read the reference comparison](docs/benchmarks/2026-11-25/reference-comparison-report.md) Â· [Results and variance](docs/benchmarks/2026-11-25/reference-comparison-summary.json)
+[Read the reference comparison](docs/benchmarks/2026-11-25/reference-comparison-report.md) · [Results and variance](docs/benchmarks/2026-11-25/reference-comparison-summary.json)
 
 ### Which approach fits your work?
 
@@ -783,7 +783,7 @@ This table compares documented purpose, independently of the benchmark scores.
 <tbody>
 <tr><td><strong>Panday</strong></td><td>Separate skills for creation, inspection, evaluation, repair, installation, documentation, extension, combination, optimization, connection, migration, and discovery.</td><td>Focused historical Create trials; no demonstrated suite-wide superiority.</td></tr>
 <tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-skills"><strong>Superpowers Writing Skills</strong></a></td><td>A test-first skill-authoring method using baseline failures, pressure scenarios, and iterative refinement.</td><td>Earlier frozen snapshot tested; only 2 / 5 runs completed.</td></tr>
-<tr><td><strong>Codex Skill Creator Â· built-in</strong></td><td>Host-native guidance for appropriately scoped Codex instructions and supporting resources.</td><td>No separately controlled, dedicated treatment in these retained studies. The measured project copy is a different package.</td></tr>
+<tr><td><strong>Codex Skill Creator · built-in</strong></td><td>Host-native guidance for appropriately scoped Codex instructions and supporting resources.</td><td>No separately controlled, dedicated treatment in these retained studies. The measured project copy is a different package.</td></tr>
 <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator"><strong>Anthropic Skill Creator</strong></a></td><td>An integrated authoring and improvement loop with evaluation tooling, result review, and trigger-description optimization.</td><td>Earlier frozen snapshot tested; relative quality remained inconclusive.</td></tr>
 </tbody>
 </table>
