@@ -98,7 +98,7 @@ Each section explains the result you can ask for, what to provide, and how the w
 
 <a id="discover--find-a-useful-starting-point"></a>
 
-<img src="skills/panday-discover/assets/panday-discover-banner-27e9661c1e.svg" alt="Panday Discover banner" width="100%">
+<img src="skills/panday-discover/assets/panday-discover-banner-444f7fe00b.svg" alt="Panday Discover banner" width="100%">
 
 **Look for a suitable existing skill before spending time building one.** Discover turns your task into a focused search and helps compare the candidates it finds.
 
@@ -139,7 +139,7 @@ Discover helps you choose; it does not automatically install a result. Popularit
 
 <a id="create--make-your-good-process-reusable"></a>
 
-<img src="skills/panday-create/assets/panday-create-banner-94851bcc23.svg" alt="Panday Create banner" width="100%">
+<img src="skills/panday-create/assets/panday-create-banner-5ccbe78c08.svg" alt="Panday Create banner" width="100%">
 
 **Turn a recurring task, a useful conversation, or a document into a skill.** Create helps identify the repeatable method and express it as clear instructions with the supporting materials it needs.
 
@@ -180,7 +180,7 @@ Create should resolve important gaps rather than hide them in vague instructions
 
 <a id="inspect--understand-a-skill-before-trusting-it"></a>
 
-<img src="skills/panday-inspect/assets/panday-inspect-banner-01ec2fc739.svg" alt="Panday Inspect banner" width="100%">
+<img src="skills/panday-inspect/assets/panday-inspect-banner-fe2c3d472f.svg" alt="Panday Inspect banner" width="100%">
 
 **Look beyond the description and examine what a skill actually asks your assistant to do.** Inspect reviews the source files for suspicious instructions, excessive permissions, unsafe dependencies, and other concerns.
 
@@ -221,7 +221,7 @@ Inspection is read-only and does not run the candidate's scripts. It can identif
 
 <a id="evaluate--find-out-how-well-a-skill-works"></a>
 
-<img src="skills/panday-evaluate/assets/panday-evaluate-banner-5d8f513249.svg" alt="Panday Evaluate banner" width="100%">
+<img src="skills/panday-evaluate/assets/panday-evaluate-banner-e87e09e7dd.svg" alt="Panday Evaluate banner" width="100%">
 
 **Replace “it seems good” with examples and results you can examine.** Evaluate helps write test cases, validate evaluation files, compare outputs, interpret benchmark reports, and define quality checks.
 
@@ -262,7 +262,7 @@ Writing tests is different from running them. If the required model or tools are
 
 <a id="fix--repair-a-skill-that-misses-the-mark"></a>
 
-<img src="skills/panday-fix/assets/panday-fix-banner-5b5bbfe102.svg" alt="Panday Fix banner" width="100%">
+<img src="skills/panday-fix/assets/panday-fix-banner-43e8ef410e.svg" alt="Panday Fix banner" width="100%">
 
 **Address a failure in what a skill is already supposed to do.** Fix starts with a reproducible problem, identifies the likely cause, and makes a targeted correction.
 
@@ -305,7 +305,7 @@ If the skill never promised carry-over behavior, discuss that as a capability ad
 
 <a id="install--add-the-skill-you-selected"></a>
 
-<img src="skills/panday-install/assets/panday-install-banner-bdd56b2212.svg" alt="Panday Install banner" width="100%">
+<img src="skills/panday-install/assets/panday-install-banner-5a3d5f38f3.svg" alt="Panday Install banner" width="100%">
 
 **Move a chosen skill into the right place with a clear preview of the change.** Install supports selected local packages and repository sources, including private repositories when access is available.
 
@@ -346,7 +346,7 @@ The package applied must match the one reviewed for that operation. Missing auth
 
 <a id="card--make-a-skill-easy-to-understand"></a>
 
-<img src="skills/panday-card/assets/panday-card-banner-b7c5a6813a.svg" alt="Panday Card banner" width="100%">
+<img src="skills/panday-card/assets/panday-card-banner-3a8ab1f0b2.svg" alt="Panday Card banner" width="100%">
 
 **Create a readable overview for the next person who encounters a skill.** Card summarizes its purpose, use, ownership, permissions, evidence, and known limitations from available sources.
 
@@ -387,7 +387,7 @@ A card is a summary, not a certificate. It should not invent an owner, license, 
 
 <a id="augment--add-something-useful"></a>
 
-<img src="skills/panday-augment/assets/panday-augment-banner-1ba8a35fca.svg" alt="Panday Augment banner" width="100%">
+<img src="skills/panday-augment/assets/panday-augment-banner-a49531d5e7.svg" alt="Panday Augment banner" width="100%">
 
 **Extend a working skill while keeping the behavior you already value.** Augment adds a justified capability and checks how it interacts with the existing workflow.
 
@@ -430,7 +430,7 @@ The extension record makes those behavior changes and checks visible to the owne
 
 <a id="synthesize--combine-skills-without-losing-their-value"></a>
 
-<img src="skills/panday-synthesize/assets/panday-synthesize-banner-95252004dd.svg" alt="Panday Synthesize banner" width="100%">
+<img src="skills/panday-synthesize/assets/panday-synthesize-banner-48153dba42.svg" alt="Panday Synthesize banner" width="100%">
 
 **Bring overlapping skills into one coherent skill while preserving what each contributes.** Synthesize examines the source skills before deciding how their instructions and resources fit together.
 
@@ -471,7 +471,7 @@ The goal is a useful combined workflow, not a shorter document. Conflicting rule
 
 <a id="optimize--find-a-better-way-to-do-the-job"></a>
 
-<img src="skills/panday-optimize/assets/panday-optimize-banner-9bcb20fd25.svg" alt="Panday Optimize banner" width="100%">
+<img src="skills/panday-optimize/assets/panday-optimize-banner-1a0c17c117.svg" alt="Panday Optimize banner" width="100%">
 
 **Improve a working skill against a specific goal.** Optimize explores whether a different approach produces better results, uses less time, or reduces unnecessary work while maintaining required quality.
 
@@ -512,7 +512,7 @@ Shorter instructions are not automatically better. An optimization that removes 
 
 <a id="connect--build-a-workflow-between-skills"></a>
 
-<img src="skills/panday-connect/assets/panday-connect-banner-2f5ae3f2f7.svg" alt="Panday Connect banner" width="100%">
+<img src="skills/panday-connect/assets/panday-connect-banner-397d7b48a4.svg" alt="Panday Connect banner" width="100%">
 
 **Make independent skills cooperate without merging them.** Connect defines how one skill's output becomes another's input, what information must accompany it, and when the workflow should pause.
 
@@ -555,7 +555,7 @@ Connect produces that workflow specification; running it requires an appropriate
 
 <a id="migrate--prepare-a-skill-for-another-assistant"></a>
 
-<img src="skills/panday-migrate/assets/panday-migrate-banner-a8789bbc12.svg" alt="Panday Migrate banner" width="100%">
+<img src="skills/panday-migrate/assets/panday-migrate-banner-6cc49820a3.svg" alt="Panday Migrate banner" width="100%">
 
 **Adapt a skill package for a supported destination without hiding what changes.** Migrate reviews the source structure and prepares the packaging and metadata required by the target host.
 
