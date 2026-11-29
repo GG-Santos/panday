@@ -40,8 +40,7 @@ Use Panday for weekly reports, meeting notes, research summaries, document revie
 
 ---
 
-<a id="install-panday"></a>
-<a id="quick-start"></a>
+<a id="install-panday"></a><a id="quick-start"></a>
 
 ## Get started
 
@@ -656,8 +655,6 @@ Packaging compatibility is different from identical behavior. The destination as
 [Full workflow](skills/panday-migrate/SKILL.md) · [Back to toolkit](#explore-the-toolkit)
 
 ---
-
-<a id="everyday-workflows"></a>
 
 ## Everyday workflows
 
