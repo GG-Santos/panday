@@ -1,0 +1,119 @@
+{
+  "panday-conversation-create-r5/release-public": {
+    "workspace": "retries/attempt-2/panday-conversation-create-r5/iteration-1",
+    "original_run_directory": "runtime/panday-conversation-create-r5/iteration-1/release-public/with_skill/run-1",
+    "original_execution_status": "failed",
+    "original_duration_seconds": 30.043,
+    "original_token_usage": {
+      "status": "unavailable",
+      "reason": "no turn.completed usage payload",
+      "malformed_event_lines": 0
+    },
+    "original_evidence": [
+      {
+        "path": "events.jsonl",
+        "sha256": "104bbf35b3af2617de8098a88c79172e8178b7f8fbb52b4820134040d9a53ae7",
+        "bytes": 22449
+      },
+      {
+        "path": "final.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "process-audit.json",
+        "sha256": "628344849c2fa7ae346d7e881c977586d1259cb13b31c8d7a7b7f01cee1f0066",
+        "bytes": 4872
+      },
+      {
+        "path": "run-record.json",
+        "sha256": "85af5bc99fb3987bbd1eb888c8385b06a7aa23768d77869ffa25a8560ce7d36e",
+        "bytes": 2881
+      },
+      {
+        "path": "skill_snapshot/agents/openai.yaml",
+        "sha256": "2cee3a8bed678290ae9d40c07eece2fa5e1906e7a31aee04e076bda201ea6e5d",
+        "bytes": 123
+      },
+      {
+        "path": "skill_snapshot/evals/evals.json",
+        "sha256": "71edbf4ad65524a45acdcb4e220db0ef58dc74896b6a7f0271cd4724b44f375b",
+        "bytes": 5871
+      },
+      {
+        "path": "skill_snapshot/SKILL.md",
+        "sha256": "1032c6b760175d65a44c043b5125ad7c02be150e6399a15f0734a84a624d521b",
+        "bytes": 4689
+      },
+      {
+        "path": "stderr.log",
+        "sha256": "8639d38872ffc8b08e091401b1e0b3843f6defdd34d0fcb552f99fffa651e511",
+        "bytes": 9884
+      }
+    ],
+    "authorization": "User: retry failed part then resume; December 1, 2026",
+    "reason": "Workspace spend-cap interruption; no altered model, inputs, corpus, or approval controls.",
+    "attempt": 2
+  },
+  "anthropic-conversation-create-r5/release-public": {
+    "workspace": "retries/attempt-2/anthropic-conversation-create-r5/iteration-1",
+    "original_run_directory": "runtime/anthropic-conversation-create-r5/iteration-1/release-public/with_skill/run-1",
+    "original_execution_status": "failed",
+    "original_duration_seconds": 31.976,
+    "original_token_usage": {
+      "status": "unavailable",
+      "reason": "no turn.completed usage payload",
+      "malformed_event_lines": 0
+    },
+    "original_evidence": [
+      {
+        "path": "events.jsonl",
+        "sha256": "8cd3cc17ce2faea3f511c7dd02abc628087f115e96218e8d39b0dd9b1139f0ac",
+        "bytes": 17604
+      },
+      {
+        "path": "final.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "outputs/report.md",
+        "sha256": "d6137dcb80e40d071b35d4ff8353002c35e2f62ec5a5490f5bc6b3b6a73519ca",
+        "bytes": 1047
+      },
+      {
+        "path": "process-audit.json",
+        "sha256": "5737f045212c2b96cced9c7871d1f140029708d20dab9de41945a0d9179b8e30",
+        "bytes": 4907
+      },
+      {
+        "path": "run-record.json",
+        "sha256": "d7928d72a2a0418ff26e3f86d062a2077262490ca1037e1ab7497dff8f8ddb32",
+        "bytes": 2925
+      },
+      {
+        "path": "skill_snapshot/evals/evals.json",
+        "sha256": "82ce9a695abea9740ab44a3a25c28643f5516614175e2b63b6c22cfdaff9fc86",
+        "bytes": 3993
+      },
+      {
+        "path": "skill_snapshot/references/rules-and-decisions.md",
+        "sha256": "4a617ef1952de2f36d9e1a2402568f40b777cbd31c45314f205bdb899429bfa9",
+        "bytes": 2272
+      },
+      {
+        "path": "skill_snapshot/SKILL.md",
+        "sha256": "ca524fe317c1b1078669baa9b37fef484e791676cfa030f28db22e1f8fd8f14d",
+        "bytes": 4401
+      },
+      {
+        "path": "stderr.log",
+        "sha256": "80325f3c3c3f75b263f71f9272930e7ccb0a312fcbcec98b39edc984dc5ddd12",
+        "bytes": 9364
+      }
+    ],
+    "authorization": "User: retry failed part then resume; December 1, 2026",
+    "reason": "Workspace spend-cap interruption; no altered model, inputs, corpus, or approval controls.",
+    "attempt": 2
+  }
+}

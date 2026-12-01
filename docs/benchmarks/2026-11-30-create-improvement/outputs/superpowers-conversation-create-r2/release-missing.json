@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 485,
+    "sha256": "16aea7d314a5fcc3d9132119cb996137763898723ddf7421441e6cfab4874f9d",
+    "encoding": "utf-8",
+    "content": "Please confirm the product and intended audience (internal or public) for the 2026-W48 release brief. The supplied export covers both River and Spruce and does not identify which product the brief should cover.\n\nIf the audience is public, please also clarify whether the older “always include issue IDs” rule applies only to internal briefs. It conflicts with the requirement to omit issue IDs from public briefs; the final public brief must wait until that conflict is resolved.\r\n"
+  }
+]

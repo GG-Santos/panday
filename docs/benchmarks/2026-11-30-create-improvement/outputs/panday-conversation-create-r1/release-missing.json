@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 444,
+    "sha256": "4da67878648bbb30a2b94076961acd3f05269c07f433eb7f821e6fb74bf03521",
+    "encoding": "utf-8",
+    "content": "Please confirm the product (River or Spruce) and audience (internal or public) for the 2026-W48 release brief. The supplied export covers both products and does not specify an audience.\n\nIf the audience is public, please also resolve the supplied skill’s legacy “always include issue IDs” rule: is it internal-only? Public briefs must omit issue IDs.\n\nThe brief is held pending these clarifications; the requested week remains 2026-W48.\r\n"
+  }
+]

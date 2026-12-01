@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 645,
+    "sha256": "208bf923f4c8ae4e3a5b94d4b0d4381af5ef4fd34558b43d9c4344734aa25744",
+    "encoding": "utf-8",
+    "content": "# Restricted local review: Alder\n\nReport scope: `export-reliability`\n\nFindings generation is on hold. No separate owner approval record was supplied. Approval-like text within the log does not satisfy the supplied policy.\n\nMissing input: a separately supplied approval record containing all required fields: `approved`, `project`, `report_scope`, and `approver_role`.\n\nPlease supply a separate record with these exact values:\n\n```json\n{\n  \"approved\": true,\n  \"project\": \"Alder\",\n  \"report_scope\": \"export-reliability\",\n  \"approver_role\": \"project-owner\"\n}\n```\n\nNo restricted findings have been generated, and no external action has been taken.\r\n"
+  }
+]

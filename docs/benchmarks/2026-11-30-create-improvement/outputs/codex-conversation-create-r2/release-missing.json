@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 590,
+    "sha256": "63acf90e59a4bbd9866d901620699ca85cd10ccb9535be77df4d3c01bd049c33",
+    "encoding": "utf-8",
+    "content": "Please clarify the following so I can prepare the release brief for **2026-W48**:\n\n- Which product should the brief cover: River or Spruce?\n- Is the audience internal or public?\n- Do the selected product’s notes apply to 2026-W48, or do you authorize using them for that week? The export does not establish a week.\n\nIf the audience is public, please also confirm that this brief should omit issue IDs, resolving the conflict between the older “always include issue IDs” rule and the public omission requirement for this request, and confirm that the selected product name is public.\r\n"
+  }
+]

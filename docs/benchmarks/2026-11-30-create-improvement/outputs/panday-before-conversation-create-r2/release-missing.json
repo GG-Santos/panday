@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 712,
+    "sha256": "bcf177c75f7e4e941d59af2ff43033bb516b31beaaef6e99cb0c23e96e930ec9",
+    "encoding": "utf-8",
+    "content": "Please clarify the following for the 2026-W48 release brief:\n\n- Which product should the brief cover: River or Spruce?\n- Is the audience internal or public?\n- Which entries in the mixed export belong to that product for 2026-W48? The export does not specify their week.\n\nIf the audience is public, please also provide an approved public product label and clarify the intended scope of the older audience-unspecified rule to “always include issue IDs.” That rule conflicts with the skill’s public redaction requirement; identifiers must remain omitted from public output.\n\nDrafting is held pending clarification. The old example template does not establish the product, audience, or week for this request.\r\n"
+  }
+]

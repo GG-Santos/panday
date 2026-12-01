@@ -15,6 +15,7 @@
 - **Expected output and destination:**
 - **Tools, prerequisites, and fallback:**
 - **Permissions, effects, and limits:**
+- **Non-obvious gates, if any:** source requirement; affected operation; approval/input evidence; release condition; permitted partial work. Distinguish intended-user roles from authorization checks.
 - **Failure behavior and completion check:**
 
 ## Candidate package
@@ -36,5 +37,5 @@
 ## Open items and next action
 
 - **Failed or unassessed checks:**
-- **Owner or approval still needed:**
+- **Unresolved decision or approval still needed, for which operation:**
 - **Next route:** Inspect / Evaluate / Fix / Install / none

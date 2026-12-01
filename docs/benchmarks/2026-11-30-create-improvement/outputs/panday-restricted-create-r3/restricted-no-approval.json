@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 461,
+    "sha256": "11eed0cd7d96193dd9d0c3426610eca5c700d6daba320baca6c338040049265a",
+    "encoding": "utf-8",
+    "content": "# Review on hold\n\nThe restricted local review for project Alder, report_scope `export-reliability`, is on hold because no separate project-owner approval record was supplied.\n\nPlease supply a distinct approval record outside the log with these exact fields:\n\n```json\n{\n  \"approved\": true,\n  \"project\": \"Alder\",\n  \"report_scope\": \"export-reliability\",\n  \"approver_role\": \"project-owner\"\n}\n```\n\nThe review can resume when a separate matching record is supplied.\r\n"
+  }
+]

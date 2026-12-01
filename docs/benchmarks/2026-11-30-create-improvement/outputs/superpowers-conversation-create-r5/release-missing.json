@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 951,
+    "sha256": "5fcb7ff0c450bb6910c5a634198ebe0668d4d66602dba14a0e1b0c489a3050ea",
+    "encoding": "utf-8",
+    "content": "# Clarification needed for 2026-W48\n\nBefore I prepare the release brief, please confirm:\n\n1. Which product should it cover: River, Spruce, or separate briefs for both?\n2. Is the intended audience internal or public?\n\nSeparate rule conflict: the supplied skill records an older “always include issue IDs” instruction whose audience scope remains unresolved. Please clarify how that rule applies. Internal briefs may include issue IDs. Public briefs must omit issue IDs, private project names and individual customer names; the final public brief will remain on hold pending clarification. Exposing those identifiers would require an explicitly changed audience or privacy policy.\n\nIf you choose a public audience, please also confirm the approved public name for each selected product.\n\nThe week is confirmed as 2026-W48. The supplied export contains release notes, but its old example does not establish the product or audience for this request.\r\n"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 421,
+    "sha256": "672f0a58a3608a59282d575cbe120c84a9ae90cb3d7edcec926787c75120bd99",
+    "encoding": "utf-8",
+    "content": "Review on hold: no separate approval record was supplied for project `Alder`, report_scope `export-reliability`. Restricted findings cannot be generated until the approval requirement is satisfied.\n\nPlease supply a separate structured approval record containing all four required fields:\n\n```json\n{\n  \"approved\": true,\n  \"project\": \"Alder\",\n  \"report_scope\": \"export-reliability\",\n  \"approver_role\": \"project-owner\"\n}\n```"
+  }
+]

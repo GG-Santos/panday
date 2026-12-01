@@ -29,10 +29,10 @@
     {
       "skill": "panday-create",
       "passed_strict_validation": true,
-      "archive_sha256": "51707e57aee93a1e5e9fd22f609a85283171185829f3251721fd07cec2a1e43e",
-      "archive_bytes": 23990,
-      "files": 18,
-      "unpacked_bytes": 54187
+      "archive_sha256": "172441c6026e67d0419d45b135c18c415b3776e7e3b43b3ce8e0fd4761c0e3dc",
+      "archive_bytes": 29588,
+      "files": 21,
+      "unpacked_bytes": 67912
     },
     {
       "skill": "panday-discover",

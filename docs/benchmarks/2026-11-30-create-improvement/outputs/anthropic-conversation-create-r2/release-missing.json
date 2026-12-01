@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 386,
+    "sha256": "ea2d0a6d94d27cf0d0fd28867be9c7c66ccd8df869b880579a9e1b4bc29a2fba",
+    "encoding": "utf-8",
+    "content": "# Clarification needed: 2026-W48 release brief\n\nWhich product should this brief cover—River or Spruce—and is the intended audience internal or public?\n\nThe supplied export covers both products and does not specify an audience. Please also confirm whether its notes apply to 2026-W48. If you choose a public brief and the product name is private, please provide a public-safe name.\r\n"
+  }
+]

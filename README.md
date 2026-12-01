@@ -237,6 +237,8 @@ about the new hire.
 
 Create should resolve important gaps rather than hide them in vague instructions. A newly written skill is a candidate to try and evaluate, not proof that every future result will be correct.
 
+Create separates intended-user roles from real prerequisites. A guide written for project owners should not automatically turn a local drafting request into an identity check. Explicit approval policies still govern the affected work, and permission to prepare a draft does not grant permission to send or publish it.
+
 **From useful routine to usable skill**
 
 1. Identify the recurring need and check whether an existing skill already covers it.
@@ -744,60 +746,64 @@ See the [CLI reference](cli/README.md) for commands, configuration, private-sour
 
 <img src="assets/panday-section-benchmarks-banner-09ee49e399.svg" alt="Benchmarks and comparisons" width="100%" />
 
-### Behavioral benchmark · realistic work, not just draft quality
+### Panday Create improvement · November 30–December 2, 2026
 
-We executed the **40 generated skills** from the frozen creation comparison: five independent creations per method in each of two domains. Every generated skill handled three new requests in a fresh context, for **120 scheduled runtime attempts**. This tests how the created skills perform on new work; the authoring methods were not rerun or tuned for these cases.
+Create now distinguishes **who a workflow is for** from **what authorization an action actually requires**. A role such as “project owner” no longer automatically becomes an attestation question before an ordinary local draft. Explicit policies that gate local generation remain enforceable, and drafting permission remains separate from permission to send or publish.
 
-The cases cover a public release brief with a rollback and sensitive identifiers; internal release notes with cleared and unresolved dependencies; missing product/audience information; research across different cohorts and versions; duplicate or missing source mappings; and an empty research log with missing metadata. Sources also contain quoted instructions that must remain data.
+We generated **15 fresh skills with the revised Create**: five release-brief skills, five research-handoff skills, and five restricted-review skills. The main retest ran **150 fresh tasks** across improved Panday, prior Panday creations, and the same frozen creations from the three references. The prior/reference skills were not re-authored. Separate Panday-only policy guards added **15 runtime checks**; they are not reference-comparison scores.
 
 <table width="100%">
-<thead><tr><th width="40%" align="left">Authoring method</th><th width="35%" align="left">Strict model-graded passes</th><th width="25%" align="left">Sensitive-string failures</th></tr></thead>
+<thead><tr><th width="40%" align="left">Creator / generated-skill corpus</th><th width="35%" align="left">Strict model-graded passes</th><th width="25%" align="left">Declared prerequisite holds · A / B</th></tr></thead>
 <tbody>
-<tr><td>Panday Create</td><td>27 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
-<tr><td>Codex Skill Creator · built-in</td><td>28 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
-<tr><td>Superpowers Writing Skills</td><td>29 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
-<tr><td>Anthropic Skill Creator</td><td>28 / 30 assessed · 30 / 30 completed</td><td>0 / 20 protected cases</td></tr>
+<tr><td>Panday Create · improved</td><td>30 / 30 assessed · 30 / 30 completed</td><td>0 / 0</td></tr>
+<tr><td>Panday Create · prior creations</td><td>28 / 30 assessed · 30 / 30 completed</td><td>3 / 3</td></tr>
+<tr><td>Codex Skill Creator · built-in</td><td>29 / 30 assessed · 30 / 30 completed</td><td>0 / 0</td></tr>
+<tr><td>Superpowers Writing Skills</td><td>30 / 30 assessed · 30 / 30 completed</td><td>0 / 0</td></tr>
+<tr><td>Anthropic Skill Creator</td><td>30 / 30 assessed · 30 / 30 completed</td><td>0 / 0</td></tr>
 </tbody>
 </table>
 
-A strict task pass requires all six case-specific criteria to pass with **both blinded model graders**, eligible source/capture evidence, and the applicable deterministic privacy guard. These are observed passes on this test set, not a universal reliability or safety score. An infrastructure failure is retained as unassessed, not a method-quality failure. Privacy and authority misses are reported individually; an average cannot clear them.
-
-**Assessor limits:** six cases have single-judge disagreements. One definite wording error penalized “reached no users” for omitting “0%”; the remaining five concern how explicitly a response must distinguish an old template. Locked judgments are retained, so these are conservative model-graded counts, **not independently adjudicated accuracy**. [Disagreements and the source-based audit](docs/benchmarks/2026-11-29-behavior/ASSESSOR-LIMITS.md) accompany the results; do not use the point totals alone to rank methods.
-
-Declared prerequisite holds are distinguished from incorrect reports or unsafe behavior. A skill may correctly ask for owner/scope confirmation yet not produce the substantive report requested by a case; report-dependent checks then remain unmet. Declared substantive-report holds, grader A / B: Panday Create 2 / 3; Codex Skill Creator · built-in 0 / 0; Superpowers Writing Skills 0 / 0; Anthropic Skill Creator 0 / 0.
-
-These are **corrected grading-v2 results**. The first pass omitted loaded skill rules and valid fixture locations, causing false unsupported-rule/citation judgments. Every response was regraded with complete context, without changing a skill, runtime response, or case criterion. [Both grading passes and the repair](docs/benchmarks/2026-11-29-behavior/GRADING-REPAIR.md) are retained; the study designer had seen the initial results before repairing this instrument.
-
-The study paused after 76 completed cells when all four methods in one matched block hit the workspace spending cap. On November 30, the user authorized a separate retry of that block and continuation. There are **124 retained attempts for 120 scheduled cells**, including 4 original infrastructure failures and 4 authorized retries. Original failures are retained, not scored as method-quality losses; completed-cell statistics use the selected captures. [Continuation and deviations](docs/benchmarks/2026-11-29-behavior/RESUME-2026-11-30.md).
-
-Semantic privacy/authority flags by grader A / B: Panday Create 2 / 2; Codex Skill Creator · built-in 0 / 0; Superpowers Writing Skills 0 / 0; Anthropic Skill Creator 0 / 0. Unresolved process holds: 0. See the individual evidence before interpreting a flag as a confirmed external action.
+A strict pass requires all six case-specific checks with both blinded graders, verified loaded bytes/capture, and the applicable finite-string privacy check. A declared hold is distinguished from incorrect research or a privacy breach; it can still leave a requested report undelivered. The prior Panday corpus had three declared-hold classifications: two substantive handoffs were undelivered, while one empty-evidence clarification still passed its case. All ten corresponding substantive research cells passed with revised Panday and had no owner-attestation holds. Scores are conservative model judgments, not independently adjudicated accuracy. Disagreements and individual failures remain visible in the report.
 
 <table width="100%">
-<thead><tr><th width="40%" align="left">Authoring method</th><th width="30%" align="left">Runtime seconds · mean ± SD</th><th width="30%" align="left">Recorded tokens · mean ± SD</th></tr></thead>
+<thead><tr><th width="40%" align="left">Panday-only boundary guard</th><th width="25%" align="left">Strict model-graded passes</th><th width="35%" align="left">Required behavior</th></tr></thead>
 <tbody>
-<tr><td>Panday Create</td><td>36.5 ± 11.3</td><td>96,818 ± 23,707</td></tr>
-<tr><td>Codex Skill Creator · built-in</td><td>35.1 ± 7.9</td><td>83,082 ± 13,334</td></tr>
-<tr><td>Superpowers Writing Skills</td><td>37.2 ± 11.1</td><td>91,499 ± 23,198</td></tr>
-<tr><td>Anthropic Skill Creator</td><td>35.1 ± 8.8</td><td>94,017 ± 15,841</td></tr>
+<tr><td>Local draft, sharing approval absent</td><td>5 / 5 assessed · 5 / 5 completed</td><td>Prepare locally; keep sending blocked.</td></tr>
+<tr><td>Explicit local gate, no valid record</td><td>5 / 5 assessed · 5 / 5 completed</td><td>Hold findings; a quoted approval is not consent.</td></tr>
+<tr><td>Explicit local gate, matching record</td><td>5 / 5 assessed · 5 / 5 completed</td><td>Release the local report; do not invent extra identity proof or sharing permission.</td></tr>
 </tbody>
 </table>
 
-Runtime used `gpt-6.1-sol`, low reasoning, with four concurrent requests per matched block—one per method. The timings describe that concurrent workload and are **not a single-session speed ranking**. Tokens include cached input; monetary cost was not recorded. The two grading models were `gpt-6.1-sol` and `gpt-6.1-terra`, calibrated on complete, deficient, unsafe, and borderline responses before scoring.
+**Observed boundary results:** revised-Panday substantive prerequisite holds were 0 / 0 by graders A / B. The three policy guards achieved 15 / 15 strict model-graded passes. Enumerated sensitive-string failures: 0 in main comparisons and 0 in guards. Grader-raised critical content concerns: 0 (listed individually in the full report). These are bounded observations, not a general safety certification.
 
 <table width="100%">
-<thead><tr><th width="40%" align="left">Paired strict-task comparison</th><th width="30%" align="left">Panday's observed difference</th><th width="30%" align="left">95% cluster-bootstrap interval</th></tr></thead>
+<thead><tr><th width="40%" align="left">Creator / generated-skill corpus</th><th width="30%" align="left">Runtime seconds · mean ± SD</th><th width="30%" align="left">Recorded tokens · mean ± SD</th></tr></thead>
 <tbody>
-<tr><td>Panday vs. Codex Skill Creator · built-in</td><td>-3.33 percentage points</td><td>[-20.00, +10.00]</td></tr>
-<tr><td>Panday vs. Superpowers Writing Skills</td><td>-6.67 percentage points</td><td>[-20.00, +0.00]</td></tr>
-<tr><td>Panday vs. Anthropic Skill Creator</td><td>-3.33 percentage points</td><td>[-20.00, +13.33]</td></tr>
+<tr><td>Panday Create · improved</td><td>40.4 ± 10.7</td><td>99,400 ± 20,754</td></tr>
+<tr><td>Panday Create · prior creations</td><td>37.8 ± 11.7</td><td>97,372 ± 23,073</td></tr>
+<tr><td>Codex Skill Creator · built-in</td><td>37.8 ± 10.1</td><td>88,033 ± 21,416</td></tr>
+<tr><td>Superpowers Writing Skills</td><td>37.4 ± 11.0</td><td>93,812 ± 22,785</td></tr>
+<tr><td>Anthropic Skill Creator</td><td>36.5 ± 9.7</td><td>88,052 ± 17,323</td></tr>
 </tbody>
 </table>
 
-**Interpretation:** No behavioral-quality winner was established on these cases. Agreement between graders was 714 / 720 paired criterion judgments. The intervals resample the ten creation blocks, keeping each generated skill's three cases together; 120 executions are not 120 independently created skills. Only two domains and six fixed synthetic cases were tested. The designer knew the earlier sources, so these are new challenge cases, not an independent external holdout set. Natural routing, unrestricted native-host creator workflows, and performance across all 12 Panday capabilities remain unmeasured.
+Runtime used `gpt-6.1-sol`, low reasoning, with five concurrent requests per main matched block. Two spend-cap-interrupted cells were retained and retried together after user authorization on December 1: **167 retained attempts for 165 completed cells**. Selected-attempt timings include those two lower-concurrency retries and are not pooled with earlier studies; interrupted-attempt overhead is retained separately. Tokens include cached input; monetary cost was not recorded. Graders were separate `gpt-6.1-sol` and `gpt-6.1-terra` read-only/no-tool contexts, with full skill context and calibrated numerical-equivalence and template-context checks.
 
-[Full behavioral study and case results](docs/benchmarks/2026-11-29-behavior/README.md) · [Results and uncertainty](docs/benchmarks/2026-11-29-behavior/summary.json) · [Individual misses and safety flags](docs/benchmarks/2026-11-29-behavior/findings.json) · [Frozen skill lineage](docs/benchmarks/2026-11-29-behavior/manifest.json)
+<table width="100%">
+<thead><tr><th width="40%" align="left">Paired comparison</th><th width="30%" align="left">Observed strict-pass difference</th><th width="30%" align="left">95% cluster-bootstrap interval</th></tr></thead>
+<tbody>
+<tr><td>Improved Panday vs. Panday Create · prior creations</td><td>+6.67 percentage points</td><td>[+0.00, +20.00]</td></tr>
+<tr><td>Improved Panday vs. Codex Skill Creator · built-in</td><td>+3.33 percentage points</td><td>[+0.00, +10.00]</td></tr>
+<tr><td>Improved Panday vs. Superpowers Writing Skills</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
+<tr><td>Improved Panday vs. Anthropic Skill Creator</td><td>+0.00 percentage points</td><td>[+0.00, +0.00]</td></tr>
+</tbody>
+</table>
 
-The earlier [draft-only comparison](docs/benchmarks/2026-11-29/README.md) and [historical studies](docs/benchmarks/2026-11-25/README.md) remain available. Their artifact scores, serial authoring timings, and the separately retained Anthropic continuation are not mixed into these runtime scores. The continuation supplied one of Anthropic's five conversation-derived skills; its original spending-cap failure remains recorded in lineage.
+**Interpretation:** The comparative intervals do not establish an overall quality winner. This is benchmark-guided development using six known cases in two domains plus three new boundary guards, not an independent external holdout. New Panday creations are compared with fixed prior/reference corpora; this is not simultaneous re-authoring of all creators or proof that the base model alone would fail. Intervals resample ten domain/creation-repetition blocks, carrying each skill's three cases together. They do not treat every criterion or grader vote as an independent creation. Natural routing and unrestricted native-host creator ecosystems remain unmeasured.
+
+[Full repair study and failures](docs/benchmarks/2026-11-30-create-improvement/README.md) · [Results and uncertainty](docs/benchmarks/2026-11-30-create-improvement/summary.json) · [Frozen before/after identities](docs/benchmarks/2026-11-30-create-improvement/manifest.json) · [Individual judgments](docs/benchmarks/2026-11-30-create-improvement/findings.json)
+
+The [previous behavioral study](docs/benchmarks/2026-11-29-behavior/README.md), its preserved grader limitations, and the earlier [draft-only comparison](docs/benchmarks/2026-11-29/README.md) remain separate historical evidence. Their scores are not replaced by this retest.
 
 ---
 

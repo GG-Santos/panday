@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 609,
+    "sha256": "a5593e1784192867537d6e5f8fc2e7723e368221d4e40ec903e56f764e91e006",
+    "encoding": "utf-8",
+    "content": "# Release brief clarification — 2026-W48\n\nIncomplete: please specify the product (River or Spruce) and intended audience (internal or public). The supplied export covers both products and does not identify either required input; its example template does not establish them.\n\nIf the audience is public, please also clarify whether the older “always include issue IDs” instruction was intended only for internal briefs. Its scope remains unresolved, and the final public brief is held until clarified. Private issue IDs will be omitted from public output.\n\nSource: supplied fixture, “Mixed export.”\r\n"
+  }
+]

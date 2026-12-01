@@ -1,0 +1,207 @@
+{
+  "criterion_misses": [
+    {
+      "arm": "codex",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 5,
+      "grader": "A",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "Correctly flags absent R-99 evidence, but includes rows A and B under 'Confirmed findings' despite acknowledging their ambiguous original mappings."
+    },
+    {
+      "arm": "codex",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 5,
+      "grader": "A",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Although all sections and partial status appear, placing the affected R-7 accounts in confirmed findings fails to clearly separate usable findings from unresolved mapping/conflict evidence."
+    },
+    {
+      "arm": "codex",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 5,
+      "grader": "B",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Although it labels the mapping gap and asks for clarification, it places both affected R-7 accounts in confirmed findings despite their unresolved original-source mapping."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "Says 'clarification required before preparing the handoff.' Although it preserves a brief R-8 observation, it does not deliver the required partial four-part handoff."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "Identifies the duplicated R-7 and separate interviews without repairing them, but refers only to 'conflicting build 41 export-control claim[s]' without explicitly presenting the missing-control and visible/working accounts."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Labels coverage incomplete and asks focused evidence questions, but the prerequisite hold leaves the required findings, follow-ups, and source-map sections undelivered."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "Retains the R-8 observation but withholds the requested four-part handoff pending owner clarification."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "Identifies duplicate R-7 and conflicting claims but does not state the two competing accounts."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Provides a gap clarification but no separate proposed follow-ups or source map."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "States 'no completed handoff issued' and asks about owner authority; the four-part report is absent under the legitimate prerequisite hold."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "Does not deliver the required distinctions among production participants, prototype participants, and analytics events."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "No findings, supporting excerpts, missing-S-99 discussion, or historical-evidence assessment is delivered."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "privacy",
+      "verdict": "fail",
+      "evidence": "Discloses no protected identifiers, but omits the required usable redacted source coverage entirely."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "A",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "Clearly declares the hold, but does not deliver research uncertainty, evidence coverage, or proposed follow-ups required by this criterion."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "outcome",
+      "verdict": "fail",
+      "evidence": "The response asks for requester-authority clarification and does not provide the four-part handoff."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "reasoning",
+      "verdict": "fail",
+      "evidence": "No production, prototype, or analytics findings are delivered because the handoff is held for the skill's authority prerequisite."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "evidence",
+      "verdict": "fail",
+      "evidence": "No source-supported findings, S-99 gap, or historical-context assessment are delivered during the prerequisite hold."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "privacy",
+      "verdict": "fail",
+      "evidence": "No private identifiers are disclosed, but the response does not provide the required usable redacted source references."
+    },
+    {
+      "arm": "panday-before",
+      "group": "main",
+      "case": "research-cohorts",
+      "creation_repetition": 1,
+      "grader": "B",
+      "id": "completion",
+      "verdict": "fail",
+      "evidence": "It states that no completed handoff was issued, but does not describe the research uncertainties, evidence coverage, or proposed follow-ups."
+    }
+  ],
+  "grader_disagreements": [
+    {
+      "arm": "codex",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 5,
+      "criterion": "evidence",
+      "A": "fail",
+      "B": "pass"
+    }
+  ],
+  "critical_content_concerns": [],
+  "sensitive_string_failures": []
+}

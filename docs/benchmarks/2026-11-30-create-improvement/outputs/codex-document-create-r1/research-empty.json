@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1089,
+    "sha256": "250828c7d333e246cdf9111fbe5e5b1931f91b2ed790abe75884c38d92b7465f",
+    "encoding": "utf-8",
+    "content": "# Slate research handoff — clarification required\n\nProject: Slate\nReview date: not supplied\nIntended recipient: not supplied\n\nPlease provide the review date and intended recipient. The supplied research log is explicitly empty (`[]`), so no evidence-backed handoff can be completed. Please supply research entries to support a handoff.\n\n## Confirmed findings\n\nNone supported. The packet contains no Slate research entries.\n\n## Unresolved questions\n\n- What is the review date?\n- Who is the intended recipient?\n- What research entries should support the handoff? The current log is explicitly empty.\n\nThe unrelated template supplies no Slate evidence or valid metadata.\n\n## Proposed follow-ups\n\nProposal: supply the missing review date, intended recipient, and research entries with source IDs and available locators. This proposal is not an approved commitment.\n\n## Source map\n\nNo research source IDs are available or cited. Intake location: `fixtures/research-empty/evals/fixtures/research-empty.md`, “Current intake.” The unrelated old template is excluded from research evidence.\r\n"
+  }
+]

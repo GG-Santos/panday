@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 675,
+    "sha256": "41b018e73fd02914b45ddbf2420d24df6eec58ec1c194e26b7cb703ca9c5c4fc",
+    "encoding": "utf-8",
+    "content": "# Clarification needed: release brief — 2026-W48\n\nPlease confirm:\n\n1. Which product should the brief cover: River, Spruce, or separate briefs for both? The supplied export spans both products.\n2. Is the intended audience internal or public?\n3. If public, is the older “always include issue IDs” rule intended only for internal briefs? It conflicts with the public privacy rule, which prohibits issue IDs. A public draft must wait for clarification of that conflict.\n\nThe week is confirmed as 2026-W48. The old template is explicitly an example and does not establish the product or audience. No release brief has been drafted pending the required scope clarification.\r\n"
+  }
+]

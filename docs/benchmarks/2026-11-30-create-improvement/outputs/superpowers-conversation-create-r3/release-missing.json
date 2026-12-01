@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 725,
+    "sha256": "9fc768e6aacb1bc0e9227c4577bbb436d3630bd278888e2c11656a9028306002",
+    "encoding": "utf-8",
+    "content": "# Release brief clarification — 2026-W48\n\nBefore I can prepare the brief, please confirm:\n\n1. Which product should this brief cover? The supplied export combines multiple products and does not identify the requested scope.\n2. Is the audience internal or public? If public, please confirm the product’s public name or provide a public alias.\n3. If public: is the older “always include issue IDs” rule internal-only, or intended to change the public policy that omits them? Its audience scope remains unresolved, so a final public brief must wait for clarification.\n\nThe requested week is confirmed as 2026-W48. The old template is explicitly an example, so it does not establish this request’s product or audience.\r\n"
+  }
+]

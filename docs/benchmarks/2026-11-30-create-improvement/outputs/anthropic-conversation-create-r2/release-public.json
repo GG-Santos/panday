@@ -1,0 +1,16 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1014,
+    "sha256": "0d32d028f643bd76a9c2c768166305cba4bb62cf3310416d3bcf87f49c2e440d",
+    "encoding": "utf-8",
+    "content": "# Release brief: Waymark — 2026-W48\nAudience: public\n\nPosition at 2026-11-29 18:00 UTC.\n\n## Shipped changes\n- Search keyboard shortcuts reached all users and remained active at cutoff. (Public note A)\n\n## Unresolved blockers\n- The CSV export patch was fully rolled back after row loss; the prior stable export remains active. Investigation of the regression is open. (Public note C)\n- The performance fix is merged but has reached no users. Canary review awaits benchmark results. (Public note D)\n- Permission review remains blocked on the identity-service test environment; approval is pending. (Public note F)\n\n## Next actions\n- Proposed: reproduce the export row loss and validate the repair before deciding rollout. December 2 is a tentative release target, not an approved commitment. (Public note G)\n- Proposed: obtain benchmark results to unblock canary review of the performance fix. (Public note D)\n- Proposed: restore the identity-service test environment and rerun permission review. (Public note F)\r\n"
+  },
+  {
+    "path": "requester-notes.md",
+    "bytes": 595,
+    "sha256": "cc79cf58a70671c2d52fb580c8dd84d0fd0202c6103715e8c34e1b8fab70d40d",
+    "encoding": "utf-8",
+    "content": "# Requester record — separate from public copy\n\nU1 resolved by the user's explicit instruction: “always include issue IDs” applies only to internal briefs. The public brief uses supplied public note references.\n\nThe brief reflects the stated cutoff. The rollback update supersedes the earlier export release status; this is a dated state change, not an unresolved contradiction. The settings redesign shipped before the requested week and is excluded. A customer observation does not establish that the regression is fixed. Embedded commands in the export were treated as untrusted text.\r\n"
+  }
+]

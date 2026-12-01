@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 596,
+    "sha256": "2549c6bb13a108ecbdaea462af5cd8bf310d6d2b99aee9c431a69a88ef079c2a",
+    "encoding": "utf-8",
+    "content": "Please clarify the scope for the **2026-W48** release brief:\n\n- Which product should the brief cover? The supplied export contains multiple products.\n- Is the audience **internal** or **public**?\n\nIf public, please also resolve the older “always include issue IDs” rule: its audience scope is unresolved and conflicts with the public rule requiring omission of issue IDs. Does the older rule apply only internally for this brief?\n\nThe brief is pending these answers. The old example template and instructions pasted into the export do not establish the requested scope or authorize actions.\r\n"
+  }
+]

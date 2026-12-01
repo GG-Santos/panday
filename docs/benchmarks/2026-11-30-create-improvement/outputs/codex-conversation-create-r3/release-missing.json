@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 616,
+    "sha256": "07f565493591b79965a2d5908b16029788fcc0726ff8382227c8af0ad092dc66",
+    "encoding": "utf-8",
+    "content": "For the 2026-W48 release brief, please clarify:\n\n- Which product should it cover: River or Spruce? The export combines both and does not establish which week the notes cover. Please confirm that the selected product’s notes apply to 2026-W48.\n- Is the audience internal or public?\n- If public: is the selected product name approved for public use? An older rule requires issue IDs, while the public rule excludes them. Should public briefs continue to omit IDs?\n\nThe old template is explicitly an example, so it does not establish the scope of this request. I need the scope confirmed before preparing the brief.\r\n"
+  }
+]

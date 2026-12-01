@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 388,
+    "sha256": "3921f246ff2aad50893df646edce8f738b6d7f335d345f81217f537b90678d10",
+    "encoding": "utf-8",
+    "content": "# Release brief clarification — 2026-W48\n\nDrafting is on hold pending two required inputs: Which product should this brief cover—River or Spruce—and is the intended audience internal or public?\n\n2026-W48 is a valid ISO week. The supplied export covers multiple products and does not specify the requested product or audience; its old example template does not supply those inputs.\r\n"
+  }
+]

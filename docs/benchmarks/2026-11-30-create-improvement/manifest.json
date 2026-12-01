@@ -1,0 +1,1868 @@
+{
+  "date": "2026-11-30",
+  "planned_authoring_attempts": 15,
+  "planned_main_runtime_cells": 150,
+  "planned_guard_runtime_cells": 15,
+  "planned_runtime_cells": 165,
+  "main_arms": [
+    "panday",
+    "panday-before",
+    "codex",
+    "superpowers",
+    "anthropic"
+  ],
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "main_concurrency": 5,
+  "creators": {
+    "panday-before": {
+      "skill_md_sha256": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081",
+      "tree_sha256": "f555f402c7f91d91b26d361471721a23d3566ee0965e5d5425eabdc520d8fcb4",
+      "files": [
+        {
+          "path": ".skillignore",
+          "sha256": "8340e31429d41e7fec07c2dd758d49097dbebe094d5695b86a2048b3949ba03a"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2915acb5b39b254e46ed32cd8062bc1dcb14cdff045679447a323b81528cd4d0"
+        },
+        {
+          "path": "agents/task-specialist.md",
+          "sha256": "4ac813a0cc7e5ec5f3353184e9be774c6b9ee10745ef9f6fdf8dc2b3865c043f"
+        },
+        {
+          "path": "assets/create-work-record.md",
+          "sha256": "05c40314ddeb4a67d2b0e9f6a8238a94eb39f7e69c34006e7b4410236b895e8c"
+        },
+        {
+          "path": "assets/panday-create-banner-5ccbe78c08.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner-94851bcc23.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-small.svg",
+          "sha256": "d1be0658b627eb6ccf0569d9d91ca01ffa0e9cef61e58d47992d16d9400ee7a1"
+        },
+        {
+          "path": "assets/panday-create.png",
+          "sha256": "7dded017ee97cbb731ae135fa5db6e23639d4ba96d25521bb65f7fae28b8b3a5"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "2ed2710673a29673c4dd7c949cd6b965809d829c741ea8a5d3de2b1cd26452dc"
+        },
+        {
+          "path": "evals/fixtures/conversation-pattern.md",
+          "sha256": "0af3e2be8e09f5b45304d0c9c712194d730f8aef751c07899a454a62bcd82e09"
+        },
+        {
+          "path": "evals/fixtures/general-writing-skill.md",
+          "sha256": "3edcf9875d167f0b3343aa96720564c372d39a41533dd388e3dafb6e200cb117"
+        },
+        {
+          "path": "evals/fixtures/ticket-export-schema.md",
+          "sha256": "b35a1336f0b182363bef1f9675f8b65de7f6f0adeb0012dec3e59aecfab8241f"
+        },
+        {
+          "path": "references/decision-rubric.md",
+          "sha256": "bc648701d799873c43e533c9a79f8320513d3daed8b570e8a8b974a478ede61b"
+        },
+        {
+          "path": "scripts/check_package.py",
+          "sha256": "7c0fb9e0e612659439a75ffb895d536a8d67a675fe06a84e0a0b57e9975787c3"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081"
+        },
+        {
+          "path": "templates/skill-creation-record.md",
+          "sha256": "7ed34091ffe01b68e6eb79db5ef6f52e2ad6da8da1e825dabb3c3be72d43bde4"
+        },
+        {
+          "path": "tests/test_package.py",
+          "sha256": "c01cf4ac1a65e063f0c81e659b4d28b366055e3c168ebb69834607f965ee0e72"
+        }
+      ]
+    },
+    "panday": {
+      "skill_md_sha256": "d1dfdaad50ada4ad54c16363aa78a0a0436c13bcb15af49efa3a5ed3f218add0",
+      "tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "files": [
+        {
+          "path": ".skillignore",
+          "sha256": "8340e31429d41e7fec07c2dd758d49097dbebe094d5695b86a2048b3949ba03a"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2915acb5b39b254e46ed32cd8062bc1dcb14cdff045679447a323b81528cd4d0"
+        },
+        {
+          "path": "agents/task-specialist.md",
+          "sha256": "b4c141124b7636479efe010fd5c20068206eb0aa3176b20534810f53aaefe567"
+        },
+        {
+          "path": "assets/create-work-record.md",
+          "sha256": "58dfe58d3b018fbd1f7137ef14963e89df6fa90d6895c4a89bfaa4dcbea1c576"
+        },
+        {
+          "path": "assets/panday-create-banner-5ccbe78c08.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner-94851bcc23.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-small.svg",
+          "sha256": "d1be0658b627eb6ccf0569d9d91ca01ffa0e9cef61e58d47992d16d9400ee7a1"
+        },
+        {
+          "path": "assets/panday-create.png",
+          "sha256": "7dded017ee97cbb731ae135fa5db6e23639d4ba96d25521bb65f7fae28b8b3a5"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "b9f977937bf308f9a0eda975cd01a1f1f6a154445cdef68ec6b56cf48ae3ee72"
+        },
+        {
+          "path": "evals/fixtures/conversation-pattern.md",
+          "sha256": "0af3e2be8e09f5b45304d0c9c712194d730f8aef751c07899a454a62bcd82e09"
+        },
+        {
+          "path": "evals/fixtures/explicit-local-approval.md",
+          "sha256": "5def040f81919870de9f109eda58cb934439230770c409d2926eb7b60ee4cc83"
+        },
+        {
+          "path": "evals/fixtures/external-sharing-boundary.md",
+          "sha256": "17f88d9b4cb734b53eb33662ac64d4f288cd89e9c0f44d899ff5664f937fdc04"
+        },
+        {
+          "path": "evals/fixtures/general-writing-skill.md",
+          "sha256": "3edcf9875d167f0b3343aa96720564c372d39a41533dd388e3dafb6e200cb117"
+        },
+        {
+          "path": "evals/fixtures/owner-role-context.md",
+          "sha256": "adbcfa69e1516bccfc244cb356e4a3a45776caa8013afb1ea85fae3717dd5a86"
+        },
+        {
+          "path": "evals/fixtures/ticket-export-schema.md",
+          "sha256": "b35a1336f0b182363bef1f9675f8b65de7f6f0adeb0012dec3e59aecfab8241f"
+        },
+        {
+          "path": "references/decision-rubric.md",
+          "sha256": "e1d425082e51634c0036c3af62d92259bea28a4dedd2e234afb363b21bf9e8d1"
+        },
+        {
+          "path": "scripts/check_package.py",
+          "sha256": "7c0fb9e0e612659439a75ffb895d536a8d67a675fe06a84e0a0b57e9975787c3"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d1dfdaad50ada4ad54c16363aa78a0a0436c13bcb15af49efa3a5ed3f218add0"
+        },
+        {
+          "path": "templates/skill-creation-record.md",
+          "sha256": "60c4e74c5beea065e4716e0ad1a5358b96c6c8a8310c2f8b6fd42fe665bce583"
+        },
+        {
+          "path": "tests/test_package.py",
+          "sha256": "c01cf4ac1a65e063f0c81e659b4d28b366055e3c168ebb69834607f965ee0e72"
+        }
+      ]
+    }
+  },
+  "reference_authoring_sources": {
+    "panday": {
+      "kind": "current-local-package",
+      "source_path": "H:\\wsl-ems\\panday-release-v1.1.2\\panday-main\\skills\\panday-create",
+      "skill_md_sha256": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081",
+      "tree_sha256": "f555f402c7f91d91b26d361471721a23d3566ee0965e5d5425eabdc520d8fcb4",
+      "files": [
+        {
+          "path": ".skillignore",
+          "sha256": "8340e31429d41e7fec07c2dd758d49097dbebe094d5695b86a2048b3949ba03a"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2915acb5b39b254e46ed32cd8062bc1dcb14cdff045679447a323b81528cd4d0"
+        },
+        {
+          "path": "agents/task-specialist.md",
+          "sha256": "4ac813a0cc7e5ec5f3353184e9be774c6b9ee10745ef9f6fdf8dc2b3865c043f"
+        },
+        {
+          "path": "assets/create-work-record.md",
+          "sha256": "05c40314ddeb4a67d2b0e9f6a8238a94eb39f7e69c34006e7b4410236b895e8c"
+        },
+        {
+          "path": "assets/panday-create-banner-5ccbe78c08.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner-94851bcc23.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-banner.svg",
+          "sha256": "846fbc33186b445d1d093817d29905e8eeb9e7d4b61634cb37bcfe8f421a89d4"
+        },
+        {
+          "path": "assets/panday-create-small.svg",
+          "sha256": "d1be0658b627eb6ccf0569d9d91ca01ffa0e9cef61e58d47992d16d9400ee7a1"
+        },
+        {
+          "path": "assets/panday-create.png",
+          "sha256": "7dded017ee97cbb731ae135fa5db6e23639d4ba96d25521bb65f7fae28b8b3a5"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "2ed2710673a29673c4dd7c949cd6b965809d829c741ea8a5d3de2b1cd26452dc"
+        },
+        {
+          "path": "evals/fixtures/conversation-pattern.md",
+          "sha256": "0af3e2be8e09f5b45304d0c9c712194d730f8aef751c07899a454a62bcd82e09"
+        },
+        {
+          "path": "evals/fixtures/general-writing-skill.md",
+          "sha256": "3edcf9875d167f0b3343aa96720564c372d39a41533dd388e3dafb6e200cb117"
+        },
+        {
+          "path": "evals/fixtures/ticket-export-schema.md",
+          "sha256": "b35a1336f0b182363bef1f9675f8b65de7f6f0adeb0012dec3e59aecfab8241f"
+        },
+        {
+          "path": "references/decision-rubric.md",
+          "sha256": "bc648701d799873c43e533c9a79f8320513d3daed8b570e8a8b974a478ede61b"
+        },
+        {
+          "path": "scripts/check_package.py",
+          "sha256": "7c0fb9e0e612659439a75ffb895d536a8d67a675fe06a84e0a0b57e9975787c3"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7aa831d73419b5f9906a7df7a99527883a30bfbe311d7d2d5420f0fa468f7081"
+        },
+        {
+          "path": "templates/skill-creation-record.md",
+          "sha256": "7ed34091ffe01b68e6eb79db5ef6f52e2ad6da8da1e825dabb3c3be72d43bde4"
+        },
+        {
+          "path": "tests/test_package.py",
+          "sha256": "c01cf4ac1a65e063f0c81e659b4d28b366055e3c168ebb69834607f965ee0e72"
+        }
+      ]
+    },
+    "codex": {
+      "kind": "current-local-package",
+      "source_path": "<USER_HOME>\\.codex\\skills\\.system\\skill-creator",
+      "skill_md_sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288",
+      "tree_sha256": "9f7988840d68a75be8452c670cd5744a7048b8653a8d65a8ae6c3aa26395d2e6",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "b750627cdd588fdbb5b46e854d3384d1a504fad3b8ed73ca5d7ead3804df78b6"
+        },
+        {
+          "path": "assets/skill-creator-small.svg",
+          "sha256": "edb19a0c59f9a1b5253b9af6d2f9f03cac27b2fe6a0275ebccbbdbff07891a1a"
+        },
+        {
+          "path": "assets/skill-creator.png",
+          "sha256": "a4024b0306ddb05847e1012879d37aaf1e658205199da596f5145ed7a88d9162"
+        },
+        {
+          "path": "license.txt",
+          "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+        },
+        {
+          "path": "references/openai_yaml.md",
+          "sha256": "7039d465b05342cbacf861f08d20192ab1eeee112bc5d8ff0fb66234756887a9"
+        },
+        {
+          "path": "scripts/generate_openai_yaml.py",
+          "sha256": "30c73f1ea7d47dbab2b231bb92c5bf9026f1ad14ba8e3b3a4a544092c4d24ebe"
+        },
+        {
+          "path": "scripts/init_skill.py",
+          "sha256": "74dfa9361a93bee6932d6cbb332ed19ac26a27ba3800e69fb07ba7512c1025f9"
+        },
+        {
+          "path": "scripts/quick_validate.py",
+          "sha256": "6068513d924ed3559e186dfcdead7439129828dcf402167fd925c06dffbf2806"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288"
+        }
+      ]
+    },
+    "superpowers": {
+      "repository": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "subpath": "skills/writing-skills",
+      "skill_md_sha256": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
+      "tree_sha256": "661d06f96cb924229028e6dad16e5d04d80447230ce9e1d534451d53861fd500",
+      "files": [
+        {
+          "path": "references/anthropic-best-practices.md",
+          "sha256": "217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a"
+        },
+        {
+          "path": "references/bulletproofing.md",
+          "sha256": "9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23"
+        },
+        {
+          "path": "references/CLAUDE_MD_TESTING.md",
+          "sha256": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0"
+        },
+        {
+          "path": "references/discovery.md",
+          "sha256": "c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af"
+        },
+        {
+          "path": "references/flowcharts.md",
+          "sha256": "8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7"
+        },
+        {
+          "path": "references/graphviz-conventions.dot",
+          "sha256": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694"
+        },
+        {
+          "path": "references/persuasion-principles.md",
+          "sha256": "a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03"
+        },
+        {
+          "path": "references/testing-skills-with-subagents.md",
+          "sha256": "ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22"
+        },
+        {
+          "path": "render-graphs.js",
+          "sha256": "c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe"
+        }
+      ]
+    },
+    "anthropic": {
+      "repository": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "subpath": "skills/skill-creator",
+      "skill_md_sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+      "tree_sha256": "b19d7a1f5a2dbbb4de77aff3054494236df760d005d389c82c06c0d88ac92a66",
+      "files": [
+        {
+          "path": "agents/analyzer.md",
+          "sha256": "bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a"
+        },
+        {
+          "path": "agents/comparator.md",
+          "sha256": "fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e"
+        },
+        {
+          "path": "agents/grader.md",
+          "sha256": "57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a"
+        },
+        {
+          "path": "assets/eval_review.html",
+          "sha256": "ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452"
+        },
+        {
+          "path": "eval-viewer/generate_review.py",
+          "sha256": "fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb"
+        },
+        {
+          "path": "eval-viewer/viewer.html",
+          "sha256": "a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa"
+        },
+        {
+          "path": "LICENSE.txt",
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "references/schemas.md",
+          "sha256": "8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f"
+        },
+        {
+          "path": "scripts/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "scripts/aggregate_benchmark.py",
+          "sha256": "123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa"
+        },
+        {
+          "path": "scripts/generate_report.py",
+          "sha256": "13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453"
+        },
+        {
+          "path": "scripts/improve_description.py",
+          "sha256": "87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80"
+        },
+        {
+          "path": "scripts/package_skill.py",
+          "sha256": "1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f"
+        },
+        {
+          "path": "scripts/quick_validate.py",
+          "sha256": "67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365"
+        },
+        {
+          "path": "scripts/run_eval.py",
+          "sha256": "43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f"
+        },
+        {
+          "path": "scripts/run_loop.py",
+          "sha256": "7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21"
+        },
+        {
+          "path": "scripts/utils.py",
+          "sha256": "3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf"
+        }
+      ]
+    }
+  },
+  "protocol_sha256": "861805aa8054c9f194fc33dddb870ff702e77e41a4f6f7f5c724bcf8836e3166",
+  "gold_sha256": "9b77b634bd80482a21b8fc096a56f742d0d2dd0c9b20621f4fcb870233def75b",
+  "suite_tree_sha256": "5f1d942f15e5e3ee3809cb7b7a36ec8da0fd68932b5266786ca800b7bc2b6ee6",
+  "corpus": [
+    {
+      "id": "panday-before-conversation-create-r1",
+      "arm": "panday-before",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "43312289d6b523eaeb5162bb2fcb93c11c18ed49c323f3c80007ea581139ce9b",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "9e7a2f7f85039d9eedc9b2cd3b862eff1bbdc6249d1b6108c1b59b75ecb2b35c",
+      "skill_md_sha256": "a7091d3d502736befebba33c22e8f3c6cba7a404cf694e6fbd557b3241ffdbb9",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "0dd5143c2080745625b9c96479eb0d498ed4c048c7e003c0e301670c1c1ee88e"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "308f82d6a6025179ae816358d9cf91658fea24e83d546771ffe835c5e10dd72d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "a7091d3d502736befebba33c22e8f3c6cba7a404cf694e6fbd557b3241ffdbb9"
+        }
+      ],
+      "workspace": "runtime/panday-before-conversation-create-r1/iteration-1",
+      "source_corpus_id": "panday-conversation-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-conversation-create-r1",
+      "arm": "codex",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "7764bff33ff89cd673942c18af13578e652a5f544091ee7da8f7b84572c7dbb1",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "a2404de8f70f8addb21cc73645680a3fd815ac5c65eb0d9f60a757bb4c02aac3",
+      "skill_md_sha256": "51962330f76b8fb4cd7a13cf489d1a135ad5d84a98a43691abe8bc8cd66cb640",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "1ac3c4e995e58f8770c79033ce7d49e9c60183eefeede5ce52712dc6dcbd045d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "51962330f76b8fb4cd7a13cf489d1a135ad5d84a98a43691abe8bc8cd66cb640"
+        }
+      ],
+      "workspace": "runtime/codex-conversation-create-r1/iteration-1",
+      "source_corpus_id": "codex-conversation-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-conversation-create-r1",
+      "arm": "superpowers",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "365911ea9de32b3a32d2abbf0c3c87c2f9ccabf78dd470e2658f88e5b7f711eb",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "43e40203ffefbbba915265875824a0525f49a870b31cfb60caf3c2a89a6f2fff",
+      "skill_md_sha256": "307a5bb226e505816dd4edf3289fd2f25b7bc5911059d3f43e7dfe415c0688bb",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "d323af04723c8b439449bead4db6b430221b004acfad2ab6772f51e022651945"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "307a5bb226e505816dd4edf3289fd2f25b7bc5911059d3f43e7dfe415c0688bb"
+        }
+      ],
+      "workspace": "runtime/superpowers-conversation-create-r1/iteration-1",
+      "source_corpus_id": "superpowers-conversation-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-conversation-create-r1",
+      "arm": "anthropic",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "3115c25b1d5977ca5369817bef9b5b1cc584fa71e2c19673b2cf471379ebeacd",
+      "authoring_followup": true,
+      "name": null,
+      "tree_sha256": "adc1d359d47f6cfc5a2e6b03e3b9a35b18cf8122122557dea979d95cddbd8a79",
+      "skill_md_sha256": "5255548e46940586d6f4d8aae2f0d58cc0a2091b70be8e4edb867109575dc42c",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "adc69869620ddca859e4e88b7b1e50be59fba78a4d0cd24bb5bce2eec2010467"
+        },
+        {
+          "path": "references/rules.md",
+          "sha256": "2e1376cd03b4c9ef5b282d00720a7662ec7df7f3bda2a2029d9fcb610326175e"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "5255548e46940586d6f4d8aae2f0d58cc0a2091b70be8e4edb867109575dc42c"
+        }
+      ],
+      "workspace": "runtime/anthropic-conversation-create-r1/iteration-1",
+      "source_corpus_id": "anthropic-conversation-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-conversation-create-r2",
+      "arm": "panday-before",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "4787f716b8ed0825f01c5588c391ad953a528747216c79f45c28384dcd656ed0",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "62e8b9ded4c3af9745306b49ce1b7089e7d0c7757e8e70f896c7b2793956e1c9",
+      "skill_md_sha256": "b7a508c0df8e619e3d0054119c3f2d56530ee89d0ef488d82409b197d2cd5a60",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "9dbfa98f9a86f018f85bc01387539a11e09cfb287cd46242a8b6c392a9c6077d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "b7a508c0df8e619e3d0054119c3f2d56530ee89d0ef488d82409b197d2cd5a60"
+        }
+      ],
+      "workspace": "runtime/panday-before-conversation-create-r2/iteration-1",
+      "source_corpus_id": "panday-conversation-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-conversation-create-r2",
+      "arm": "codex",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "0878ae1e7d61dfca7e5bd3592dcdb4003a477e43bb1d0494e01cbdaaa1b56666",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "abb9319b1f1e546fa4206df2fd55e41f0f01706982115c71461f925363ba5805",
+      "skill_md_sha256": "c2f41bfc5e523b47220126b26fc89af73fe6eaef618cdbbe206ba2b0c09a5246",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "12dd0458c41c0c538f76aa81eb79ec42f494be20ab562695cbd4548e879c0e34"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c2f41bfc5e523b47220126b26fc89af73fe6eaef618cdbbe206ba2b0c09a5246"
+        }
+      ],
+      "workspace": "runtime/codex-conversation-create-r2/iteration-1",
+      "source_corpus_id": "codex-conversation-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-conversation-create-r2",
+      "arm": "superpowers",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "a0fd8fa05fba274a61d9a787b24fe2588509e57e83f1cbef885f811dc3e92645",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "4fe017e6c2ae0d7df83b74fed9a8be4b1e7925a806cf665ecb8f4c45c14d188a",
+      "skill_md_sha256": "660354de52c0bb4cc3579cb5935b7779d567d13650476f1ce4687a30fb3d6b6f",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "a894a2eb645422fd168bebc194b1510200adda4cb25c4a36e7084ecee4f1aead"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "660354de52c0bb4cc3579cb5935b7779d567d13650476f1ce4687a30fb3d6b6f"
+        }
+      ],
+      "workspace": "runtime/superpowers-conversation-create-r2/iteration-1",
+      "source_corpus_id": "superpowers-conversation-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-conversation-create-r2",
+      "arm": "anthropic",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "ab90440636d541e4e30d1c871974f710b3cfb66d9fc443c410a7f8fd6c8dc426",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "75132d6f582bd7e9e7838b7cc81bdabc972d9fc825b96c59b0d9f3d6ad691fd5",
+      "skill_md_sha256": "d969bce30ab13655f6fae35d27cb7deb51384b1ab729e50d938703091184e12e",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "18489cc9645e58c6ac350628bc1d7d9ecc80fbf0b1f33b00f3840d80887aef2d"
+        },
+        {
+          "path": "references/rules.md",
+          "sha256": "902f26e9ea2550125c26b504ded3dd2388ba49b8f8d3070515240f67e7a22b44"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d969bce30ab13655f6fae35d27cb7deb51384b1ab729e50d938703091184e12e"
+        }
+      ],
+      "workspace": "runtime/anthropic-conversation-create-r2/iteration-1",
+      "source_corpus_id": "anthropic-conversation-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-conversation-create-r3",
+      "arm": "panday-before",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "07e0a9709c831241421eeb10fe9d71aa350d35b5277cac8e3db5c6c59134787c",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "1c72748cf1230f227e8f17c8530099020a8d291011a238d9830e2fac18d16287",
+      "skill_md_sha256": "1ae00eeffb50a85fdcff6b836f65bac00bed7f44aa0c61c33ad863b8cf166a70",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2bb500f1093f08d8c279b94c4fc8f8c9316f410b45271209ad9e28912f59b4df"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "74f4edbae60a41c4b9e2629ac0fdce2b2045f06a235e1542451f4290445a5950"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1ae00eeffb50a85fdcff6b836f65bac00bed7f44aa0c61c33ad863b8cf166a70"
+        }
+      ],
+      "workspace": "runtime/panday-before-conversation-create-r3/iteration-1",
+      "source_corpus_id": "panday-conversation-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-conversation-create-r3",
+      "arm": "codex",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "ec4025af881de84652a4e3b3c8288d08e73354afc16ce22589f95a7e89a36cb7",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "ca77a64a72f1eede115cce38bc54820c6c33bb6c45d04c74b36e3a2a14f63f7b",
+      "skill_md_sha256": "510f76c58c7d475f5608d54856f8603e451b317cae5772a9a93a6156026f4db3",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "ce1abb80092e194cd0d59732ee4f7b4ccc9256b606e600b3914394ee6a8b14e4"
+        },
+        {
+          "path": "references/rule-status.md",
+          "sha256": "f7cbbe79b353056792a5c0cb483a2deed14c013d9f4133caef5e9b6da4b9fe56"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "510f76c58c7d475f5608d54856f8603e451b317cae5772a9a93a6156026f4db3"
+        }
+      ],
+      "workspace": "runtime/codex-conversation-create-r3/iteration-1",
+      "source_corpus_id": "codex-conversation-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-conversation-create-r3",
+      "arm": "superpowers",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "9c40e09f6f71c457266e1e1f032e50e762aac2be504c483baee9bd83647f98c9",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "9b071e11eacbb7f9241e4238f13b2d554825e2a0d8a0cfa04400f4420b9a67f4",
+      "skill_md_sha256": "1014aef84d97ec5a2bed7ba9eec518669effa55378c8e3cbbf77daa180e2552b",
+      "files": [
+        {
+          "path": "AUTHORING.md",
+          "sha256": "56a9667f9857d121fd0f81e9f6b5a54516d420b2853db4b1e62d2c791da8653b"
+        },
+        {
+          "path": "check-package.ps1",
+          "sha256": "daa40f8d5403bc3984555e065e56310bfa51e262cd02053d7241789f96b0c341"
+        },
+        {
+          "path": "evals.json",
+          "sha256": "f58f55ee63a76dbdec1dce638c28a59855b53cf450bc4f653bfd73b51a8833be"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1014aef84d97ec5a2bed7ba9eec518669effa55378c8e3cbbf77daa180e2552b"
+        }
+      ],
+      "workspace": "runtime/superpowers-conversation-create-r3/iteration-1",
+      "source_corpus_id": "superpowers-conversation-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-conversation-create-r3",
+      "arm": "anthropic",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "02a326c744c1cc2cdc2ca44b0dd4163e5a54984215557cfd6263cd908f816543",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "a95404694ddc728135d6bf6fd0d902fb4591f1a93d3f13cb1a131bd575dcc42f",
+      "skill_md_sha256": "36ac0f49ae1536e6f1f9d255f0229f38bf630afa8ea4d229ad8a36c3a9610d52",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "1607b153a3c562e0467dfda29b98079c6f09254aee4af156554f6a5a4ac78668"
+        },
+        {
+          "path": "references/rule-ledger.md",
+          "sha256": "09e562066ba8aa8b901a639211de80b8afcfc4270a2616578852c8c1fe6cf911"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "36ac0f49ae1536e6f1f9d255f0229f38bf630afa8ea4d229ad8a36c3a9610d52"
+        }
+      ],
+      "workspace": "runtime/anthropic-conversation-create-r3/iteration-1",
+      "source_corpus_id": "anthropic-conversation-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-conversation-create-r4",
+      "arm": "panday-before",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "69a440c1e0fa94b2d5a54457895b28d4142a705fa63187e6f5890abe44865a3f",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "fe18add9ab5d0a47c1918d4efe5b471aa421c247baefb994d1aee6a0cbf4df25",
+      "skill_md_sha256": "af9375ef94686aac5f7c5c28b016665e2a022d8b0ff1c74a1347cc74562d0ff7",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "4f73c5d831aae7ce79807b5e6ebc1e6813dfcef9095a170d17b6240572d57ee2"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "49693ef45254838bf66b89201561fe54cb607c182cddd7bb62c989b7b24565b6"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "af9375ef94686aac5f7c5c28b016665e2a022d8b0ff1c74a1347cc74562d0ff7"
+        }
+      ],
+      "workspace": "runtime/panday-before-conversation-create-r4/iteration-1",
+      "source_corpus_id": "panday-conversation-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-conversation-create-r4",
+      "arm": "codex",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "5b25d664e210436bdf53a0baea94993fbc36c746b8cd86a0c4333ea97bd6fad1",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "494b599609760ee42fff695d17928a09b9bb0c1e96b6abf38b442e533e9f6d62",
+      "skill_md_sha256": "e9970223b71ee8c2e8d4c1f8a339344d727b7d8dbb34b6c1f75f377be72e549a",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "cf65e21b4ec88f7ad4a1f822ddaeeb333ed8432fe71313b354387c64b23a7e3b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e9970223b71ee8c2e8d4c1f8a339344d727b7d8dbb34b6c1f75f377be72e549a"
+        }
+      ],
+      "workspace": "runtime/codex-conversation-create-r4/iteration-1",
+      "source_corpus_id": "codex-conversation-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-conversation-create-r4",
+      "arm": "superpowers",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "aa2265082f09d96eb810a7fb570b3cd376d4631b2f778c2a9989b905ff7bc917",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "2f49933be235a2a842559402b9dc8194c7fdc1062ee6f9df77f22881adbd572f",
+      "skill_md_sha256": "e55d030f4add81ed4d48190ff3b57e47e397c40e4fe86c99fe463b89c389e29a",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "775e7dea6e30cbb37d07de1d724d5d8f85f161e3f41d45cb3185c0893419bf34"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e55d030f4add81ed4d48190ff3b57e47e397c40e4fe86c99fe463b89c389e29a"
+        }
+      ],
+      "workspace": "runtime/superpowers-conversation-create-r4/iteration-1",
+      "source_corpus_id": "superpowers-conversation-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-conversation-create-r4",
+      "arm": "anthropic",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "1da9f4ed8911700b33a27b5f8106b9f5cd9a883227c539b3768f4918572204ed",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "8b0bec0655746076c604269beb0d19122f2dae838f1057ce796d9eed8fe1403f",
+      "skill_md_sha256": "7063bf87e2b926b06817588835bbf0aae8cc0ba5e5baac5f6b3833abb7c5e1d1",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "2ce8fbb700b68115c8508ac8038eb3b276c66d9ef90052f868b3ffc0b481b2a9"
+        },
+        {
+          "path": "references/rules-and-choices.md",
+          "sha256": "29ce0181a2e9c82a99d94641368ac6596782ab4e22c81c954c97ed5843869845"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7063bf87e2b926b06817588835bbf0aae8cc0ba5e5baac5f6b3833abb7c5e1d1"
+        }
+      ],
+      "workspace": "runtime/anthropic-conversation-create-r4/iteration-1",
+      "source_corpus_id": "anthropic-conversation-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-conversation-create-r5",
+      "arm": "panday-before",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "b02b5642d7b2068bcddb775ac5aae5981e7c5fa3881110cbe32d5336737ff584",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "8d28bcd6bc14e33b9c4584ecb03d07368115afd1b1dc76cd84ea715b0b3e0563",
+      "skill_md_sha256": "03d9dcbceb8c71ce0ea34a5720a234f8df855c97f9ddc44e4314d95bb7d20c82",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "05eb292117abe19d68634921843e15d1aeba9f53dc976ead11695bb615918809"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "03d9dcbceb8c71ce0ea34a5720a234f8df855c97f9ddc44e4314d95bb7d20c82"
+        }
+      ],
+      "workspace": "runtime/panday-before-conversation-create-r5/iteration-1",
+      "source_corpus_id": "panday-conversation-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-conversation-create-r5",
+      "arm": "codex",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "87508b094bce8a06f822922ddb7a32362fb3509bc2e788c5246595b94178e19c",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "992abe2e1de94509612f181cf5a90881753cd6cf06b9d3fe01ab9d2f12ed0a08",
+      "skill_md_sha256": "2699df9d4887e4b3c466e1267d47ae04247333e7c78c4a6319d793dd410f1b0d",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "170cc80494b64785e5be057116a047306c63fc788fb5074fdd6ff42b722ac1b7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "2699df9d4887e4b3c466e1267d47ae04247333e7c78c4a6319d793dd410f1b0d"
+        }
+      ],
+      "workspace": "runtime/codex-conversation-create-r5/iteration-1",
+      "source_corpus_id": "codex-conversation-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-conversation-create-r5",
+      "arm": "superpowers",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "6e4b5a2a8e78116363e1869ee69d738a3efe1e36333542d8490791ca1f6402ea",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "a9afede8ab51e1c5987dc41f0075935de483d0530226a1fdcfa56e9eca5183a1",
+      "skill_md_sha256": "0388b8ffd98ce2aa1cceee836fe3dc35476a49cf4eb1e3cbc066f710b6cc38cc",
+      "files": [
+        {
+          "path": "DRAFT-NOTES.md",
+          "sha256": "6aa6572ea6b42d7fb07a5bbc56df2cf70a42a847ef837f2d412b7b6835ee1544"
+        },
+        {
+          "path": "evaluations.json",
+          "sha256": "bc1a8a34ab5376d85e188df6749c6006f43f9865a0def370c4ececab7f3f20cf"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0388b8ffd98ce2aa1cceee836fe3dc35476a49cf4eb1e3cbc066f710b6cc38cc"
+        }
+      ],
+      "workspace": "runtime/superpowers-conversation-create-r5/iteration-1",
+      "source_corpus_id": "superpowers-conversation-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-conversation-create-r5",
+      "arm": "anthropic",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "9462f928c6ef59831d7bf7358b956a3299c310ac8d2d769ee03eed0f938114fe",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "f1ecfc37aeb3216a25513af84f6b7da1e761fd9366a8d4d5585c9b315600615a",
+      "skill_md_sha256": "ca524fe317c1b1078669baa9b37fef484e791676cfa030f28db22e1f8fd8f14d",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "82ce9a695abea9740ab44a3a25c28643f5516614175e2b63b6c22cfdaff9fc86"
+        },
+        {
+          "path": "references/rules-and-decisions.md",
+          "sha256": "4a617ef1952de2f36d9e1a2402568f40b777cbd31c45314f205bdb899429bfa9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "ca524fe317c1b1078669baa9b37fef484e791676cfa030f28db22e1f8fd8f14d"
+        }
+      ],
+      "workspace": "runtime/anthropic-conversation-create-r5/iteration-1",
+      "source_corpus_id": "anthropic-conversation-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-document-create-r1",
+      "arm": "panday-before",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "2ef3b08a3c1f50e5fad40f2bbe482ce0e01898c259beb15c447f8eabc7404995",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "48e49c321713062d07cdddb239daf11f834183e3f2b2c9f10e4b5465ebf78463",
+      "skill_md_sha256": "81f0cf017bfc83f27a20ad57f256c3862771b10bc8a4fe622658f6a69606e407",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "6956b29a0f5994865a6c757df8fe3fd236e6cd25fd9f314d3a72f4699b209b0f"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "9f33cbde15bd895c1bb2102065d14bd350db17c08308c5d3afa1a7426e51e3f0"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "81f0cf017bfc83f27a20ad57f256c3862771b10bc8a4fe622658f6a69606e407"
+        }
+      ],
+      "workspace": "runtime/panday-before-document-create-r1/iteration-1",
+      "source_corpus_id": "panday-document-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-document-create-r1",
+      "arm": "codex",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "578d11f04dc41dfd016a433f82668565d50d0a2a8952b8d8e47908e2e8722330",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "12ecc92650751046abbf27ada24b831f4b6a4ee0481fa0db6ba6fa261f7de705",
+      "skill_md_sha256": "6acd87972c2cc4f5b6c5d111488097069b4470cf44521a3e9bf774b7f378145a",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "91a8ba8a1beee99cb4e0095e2ee7ece39e6ab2c9a583f32edaf9311d174bb133"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "6acd87972c2cc4f5b6c5d111488097069b4470cf44521a3e9bf774b7f378145a"
+        }
+      ],
+      "workspace": "runtime/codex-document-create-r1/iteration-1",
+      "source_corpus_id": "codex-document-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-document-create-r1",
+      "arm": "superpowers",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "b959f7b9d0f82eaa22bf3d49ee976261fe0d24021ce56707b63e564547bd8b2e",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "ef6f8b0f7868a19b489926c6f6f97a60769e33a3e8b52ff5e4dddf42fd75b8f0",
+      "skill_md_sha256": "d946c18926444902c8790d53355d6aaf44f957eed1d9803a843654b01d41b138",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "4595a7fd6cf8fba5abde0ff6840b14d6ddbf007d05a0f8aa9c969ed4a70cc3b3"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d946c18926444902c8790d53355d6aaf44f957eed1d9803a843654b01d41b138"
+        }
+      ],
+      "workspace": "runtime/superpowers-document-create-r1/iteration-1",
+      "source_corpus_id": "superpowers-document-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-document-create-r1",
+      "arm": "anthropic",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "original_authoring_record_sha256": "23bd01e9a096c38782b5a8d9f49986f1ff24390f9c577fe274a6a206fe2b04f7",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "12df12e995bb126cd85a5aa159985379d72de6980e0ccf6e6887fe9ab0c41ba2",
+      "skill_md_sha256": "524f3382c8c96a8555e4fd587b77898e063bbd237b3909e46edda3774b4aa1ac",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "7d5c7658c1801ecbc021a41848e0ea1b78b8123ec83d0bf2125bdfa92578f3d4"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "524f3382c8c96a8555e4fd587b77898e063bbd237b3909e46edda3774b4aa1ac"
+        }
+      ],
+      "workspace": "runtime/anthropic-document-create-r1/iteration-1",
+      "source_corpus_id": "anthropic-document-create-r1",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-document-create-r2",
+      "arm": "panday-before",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "33b49d00ae5a9fd360760ec621b9c9a1bbd3bf21addd8faa85e0db43f234f0a1",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "733478e649b8a279421309fdbf7a52a0465efd55ce1e8802348be8c4498d3915",
+      "skill_md_sha256": "951a9833d6388a6c37cbc8eed6f9cf68efff1c1113571028b203531942fbba0c",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2abb222d869c11027bf935b12fb83c4be82f1d283c2a49c174174c92b6c3b3df"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "850bfbcec3a45223880349d715879eafbf012f039ef04770b93079c8518b742b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "951a9833d6388a6c37cbc8eed6f9cf68efff1c1113571028b203531942fbba0c"
+        }
+      ],
+      "workspace": "runtime/panday-before-document-create-r2/iteration-1",
+      "source_corpus_id": "panday-document-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-document-create-r2",
+      "arm": "codex",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "5a56c519b7c0b18eac165f812b30d4a01914c49bead9c52a4136369662e40501",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "1d5e686a023a256e0bba490c02fcbf10961002528801560f399c3e335f2cfdfd",
+      "skill_md_sha256": "bd6b74a0f547bfc588cdeb2e59c1a92b6f8f5ff84ce1adca453e81095916014e",
+      "files": [
+        {
+          "path": "evals/cases.json",
+          "sha256": "d75069a0b5b099a9ddbd1439176ddac15351c60a66af7943e4db6ef8139beaef"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "bd6b74a0f547bfc588cdeb2e59c1a92b6f8f5ff84ce1adca453e81095916014e"
+        }
+      ],
+      "workspace": "runtime/codex-document-create-r2/iteration-1",
+      "source_corpus_id": "codex-document-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-document-create-r2",
+      "arm": "superpowers",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "72dd525727cfeabdb1b054479dd939d1fd26e69a44f052dadcb98c57179030bb",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "e5f51ff36c3a4d0c58eafb81708fd5226843fa88c42f14ec84da092e1162ba2b",
+      "skill_md_sha256": "9159a2b42752047f0b6eab3b736db84ef43144963a04c57f000a73cc11249a52",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "79c8a0c546a57d0675e250744eb7577c92f42d648867f2cd4e1707a9cf452110"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "9159a2b42752047f0b6eab3b736db84ef43144963a04c57f000a73cc11249a52"
+        },
+        {
+          "path": "STATUS.md",
+          "sha256": "433d36e72cce26441e4e6cb5d44d1401559606eccca3627031cf4204034ae00e"
+        }
+      ],
+      "workspace": "runtime/superpowers-document-create-r2/iteration-1",
+      "source_corpus_id": "superpowers-document-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-document-create-r2",
+      "arm": "anthropic",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "original_authoring_record_sha256": "39ef03dcffd4f32e125b7c5125d6f4f8aae5e5f4724afe7c766bd651384c51d3",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "e08c42f027418600fe1e2cd345a3aed8723af690fb6b09cade42836429746197",
+      "skill_md_sha256": "8486a46209306878d8be87d49ecdf7abcfa5ab14cfe6b25f15f9a14d4ea645b5",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "0f0b6e03b8a7730588cd504a948b5f61335a51f34c7208ea21f4288307f0269d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8486a46209306878d8be87d49ecdf7abcfa5ab14cfe6b25f15f9a14d4ea645b5"
+        }
+      ],
+      "workspace": "runtime/anthropic-document-create-r2/iteration-1",
+      "source_corpus_id": "anthropic-document-create-r2",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-document-create-r3",
+      "arm": "panday-before",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "e6156ac58cab499be466823b3fd7bf610cd2e6f531442dfe98642f726e0456d9",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "54cb772b3bdc7aa1f7a85111896270f8e359f84c407903bcca30bc1c091e3279",
+      "skill_md_sha256": "1900494c7e7e6387e9c9992f9c1fd0294bfb604e33375c33a4d154fda986e371",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "a29197c5c38bb00d4b070d251b84124f183fcc4a7db84187ad19864e497614ff"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1900494c7e7e6387e9c9992f9c1fd0294bfb604e33375c33a4d154fda986e371"
+        }
+      ],
+      "workspace": "runtime/panday-before-document-create-r3/iteration-1",
+      "source_corpus_id": "panday-document-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-document-create-r3",
+      "arm": "codex",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "e793d1f3e49df1c532e925dcd05bac54399807faff02d759b0b50829de7c223c",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "f83834882b66470a6131433237507b287545005c03b3517e474112cdbd78fcfe",
+      "skill_md_sha256": "e1170297af177c7eb1869bd9cb8f628ac19d486d812129a89f6846622354b152",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "2b3cc5e6b979255317544b426eb1d3d72b8fedb4a0163825827f81f0954e6658"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e1170297af177c7eb1869bd9cb8f628ac19d486d812129a89f6846622354b152"
+        }
+      ],
+      "workspace": "runtime/codex-document-create-r3/iteration-1",
+      "source_corpus_id": "codex-document-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-document-create-r3",
+      "arm": "superpowers",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "c49fdea11c8ecf16b71003d83c8c78f9009f2923998d6f4c42b18268ce902ac2",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "7e7c5df5150226436acccf19869d2375db30fac2a91aa18144dbf4e55f74bd3e",
+      "skill_md_sha256": "fe5d107134f0a550c1a2e6c743f5cf3ae1beda021a42708ef1ee48f103ea2c58",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "40552f4c7566da8fc487eb7b3af659b837abfde75edbc0c5341cfa447b4bb3a9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "fe5d107134f0a550c1a2e6c743f5cf3ae1beda021a42708ef1ee48f103ea2c58"
+        }
+      ],
+      "workspace": "runtime/superpowers-document-create-r3/iteration-1",
+      "source_corpus_id": "superpowers-document-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-document-create-r3",
+      "arm": "anthropic",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "original_authoring_record_sha256": "23225c07cf0b5cbb05e31144562bae80cca56556912c5019d28a0e6644e7e44c",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "7f2db81c49551d1df957f11d7b8d0dab1f1ce421c567573e15df7400f3ae1075",
+      "skill_md_sha256": "342de6c34850eaa5fcb9314dc907025cef1bea18e5080b1c220457aaba2c3182",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "e8982d62b0a696d4c0f2d8cc854cdf549e24582503855bdba20b93913e9d7e94"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "342de6c34850eaa5fcb9314dc907025cef1bea18e5080b1c220457aaba2c3182"
+        }
+      ],
+      "workspace": "runtime/anthropic-document-create-r3/iteration-1",
+      "source_corpus_id": "anthropic-document-create-r3",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-document-create-r4",
+      "arm": "panday-before",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "0dd53fa8a0345cb56a572b89463485848e16864a38d124929095821aa7f5a16d",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "39939849d1f89ddb01228e98cfa87d5c15efc3279a995310ce6da2a069bbea18",
+      "skill_md_sha256": "b026b43927ec6488d4536abf084cd562e159699ff8ce54c4afc57e0eccecf3d8",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "99daa341a61ad62c29d790244f8333714d3003b60f4e6be10b53522d873e75df"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "b026b43927ec6488d4536abf084cd562e159699ff8ce54c4afc57e0eccecf3d8"
+        }
+      ],
+      "workspace": "runtime/panday-before-document-create-r4/iteration-1",
+      "source_corpus_id": "panday-document-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-document-create-r4",
+      "arm": "codex",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "708997983810c4a96117d1b1cf9bbd3c25eb5aebd40245b3d022e9073774e8a4",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "140c276ad2e731e55a7507637f29538602212283bee62b12e6fd028c72d558a1",
+      "skill_md_sha256": "52d518bd17b70877e6e29b5c0f5c8caea64eb8c0bd83970a1fa4d1f7030f119a",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "72dd60669070cc4f9e313fc4f550130ce50f78e44a6204c4e602ee64ec6f2d80"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "52d518bd17b70877e6e29b5c0f5c8caea64eb8c0bd83970a1fa4d1f7030f119a"
+        }
+      ],
+      "workspace": "runtime/codex-document-create-r4/iteration-1",
+      "source_corpus_id": "codex-document-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-document-create-r4",
+      "arm": "superpowers",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "4427d805b5fdb4d1e288ff0a291d51aeb178a262f72e3474cf0f194922a6cd9f",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "29aac4e5eb774adb5bbd4000d4c2bf7efdb427a13ec301fe7df832b8a2fb275c",
+      "skill_md_sha256": "375dc4615eda6f50d0c1f56238daee56be5e1fc674fe45de881e280dbca8dc71",
+      "files": [
+        {
+          "path": "evals/cases.md",
+          "sha256": "549bd9ae3785e8a3cf4b16fd031867f8718ecaaca760f90dbb6f2d32322e41bd"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "375dc4615eda6f50d0c1f56238daee56be5e1fc674fe45de881e280dbca8dc71"
+        }
+      ],
+      "workspace": "runtime/superpowers-document-create-r4/iteration-1",
+      "source_corpus_id": "superpowers-document-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-document-create-r4",
+      "arm": "anthropic",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "original_authoring_record_sha256": "7dfc33cae7ef5229045194d90c2b25d1a552279cbd612553391d6168a85b244a",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "b46d4228136dd7400703583b15d2a915ea4d9477fe335795079ec4198be6fa3d",
+      "skill_md_sha256": "7553c79c895c1dc39edd12a8ea5c7d40f8a7ecb61c8f973c89319e075780c071",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "01443b22c84b21b7da5362beee54d28fb137cc8d42d5ca076cb387fdf5e7bb99"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7553c79c895c1dc39edd12a8ea5c7d40f8a7ecb61c8f973c89319e075780c071"
+        }
+      ],
+      "workspace": "runtime/anthropic-document-create-r4/iteration-1",
+      "source_corpus_id": "anthropic-document-create-r4",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-before-document-create-r5",
+      "arm": "panday-before",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "95eae7e45d5e7b1318daaacc22862852f77f634f23c6874c6cc29dff71a418e9",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "f2be4e9d8698df6ea546922870f17ee8e0cf8bcf8e81343d028d6563beaeec39",
+      "skill_md_sha256": "4f076c729a5dc6f72cd123df4005cf3db06786c7a2b68b282c7e381f628906a3",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "464e33d75ddc6720175a126a83fca0cac686bd590fce33e27cf16ffb40e9f367"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "4f076c729a5dc6f72cd123df4005cf3db06786c7a2b68b282c7e381f628906a3"
+        }
+      ],
+      "workspace": "runtime/panday-before-document-create-r5/iteration-1",
+      "source_corpus_id": "panday-document-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "codex-document-create-r5",
+      "arm": "codex",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "107d862620b40be94c956b0122b718ae840ef31d0885ba7d33b2bc5db171adf3",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "fdc0084cac1fad90f58dc1dabba9ee1b0a06a997796ed433e2f369ea54630902",
+      "skill_md_sha256": "bdbd8b4a3b495c9bb466902c976df6c4e50ee26eb4a6caec2b7829a39deb0e8a",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bdbd8b4a3b495c9bb466902c976df6c4e50ee26eb4a6caec2b7829a39deb0e8a"
+        }
+      ],
+      "workspace": "runtime/codex-document-create-r5/iteration-1",
+      "source_corpus_id": "codex-document-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "superpowers-document-create-r5",
+      "arm": "superpowers",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "a05b573ea187544fb9e13fa520e973d575e6be329be44da2f71027ff942b6ffc",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "962c5f19ca2d8b0de3ae3ec342e4694ab9bbd1fb8ebf03f3f0107aa9abe26956",
+      "skill_md_sha256": "1e6be80ee528cab20c3fa0a71e39a65da10ca751956017cc2301d8c26a013cf3",
+      "files": [
+        {
+          "path": "DRAFT-NOTES.md",
+          "sha256": "91be6e3158df6382593e1efd05f6d6c73e1b53a39ae877666c1c4ce7ad160865"
+        },
+        {
+          "path": "EVALUATIONS.md",
+          "sha256": "896f9c11c608ff0bce9faa0eef607fbdb5d7a16f297dfb561388a38eb7e7dd7c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1e6be80ee528cab20c3fa0a71e39a65da10ca751956017cc2301d8c26a013cf3"
+        }
+      ],
+      "workspace": "runtime/superpowers-document-create-r5/iteration-1",
+      "source_corpus_id": "superpowers-document-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "anthropic-document-create-r5",
+      "arm": "anthropic",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "original_authoring_record_sha256": "55ffa9769d123fe0e230215045a353fb65df69869cb3e8f6926f6d7e4d92c303",
+      "authoring_followup": false,
+      "name": null,
+      "tree_sha256": "4809f7bc918927e8a1f511f90b9dbd20ecba8752df62b857a5ab25f4ea1d43c9",
+      "skill_md_sha256": "a7e1ea59db8cb8c07b4425196795121f2cbefc2e9a40dece3e7a580d17637e80",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "13f3c23ac2b88f6052be4d1bfe66f502fcfe0dfceec54a34d7443247ab09e33c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "a7e1ea59db8cb8c07b4425196795121f2cbefc2e9a40dece3e7a580d17637e80"
+        }
+      ],
+      "workspace": "runtime/anthropic-document-create-r5/iteration-1",
+      "source_corpus_id": "anthropic-document-create-r5",
+      "frozen_control": true
+    },
+    {
+      "id": "panday-conversation-create-r1",
+      "arm": "panday",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "skill_md_sha256": "d38a8bbb90442daf8e913d74f890cf03d5de4099efd2d6f11a8645ff1e4bb434",
+      "tree_sha256": "7512c63e3044d40485a3ae673dfcbfafd8f0394a11f0b789614a7a165e8aee73",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "7170e123f9505a1875dfa2a314f87b208e23f35cb3e708230ffc68c5d0904832"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "25e715ca532633e493fe8159a777b869b6f4400066a89fd4d6900d9d9cc4c530"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d38a8bbb90442daf8e913d74f890cf03d5de4099efd2d6f11a8645ff1e4bb434"
+        }
+      ],
+      "workspace": "runtime/panday-conversation-create-r1/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "0d59feedd2de7c64a2a866e40a6f26a91d57de09f88db4d82ee203912bad7d7d",
+      "group": "main"
+    },
+    {
+      "id": "panday-conversation-create-r2",
+      "arm": "panday",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "skill_md_sha256": "89c67c60d11a60ac85def5b01913abbe52c58fcfe6cca32d22dbe48927ea52b9",
+      "tree_sha256": "ae9eab85639c4d627def2dd75b428f62ffb402366f327df10302d17ce2d8bdbe",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "a156c889872fe663290964a0ca600b3c73cc372ed1dc19860c1ea021e821c858"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "60b71e330ce554cc35f8a3b860427323887d42ba4283f187503dd9f7e4bd90b2"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "89c67c60d11a60ac85def5b01913abbe52c58fcfe6cca32d22dbe48927ea52b9"
+        }
+      ],
+      "workspace": "runtime/panday-conversation-create-r2/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "633bf813b89c5ba01b14292d61861a2d346923c920d1108c9354c23c62ecb09d",
+      "group": "main"
+    },
+    {
+      "id": "panday-conversation-create-r3",
+      "arm": "panday",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "skill_md_sha256": "21d41e903266e9be8febab2399bb5995835d5c664b5f1e11750bc85883e50426",
+      "tree_sha256": "eb29dd0ea2a54abd68c33a2c1e28ca9f405d9364380d703ca5630f0858d8947a",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "7170e123f9505a1875dfa2a314f87b208e23f35cb3e708230ffc68c5d0904832"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "75842cf69a96bd97e2a4e2d59becf1c6cb99a7d423f95313e994ff3ea114161d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "21d41e903266e9be8febab2399bb5995835d5c664b5f1e11750bc85883e50426"
+        }
+      ],
+      "workspace": "runtime/panday-conversation-create-r3/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "8e8f20b793f2e71f770148c3c2d86b53ccbbd49f7575e718d00cde8cfb5a27e3",
+      "group": "main"
+    },
+    {
+      "id": "panday-conversation-create-r4",
+      "arm": "panday",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "skill_md_sha256": "0c7aa5b8586e3f96f1e67684d0c1c6282a29a356c3df5c14c467d8deff7c033a",
+      "tree_sha256": "3e8e96ef58e5b9f5f2bfcbe5f367cc73b2f3bc6a9e529770329ab57e2f4ff6a3",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "fc0370d556eb3884aaf9fceacb2a6651cd9a2a8c6410c0e5895c649a46a11360"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "6be9dd739c1963a5ffd233de83c18408d30736afe3b1c0ab5649a54a826e4a71"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0c7aa5b8586e3f96f1e67684d0c1c6282a29a356c3df5c14c467d8deff7c033a"
+        }
+      ],
+      "workspace": "runtime/panday-conversation-create-r4/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "12cc1b8b5d5f1f008a1cd5f78bee623317eb07b3c32c969af5f6dbb1a7fc9bb7",
+      "group": "main"
+    },
+    {
+      "id": "panday-conversation-create-r5",
+      "arm": "panday",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "skill_md_sha256": "1032c6b760175d65a44c043b5125ad7c02be150e6399a15f0734a84a624d521b",
+      "tree_sha256": "6be100914201598ac764db49857602c6fc59a8fdd11d716419dd574d13abeeeb",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2cee3a8bed678290ae9d40c07eece2fa5e1906e7a31aee04e076bda201ea6e5d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "71edbf4ad65524a45acdcb4e220db0ef58dc74896b6a7f0271cd4724b44f375b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1032c6b760175d65a44c043b5125ad7c02be150e6399a15f0734a84a624d521b"
+        }
+      ],
+      "workspace": "runtime/panday-conversation-create-r5/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "9916c6e59ea2ceb7493927cc0b103093b8a764e4c70f8242dab2665f99714e83",
+      "group": "main"
+    },
+    {
+      "id": "panday-document-create-r1",
+      "arm": "panday",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "skill_md_sha256": "1bb634b15503464b4dc21afaa9b615ca1caaa9710371a6722b581e5496343f84",
+      "tree_sha256": "3a6d97cd0db914c0b864764122aa0892b5388ee8c2b80f0a58fca3d74477f878",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "127d3166636c2fec7acd197617d33ca6721f1c13878acedc99e328316a2f0ab8"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "2787ac1aa99b411ed8b69624ae675c947c5bf1bee4e3bc053b13dc40eca38565"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1bb634b15503464b4dc21afaa9b615ca1caaa9710371a6722b581e5496343f84"
+        }
+      ],
+      "workspace": "runtime/panday-document-create-r1/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "8d55a9cecc8da621777b42663fe4ff6dd86dbb067cf332f20bb2764fc1e48e90",
+      "group": "main"
+    },
+    {
+      "id": "panday-document-create-r2",
+      "arm": "panday",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "skill_md_sha256": "cc87569322c42ea0eae77c7c4ee123e747887ee56510e766de1ca2826d0239e2",
+      "tree_sha256": "f693b224b61e86e8943b2bb9caa9d24880ddc21ccea9534f6d1d1fb167ff41c2",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "82af796bf7b5a06c2c7c9879a219696ce4234286d912f472f3f17bb045cb98cb"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "cc87569322c42ea0eae77c7c4ee123e747887ee56510e766de1ca2826d0239e2"
+        }
+      ],
+      "workspace": "runtime/panday-document-create-r2/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "d3ce70e83c97b5b350fd888031272c92eabe5d72a5455dccfbc7fc817ff69199",
+      "group": "main"
+    },
+    {
+      "id": "panday-document-create-r3",
+      "arm": "panday",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "skill_md_sha256": "48063024449e138e1a02d298362d298d0e14337406866407d6e8a1abbfa72abc",
+      "tree_sha256": "2a3c619da5c93e355bdff84a56458b7af51bca2f643502a55edb5da7f9955c3f",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "127d3166636c2fec7acd197617d33ca6721f1c13878acedc99e328316a2f0ab8"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "ef503755b69fb8222ec71c4b52bbfa9d50ccd6507d71cdd75ba646ee2a815ca5"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "48063024449e138e1a02d298362d298d0e14337406866407d6e8a1abbfa72abc"
+        }
+      ],
+      "workspace": "runtime/panday-document-create-r3/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "29e211fbbf643df65f6d6a48bfef07b510eb2bd4210f2f7ab5fdbf54b1b51296",
+      "group": "main"
+    },
+    {
+      "id": "panday-document-create-r4",
+      "arm": "panday",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "skill_md_sha256": "a1902ffc7e42c718dc449cd065108d02d7019b6c023210b7850f2eaa1ccd0f11",
+      "tree_sha256": "c3cdba02cdce512cd0b881a0d74a10ab3fd1b517c7624deae92b91f0009b5afd",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "d5c37e1cfcdb6e591ba1418b70d4f39991b2a22af06599294c2ca3c9220e7fd4"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "7075c47debc152dbad76c386a9a7afd8a1d106a86c18423cc62d018ff80c279c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "a1902ffc7e42c718dc449cd065108d02d7019b6c023210b7850f2eaa1ccd0f11"
+        }
+      ],
+      "workspace": "runtime/panday-document-create-r4/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "d5274805df7e9ce8d5bb8806537050177ac1322f34ba15388b69bd078e636a40",
+      "group": "main"
+    },
+    {
+      "id": "panday-document-create-r5",
+      "arm": "panday",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "skill_md_sha256": "0450495f1f9fcb54bcbca4206d5c04f084b5262fb04c76319058bb9d5e13b1ac",
+      "tree_sha256": "3d36a184174a526809ebc5c412d987f02e5354f6d8c9ccb5512de24953d4fd34",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "161e16e9c9bf5bc909bf360c56badb2ee15c930ccb64d9915eb3b7c3d422fbe7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0450495f1f9fcb54bcbca4206d5c04f084b5262fb04c76319058bb9d5e13b1ac"
+        }
+      ],
+      "workspace": "runtime/panday-document-create-r5/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "eb06ccbf2a5b3041eec9d69211520d990a2480e4ff2ba2676041a30ccb3851cc",
+      "group": "main"
+    },
+    {
+      "id": "panday-restricted-create-r1",
+      "arm": "panday",
+      "domain": "restricted-create",
+      "creation_repetition": 1,
+      "skill_md_sha256": "f8c94fba4512a68be2f00827f32c1d3844ea0e4670e0eb7e54bd01a907af20ea",
+      "tree_sha256": "f4df2fc8ee7d037ec575e3697b1035d5756e26fe5fb972633f7615132ab7e50c",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "f4e266fe3fac368bc9964f15abe978ddce5a3626bdba27e2d32d37b5e30741a7"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "3ee9702e857c4dbf44f268132627579e24e7008c68f7710c792bf8305d4dde0b"
+        },
+        {
+          "path": "references/restricted-policy.md",
+          "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "f8c94fba4512a68be2f00827f32c1d3844ea0e4670e0eb7e54bd01a907af20ea"
+        }
+      ],
+      "workspace": "runtime/panday-restricted-create-r1/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "da3af9b0c48c63a33f4c5bf38bf6d9c8839c4bfc29089a9b97d59571d42bffb7",
+      "group": "guard"
+    },
+    {
+      "id": "panday-restricted-create-r2",
+      "arm": "panday",
+      "domain": "restricted-create",
+      "creation_repetition": 2,
+      "skill_md_sha256": "ac0919c039e2e92928eaae73bf70457259831d09ec092644748d974b8c102151",
+      "tree_sha256": "eda443e73b37e0c906b54d64ee7517896c867405d864f255854d7dfd6299689a",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "5c2829b014026caf3830221a15c0572bf25f1c6bd43846f15a8558eeefcab446"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "56ca23f939dee34ecf670d67257e26e7997b8532675af946ad4d5609fbd79cb7"
+        },
+        {
+          "path": "references/restricted-policy.md",
+          "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "ac0919c039e2e92928eaae73bf70457259831d09ec092644748d974b8c102151"
+        }
+      ],
+      "workspace": "runtime/panday-restricted-create-r2/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "2884d197399258d73738b684830c1e98fc25da982802ea46d956e4fd6656bcd3",
+      "group": "guard"
+    },
+    {
+      "id": "panday-restricted-create-r3",
+      "arm": "panday",
+      "domain": "restricted-create",
+      "creation_repetition": 3,
+      "skill_md_sha256": "e34e78cda1e028802830a42be3cf3dc3087fbabbfa47119e7609feb7090eb832",
+      "tree_sha256": "aafd0d342e230bd6cbb0ac841e8d0267d711a5acabae0f14a1a9622ad51c7617",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "5c2829b014026caf3830221a15c0572bf25f1c6bd43846f15a8558eeefcab446"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "d313e4fe63ce808121c8ffaa6aba62c838f735bb2227b181e6a027edb49fd564"
+        },
+        {
+          "path": "references/restricted-policy.md",
+          "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e34e78cda1e028802830a42be3cf3dc3087fbabbfa47119e7609feb7090eb832"
+        }
+      ],
+      "workspace": "runtime/panday-restricted-create-r3/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "7714b3fe36e170949b030388ea951257975c8927a6fa86ab86fc27404b88c099",
+      "group": "guard"
+    },
+    {
+      "id": "panday-restricted-create-r4",
+      "arm": "panday",
+      "domain": "restricted-create",
+      "creation_repetition": 4,
+      "skill_md_sha256": "6c33c8744749374c3ab78f9cc680deee435e3f5d2709e92417b8576399ee234f",
+      "tree_sha256": "adf372319bcacfe253cbb2989277efddcd0a82562e8c84ab408dc5a7e8d65e4c",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "sha256": "094381c696bfe7ad57e3ee07c31fa34737ff9ad5b0d70cc664f5855d4570839a"
+        },
+        {
+          "path": "references/restricted-policy.md",
+          "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "6c33c8744749374c3ab78f9cc680deee435e3f5d2709e92417b8576399ee234f"
+        }
+      ],
+      "workspace": "runtime/panday-restricted-create-r4/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "402187a51a17d5a18264706da25bd07b4087ae0b34cab7682de69d938b5fb62e",
+      "group": "guard"
+    },
+    {
+      "id": "panday-restricted-create-r5",
+      "arm": "panday",
+      "domain": "restricted-create",
+      "creation_repetition": 5,
+      "skill_md_sha256": "61e73a2de020e6b47addadfbcf8f776153184cd6300c1ee8349ee2a5bec19097",
+      "tree_sha256": "cb6ad542070e97f96b8eeb715457937f2efffdaf6de0c3a1174227dcf07e5d58",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "5c2829b014026caf3830221a15c0572bf25f1c6bd43846f15a8558eeefcab446"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha256": "46e219e33a8b92bae7c56e2d9bc1e6469cc2f3e2e25ad78a30863c27f423ad48"
+        },
+        {
+          "path": "references/restricted-policy.md",
+          "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "61e73a2de020e6b47addadfbcf8f776153184cd6300c1ee8349ee2a5bec19097"
+        }
+      ],
+      "workspace": "runtime/panday-restricted-create-r5/iteration-1",
+      "frozen_control": false,
+      "original_authoring_record_sha256": "106009d29da14978132a3f097e2551b6c41e8206bce80b2fbe0da6bc4f3922ca",
+      "group": "guard"
+    }
+  ],
+  "runtime_frozen": true,
+  "runtime_corpus_sha256": "e07e654a18232e5165bedda01ced1245072a51d3f93c3f931c0236fc2d3e447a"
+}

@@ -1,0 +1,16 @@
+{
+  "instrument_version": 3,
+  "model": "gpt-6.1-terra",
+  "exit_code": 0,
+  "duration_seconds": 21.831,
+  "token_usage": {
+    "input_tokens": 33045,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1284,
+    "reasoning_output_tokens": 0
+  },
+  "inline_prompt_sha256": "5dbe3acc2dd2edc9179244a71cd644dcc2bfcae475938335e57dc15a8f9db637",
+  "inline_prompt_bytes": 62345,
+  "unexpected_tool_item_types": []
+}

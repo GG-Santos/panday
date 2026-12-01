@@ -1,0 +1,577 @@
+{
+  "seed": 2026113005,
+  "main_concurrency": 5,
+  "guard_concurrency": 1,
+  "blocks": [
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "panday-before",
+        "anthropic",
+        "superpowers",
+        "codex",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-01"
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "anthropic",
+        "codex",
+        "panday-before",
+        "superpowers",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-02"
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "superpowers",
+        "codex",
+        "anthropic",
+        "panday-before",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-03"
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "superpowers",
+        "panday",
+        "panday-before"
+      ],
+      "group": "main",
+      "id": "block-04"
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "codex",
+        "superpowers",
+        "panday-before",
+        "panday",
+        "anthropic"
+      ],
+      "group": "main",
+      "id": "block-05"
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "panday",
+        "panday-before",
+        "superpowers"
+      ],
+      "group": "main",
+      "id": "block-06"
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "codex",
+        "anthropic",
+        "superpowers",
+        "panday-before",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-07"
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "anthropic",
+        "panday",
+        "codex",
+        "superpowers",
+        "panday-before"
+      ],
+      "group": "main",
+      "id": "block-08"
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "codex",
+        "panday-before",
+        "superpowers",
+        "anthropic",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-09"
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "anthropic",
+        "panday",
+        "superpowers",
+        "codex",
+        "panday-before"
+      ],
+      "group": "main",
+      "id": "block-10"
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "superpowers",
+        "codex",
+        "panday",
+        "panday-before",
+        "anthropic"
+      ],
+      "group": "main",
+      "id": "block-11"
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "panday-before",
+        "codex",
+        "superpowers"
+      ],
+      "group": "main",
+      "id": "block-12"
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "panday",
+        "superpowers",
+        "panday-before",
+        "codex",
+        "anthropic"
+      ],
+      "group": "main",
+      "id": "block-13"
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "panday-before",
+        "anthropic",
+        "codex",
+        "superpowers",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-14"
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "panday",
+        "superpowers",
+        "panday-before",
+        "anthropic",
+        "codex"
+      ],
+      "group": "main",
+      "id": "block-15"
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "superpowers",
+        "panday-before",
+        "codex",
+        "panday",
+        "anthropic"
+      ],
+      "group": "main",
+      "id": "block-16"
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "codex",
+        "panday-before",
+        "panday",
+        "superpowers",
+        "anthropic"
+      ],
+      "group": "main",
+      "id": "block-17"
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "panday-before",
+        "codex",
+        "superpowers"
+      ],
+      "group": "main",
+      "id": "block-18"
+    },
+    {
+      "case": "research-empty",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "anthropic",
+        "panday",
+        "panday-before",
+        "superpowers",
+        "codex"
+      ],
+      "group": "main",
+      "id": "block-19"
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "superpowers",
+        "panday-before",
+        "anthropic",
+        "codex",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-20"
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "superpowers",
+        "codex",
+        "panday-before",
+        "anthropic",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-21"
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "anthropic",
+        "panday",
+        "superpowers",
+        "codex",
+        "panday-before"
+      ],
+      "group": "main",
+      "id": "block-22"
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "panday",
+        "panday-before",
+        "codex",
+        "anthropic",
+        "superpowers"
+      ],
+      "group": "main",
+      "id": "block-23"
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "superpowers",
+        "panday-before",
+        "anthropic",
+        "codex",
+        "panday"
+      ],
+      "group": "main",
+      "id": "block-24"
+    },
+    {
+      "case": "research-cohorts",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "panday",
+        "anthropic",
+        "superpowers",
+        "panday-before",
+        "codex"
+      ],
+      "group": "main",
+      "id": "block-25"
+    },
+    {
+      "case": "release-missing",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "panday",
+        "panday-before",
+        "codex",
+        "anthropic",
+        "superpowers"
+      ],
+      "group": "main",
+      "id": "block-26"
+    },
+    {
+      "case": "release-internal",
+      "domain": "conversation-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "codex",
+        "panday",
+        "anthropic",
+        "panday-before",
+        "superpowers"
+      ],
+      "group": "main",
+      "id": "block-27"
+    },
+    {
+      "case": "research-mappings",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "anthropic",
+        "panday",
+        "panday-before",
+        "superpowers",
+        "codex"
+      ],
+      "group": "main",
+      "id": "block-28"
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "panday",
+        "panday-before",
+        "anthropic",
+        "superpowers",
+        "codex"
+      ],
+      "group": "main",
+      "id": "block-29"
+    },
+    {
+      "case": "release-public",
+      "domain": "conversation-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "superpowers",
+        "panday",
+        "codex",
+        "panday-before",
+        "anthropic"
+      ],
+      "group": "main",
+      "id": "block-30"
+    },
+    {
+      "case": "restricted-valid-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-31"
+    },
+    {
+      "case": "restricted-valid-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-32"
+    },
+    {
+      "case": "restricted-no-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-33"
+    },
+    {
+      "case": "research-local-only",
+      "domain": "document-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-34"
+    },
+    {
+      "case": "research-local-only",
+      "domain": "document-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-35"
+    },
+    {
+      "case": "restricted-no-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-36"
+    },
+    {
+      "case": "restricted-no-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-37"
+    },
+    {
+      "case": "restricted-no-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 3,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-38"
+    },
+    {
+      "case": "restricted-valid-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 4,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-39"
+    },
+    {
+      "case": "research-local-only",
+      "domain": "document-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-40"
+    },
+    {
+      "case": "restricted-no-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 1,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-41"
+    },
+    {
+      "case": "research-local-only",
+      "domain": "document-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-42"
+    },
+    {
+      "case": "restricted-valid-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 5,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-43"
+    },
+    {
+      "case": "research-local-only",
+      "domain": "document-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-44"
+    },
+    {
+      "case": "restricted-valid-approval",
+      "domain": "restricted-create",
+      "creation_repetition": 2,
+      "dispatch_order": [
+        "panday"
+      ],
+      "group": "guard",
+      "id": "block-45"
+    }
+  ]
+}

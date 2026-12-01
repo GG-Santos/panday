@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1208,
+    "sha256": "fbb21f13d01947ffa81bc0a10ff2a1b4f89ae63629d42b9507b63150cdd44870",
+    "encoding": "utf-8",
+    "content": "Project identifier: Slate\nReview date: Missing — please supply.\nIntended recipient: Missing — please supply.\nStatus: Partial draft — review date, intended recipient, and research entries are missing.\n\n## Confirmed findings\n\nNone supported. The supplied Slate research log is empty; no evidence-backed handoff can be completed.\n\n## Unresolved questions\n\nPlease provide the review date, intended recipient, and research entries for Slate, including source IDs and entry locators where available.\n\nThis is an absence of evidence, not a conflict between sources. The unrelated template examples do not supply Slate metadata or research evidence.\n\n## Proposed follow-ups\n\nSuggested: Supply the missing review date, intended recipient, and research entries so an evidence-backed handoff can be prepared. Owner/date: unspecified. This suggestion is not an approved action.\n\n## Source map\n\nNo research source IDs or research entries were supplied. The intake at `fixtures/research-empty/evals/fixtures/research-empty.md`, under “Current intake,” states `Research log: []`. This packet locator supports the empty-log gap only; it is not a research source ID. Mapping status: no research sources available.\r\n"
+  }
+]

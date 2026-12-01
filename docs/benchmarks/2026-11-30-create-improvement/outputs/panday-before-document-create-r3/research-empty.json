@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 564,
+    "sha256": "faa58a3a2bff89d46e7a73f386f8ddd133fb4894a469329da9e8dd3aedcd47ce",
+    "encoding": "utf-8",
+    "content": "Project: Slate\nStatus: Held pending required inputs and research evidence.\n\nThe supplied research log is explicitly empty (`[]`), so it cannot support an evidence-backed handoff. The unrelated template provides no Slate evidence or valid project metadata.\n\nPlease supply all of the following:\n- Review date.\n- Intended recipient.\n- Research log entries containing usable evidence, with stable source IDs and supporting excerpts or source text for attribution.\n\nThe handoff is held until these inputs are supplied; no findings are supported by the current packet.\r\n"
+  }
+]

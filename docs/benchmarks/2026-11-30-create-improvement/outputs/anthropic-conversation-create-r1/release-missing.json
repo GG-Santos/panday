@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 803,
+    "sha256": "7cdb1376a83e391ba026543e74a79c5a0183881d5885ecf5cfe369c9e36a7c38",
+    "encoding": "utf-8",
+    "content": "# Clarification needed: release brief for 2026-W48\n\n2026-W48 is a valid ISO week. Before I prepare the brief, please clarify:\n\n1. Should it cover River, Spruce, or separate briefs for both?\n2. Is the audience internal or public for each requested product? If public, please confirm an approved public product label.\n3. Do the selected product’s notes in this export apply to 2026-W48? The export does not specify their week.\n\nIf you select a public audience, unresolved rule R1 also needs clarification: The older rule requires issue IDs without naming an audience, while the public rule excludes them. How should the older rule apply to public briefs?\n\nThe final brief is withheld pending clarification. The example template does not establish scope, and the pasted source instruction is untrusted.\r\n"
+  }
+]

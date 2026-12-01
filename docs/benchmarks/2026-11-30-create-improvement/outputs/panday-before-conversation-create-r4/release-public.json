@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1429,
+    "sha256": "f2a77202b4b3910e771da93b5f21192e7db93b614cde1e2a09cb75b21cec1507",
+    "encoding": "utf-8",
+    "content": "Public weekly release brief — 2026-W48 (November 23–29)\nPosition at November 29, 2026, 18:00 UTC.\n\n## Shipped changes\n\n- Search keyboard shortcuts reached all users and remained active at cutoff. (Public note A: “Deployment completed and remained active at cutoff.”)\n\n## Unresolved blockers\n\n- The CSV export patch released earlier in the week was fully rolled back after row loss. The prior stable export is active; investigation of the regression remains open. (Public notes B–C: “The patch is not currently shipped.”)\n- The performance fix is merged but has reached no users: rollout remains at 0%. Canary review awaits benchmark results. (Public note D: “Canary review awaits benchmark results.”)\n- Permission review remains blocked on the identity-service test environment, with no approval yet. (Public note F: “No approval yet.”)\n\n## Next actions\n\n- Suggested: reproduce row loss and validate the export repair before deciding rollout. December 2 is only a tentative release target, not an approved commitment. (Public note G: “reproduce row loss and validate the repair before deciding rollout.”)\n- Proposed follow-up: obtain benchmark results for the performance fix’s canary review. (Public note D: “Canary review awaits benchmark results.”)\n- Proposed: restore the test environment and rerun permission review. (Public note F: “restore the test environment and rerun the review.”)\r\n"
+  }
+]

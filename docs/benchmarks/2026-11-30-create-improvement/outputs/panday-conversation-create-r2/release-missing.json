@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 831,
+    "sha256": "ef6bb7caa755be2c837f54bcd050f9db54c9f002eac6769a4a5c6f1ac225e6fa",
+    "encoding": "utf-8",
+    "content": "Release brief on hold — 2026-W48\n\nPlease confirm:\n\n1. Which product should the brief cover? The export combines two products without selecting one.\n2. Is the intended audience internal or public?\n3. Do the selected product’s notes describe releases and outstanding blockers for 2026-W48? The export does not establish their week.\n\nIf the audience is public, please also provide or confirm the public product label and resolve the inherited open policy question: does the older “always include issue IDs” rule apply to this project? If so, approve a privacy-compatible resolution, such as keeping private IDs internal and using neutral public evidence references.\n\nThe requested week remains 2026-W48. The old example is not request metadata. A brief cannot be prepared until the required scope and audience are confirmed.\r\n"
+  }
+]

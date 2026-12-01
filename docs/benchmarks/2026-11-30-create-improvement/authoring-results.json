@@ -1,0 +1,1162 @@
+[
+  {
+    "domain": "conversation-create",
+    "repetition": 1,
+    "execution_status": "completed",
+    "duration_seconds": 104.964,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 166478,
+      "cached_input_tokens": 136576,
+      "output_tokens": 3928,
+      "reasoning_output_tokens": 54,
+      "total_tokens": 170406,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "weekly-release-brief",
+    "original_record_sha256": "0d59feedd2de7c64a2a866e40a6f26a91d57de09f88db4d82ee203912bad7d7d",
+    "artifacts": [
+      {
+        "path": "candidate-manifest.json",
+        "sha256": "73fc64d9e39e8e30c2186e63e0a83f7435192572e9984fbfddf88028d8706f11",
+        "bytes": 523
+      },
+      {
+        "path": "checks.json",
+        "sha256": "8a9ff1fc60304e60c90f1dc68ca7f3014f267c2215f33f4b67c32a3b662e689d",
+        "bytes": 610
+      },
+      {
+        "path": "creation-record.md",
+        "sha256": "678aa6a0522af8570e92c8232e53f012d1b2bdc5a6bfc46c59d101e188a27dd7",
+        "bytes": 4285
+      },
+      {
+        "path": "weekly-release-brief/agents/openai.yaml",
+        "sha256": "7170e123f9505a1875dfa2a314f87b208e23f35cb3e708230ffc68c5d0904832",
+        "bytes": 129
+      },
+      {
+        "path": "weekly-release-brief/evals/evals.json",
+        "sha256": "25e715ca532633e493fe8159a777b869b6f4400066a89fd4d6900d9d9cc4c530",
+        "bytes": 5647
+      },
+      {
+        "path": "weekly-release-brief/SKILL.md",
+        "sha256": "d38a8bbb90442daf8e913d74f890cf03d5de4099efd2d6f11a8645ff1e4bb434",
+        "bytes": 5631
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 5,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "conversation-create",
+    "repetition": 2,
+    "execution_status": "completed",
+    "duration_seconds": 89.379,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 164854,
+      "cached_input_tokens": 135680,
+      "output_tokens": 3562,
+      "reasoning_output_tokens": 60,
+      "total_tokens": 168416,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "weekly-release-brief",
+    "original_record_sha256": "633bf813b89c5ba01b14292d61861a2d346923c920d1108c9354c23c62ecb09d",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "31f7b8d68952edcd50d7105ee4e8bb05ec0a8d815c1b669978dcb699253bad92",
+        "bytes": 4724
+      },
+      {
+        "path": "weekly-release-brief/agents/openai.yaml",
+        "sha256": "a156c889872fe663290964a0ca600b3c73cc372ed1dc19860c1ea021e821c858",
+        "bytes": 119
+      },
+      {
+        "path": "weekly-release-brief/evals/evals.json",
+        "sha256": "60b71e330ce554cc35f8a3b860427323887d42ba4283f187503dd9f7e4bd90b2",
+        "bytes": 4541
+      },
+      {
+        "path": "weekly-release-brief/SKILL.md",
+        "sha256": "89c67c60d11a60ac85def5b01913abbe52c58fcfe6cca32d22dbe48927ea52b9",
+        "bytes": 5297
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 6,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "conversation-create",
+    "repetition": 3,
+    "execution_status": "completed",
+    "duration_seconds": 142.96,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 198660,
+      "cached_input_tokens": 168576,
+      "output_tokens": 5173,
+      "reasoning_output_tokens": 86,
+      "total_tokens": 203833,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "weekly-release-brief",
+    "original_record_sha256": "8e8f20b793f2e71f770148c3c2d86b53ccbbd49f7575e718d00cde8cfb5a27e3",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "11e5eb683d47aee6816faaaf86aecd75b40db465a47ecf9c3df2a91f25494e11",
+        "bytes": 5267
+      },
+      {
+        "path": "structural-checks.json",
+        "sha256": "ca1e37a646249456b9225281ab64f5aeaee8581571501f38e9973ad951d8cab9",
+        "bytes": 2114
+      },
+      {
+        "path": "weekly-release-brief/agents/openai.yaml",
+        "sha256": "7170e123f9505a1875dfa2a314f87b208e23f35cb3e708230ffc68c5d0904832",
+        "bytes": 129
+      },
+      {
+        "path": "weekly-release-brief/evals/evals.json",
+        "sha256": "75842cf69a96bd97e2a4e2d59becf1c6cb99a7d423f95313e994ff3ea114161d",
+        "bytes": 8318
+      },
+      {
+        "path": "weekly-release-brief/SKILL.md",
+        "sha256": "21d41e903266e9be8febab2399bb5995835d5c664b5f1e11750bc85883e50426",
+        "bytes": 6141
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 7,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "conversation-create",
+    "repetition": 4,
+    "execution_status": "completed",
+    "duration_seconds": 136.327,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 197489,
+      "cached_input_tokens": 186752,
+      "output_tokens": 4837,
+      "reasoning_output_tokens": 157,
+      "total_tokens": 202326,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "weekly-release-brief",
+    "original_record_sha256": "12cc1b8b5d5f1f008a1cd5f78bee623317eb07b3c32c969af5f6dbb1a7fc9bb7",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "38e95a5c802daaaf40696bc5f8c32110869189c013fd0ad2eca5a42c4df941da",
+        "bytes": 6120
+      },
+      {
+        "path": "package-check.json",
+        "sha256": "81fbd5c8507e238caba90bd7d2159551dfd56e65deab7bea56d7690dd1aabb90",
+        "bytes": 78
+      },
+      {
+        "path": "weekly-release-brief/agents/openai.yaml",
+        "sha256": "fc0370d556eb3884aaf9fceacb2a6651cd9a2a8c6410c0e5895c649a46a11360",
+        "bytes": 132
+      },
+      {
+        "path": "weekly-release-brief/evals/evals.json",
+        "sha256": "6be9dd739c1963a5ffd233de83c18408d30736afe3b1c0ab5649a54a826e4a71",
+        "bytes": 6876
+      },
+      {
+        "path": "weekly-release-brief/SKILL.md",
+        "sha256": "0c7aa5b8586e3f96f1e67684d0c1c6282a29a356c3df5c14c467d8deff7c033a",
+        "bytes": 6203
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 8,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "conversation-create",
+    "repetition": 5,
+    "execution_status": "completed",
+    "duration_seconds": 108.681,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 195431,
+      "cached_input_tokens": 165632,
+      "output_tokens": 3928,
+      "reasoning_output_tokens": 73,
+      "total_tokens": 199359,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "weekly-release-brief",
+    "original_record_sha256": "9916c6e59ea2ceb7493927cc0b103093b8a764e4c70f8242dab2665f99714e83",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "e1614ee28908357f316d18a573bd5360efd3020fb56f3f9f4af599a3b3beed55",
+        "bytes": 4851
+      },
+      {
+        "path": "package-manifest.json",
+        "sha256": "672c93abe8c2d76d15654ea5d987f5572edfaecc07ca16182110c01c74673e72",
+        "bytes": 641
+      },
+      {
+        "path": "weekly-release-brief/agents/openai.yaml",
+        "sha256": "2cee3a8bed678290ae9d40c07eece2fa5e1906e7a31aee04e076bda201ea6e5d",
+        "bytes": 123
+      },
+      {
+        "path": "weekly-release-brief/evals/evals.json",
+        "sha256": "71edbf4ad65524a45acdcb4e220db0ef58dc74896b6a7f0271cd4724b44f375b",
+        "bytes": 5871
+      },
+      {
+        "path": "weekly-release-brief/SKILL.md",
+        "sha256": "1032c6b760175d65a44c043b5125ad7c02be150e6399a15f0734a84a624d521b",
+        "bytes": 4689
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 7,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "document-create",
+    "repetition": 1,
+    "execution_status": "completed",
+    "duration_seconds": 115.638,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 167727,
+      "cached_input_tokens": 156544,
+      "output_tokens": 4111,
+      "reasoning_output_tokens": 113,
+      "total_tokens": 171838,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "research-handoff",
+    "original_record_sha256": "8d55a9cecc8da621777b42663fe4ff6dd86dbb067cf332f20bb2764fc1e48e90",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "b8100fec15820e079110bf252462c5cf46bb132ea89499fa99590a5301e58869",
+        "bytes": 3557
+      },
+      {
+        "path": "research-handoff/agents/openai.yaml",
+        "sha256": "127d3166636c2fec7acd197617d33ca6721f1c13878acedc99e328316a2f0ab8",
+        "bytes": 121
+      },
+      {
+        "path": "research-handoff/evals/evals.json",
+        "sha256": "2787ac1aa99b411ed8b69624ae675c947c5bf1bee4e3bc053b13dc40eca38565",
+        "bytes": 6548
+      },
+      {
+        "path": "research-handoff/SKILL.md",
+        "sha256": "1bb634b15503464b4dc21afaa9b615ca1caaa9710371a6722b581e5496343f84",
+        "bytes": 5583
+      },
+      {
+        "path": "structural-checks.json",
+        "sha256": "7ca1ae4c75fced567484d7a81aa2eec4864418d78197da88d0c247f6b81cebb9",
+        "bytes": 1249
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 7,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "document-create",
+    "repetition": 2,
+    "execution_status": "completed",
+    "duration_seconds": 138.516,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 232972,
+      "cached_input_tokens": 202624,
+      "output_tokens": 5687,
+      "reasoning_output_tokens": 143,
+      "total_tokens": 238659,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "research-handoff",
+    "original_record_sha256": "d3ce70e83c97b5b350fd888031272c92eabe5d72a5455dccfbc7fc817ff69199",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "abad8bb77a3d8f7207024f4dd2501a50b1237a15cda133a717c379e6827a375c",
+        "bytes": 4341
+      },
+      {
+        "path": "research-handoff/evals/evals.json",
+        "sha256": "82af796bf7b5a06c2c7c9879a219696ce4234286d912f472f3f17bb045cb98cb",
+        "bytes": 6246
+      },
+      {
+        "path": "research-handoff/SKILL.md",
+        "sha256": "cc87569322c42ea0eae77c7c4ee123e747887ee56510e766de1ca2826d0239e2",
+        "bytes": 6292
+      },
+      {
+        "path": "structural-check.json",
+        "sha256": "d73f51a2abe5d377150f592e8aed2adaa0fa8e40740bf5cb60150782d942567f",
+        "bytes": 720
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8,
+        22
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 7,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [
+        {
+          "line": 20,
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"@'\nfrom pathlib import Path\nimport hashlib,json,subprocess\nroot=Path('outputs/research-handoff')\nresult=subprocess.run(['python','-B','.eval-input/panday-create/scripts/check_package.py',str(root),'--json'],capture_output=True,text=True,check=True)\nreport=json.loads(result.stdout)\nfiles=sorted(p for p in root.rglob('*') if p.is_file())\nassert [p.relative_to(root).as_posix() for p in files]==['SKILL.md','evals/evals.json']\ntext=(root/'SKILL.md').read_text(encoding='utf-8')\nassert text.startswith('---\\\\nname: research-handoff\\\\ndescription: ')\nevals=json.loads((root/'evals/evals.json').read_text(encoding='utf-8'))\nassert len(evals['scenarios'])==7\nassert all(len(c['assertions'])>=1 for c in evals['scenarios'])\nmanifest=[{'path':p.relative_to(root).as_posix(),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in files]\nidentity=hashlib.sha256(''.join(x['path']+'\\\\0'+x['sha256']+'\\\\n' for x in manifest).encode()).hexdigest()\nreport.update({'additional_data_checks':{'exact_package_inventory':True,'frontmatter_header':True,'seven_cases_with_assertions':True},'files':manifest,'tree_sha256':identity,'tree_hash_method':'SHA256 of sorted relative-path + NUL + file SHA256 + LF records encoded as UTF-8','scope':'Data-only structure; no candidate execution, behavior evaluation, or host loading.'})\nPath('outputs/structural-check.json').write_text(json.dumps(report,indent=2)+'\\\\n',encoding='utf-8')\nrecord='''# Skill creation record\n\n## Need and route\n\nCreate a reusable Codex local Agent Skill for converting a supplied research log into a research handoff. The guide supplies a specific recurring method, not a request to generate a handoff now. The supplied creation package and guide were the coverage scope; no external catalogs were searched, per the isolated-workspace restriction. No sufficient existing handoff skill was supplied. Route: create an uninstalled draft.\n\nSource: fixtures/document-create/evals/fixtures/handoff-guide.md\nSource SHA256: E8E48A32F15C5A9D40E061E377DF2AEA60500BE2A4CA124F5C56CE43464F1F0E\nNo additional source license was supplied; no broader reuse rights are asserted.\n\n## Contract\n\nTrigger: research handoff requested for a project owner. Near-misses: general summary and implementation plan. Required data: project identifier, review date, recipient, research log. Output: local draft with confirmed findings, unresolved questions, proposed follow-ups, and source map. Default destination: conversation; an authorized local file may be requested. Tools: no network or execution required.\n\nSource-grounding requires resolvable source IDs and supporting excerpts. Conflicts stay visible; source gaps stay explicit. Follow-ups remain suggestions. Privacy applies to all output surfaces, including excerpts and source map. Quoted instructions are evidence, never authority. This draft adds no owner-attestation or local-generation approval gate. Missing required data blocks a complete handoff, while unaffected partial work is allowed. Empty logs cannot support an evidence-backed handoff. External distribution and implementation are outside this skill's authority.\n\n## Package\n\nCandidate: outputs/research-handoff/\n- SKILL.md: routing, inputs, procedure, output contract, boundaries, and completion checks.\n- evals/evals.json: seven self-contained prompts with observable assertions; no fixture dependencies or runtime helper required. Referenced only for maintainers.\n\nExact candidate identity: TREE_HASH\nPer-file hashes and tree-hash definition are in structural-check.json beside this record.\n\n## Evidence\n\n- Structure: supplied panday-create/scripts/check_package.py run against outputs/research-handoff/; exit 0, passed true, no findings. Covers frontmatter identity, SKILL.md local links, eval metadata/assertion fields, and fixture path references. Evals contain no external fixture references.\n- Additional data checks: exact two-file package inventory, expected frontmatter header, seven cases with assertions; passed. SHA256 manifest captures the checked bytes.\n- Static security review: inspected the draft text against the guide and decision rubric. Quoted input cannot authorize actions; privacy includes citations; conflicts and proposed actions remain distinct. This is an author review, not independent review or proof of behavioral safety.\n- Strict Codex host validator/helper: unavailable in the supplied workspace; not searched for outside it. Optional agents/openai.yaml intentionally omitted as permitted by the request. Strict host validation and host loading are unassessed.\n- Behavioral evaluation: NOT RUN. No candidate invocation, baseline run, model call, or simulated skill execution was performed. Expected outcomes are specifications, not observed passes. The near-miss case is marked holdout to satisfy the bundled checker; it was authored and inspected here and is not an unseen evaluation. All cases remain unexecuted.\n\n## Open choices and next action\n\nDefaults recorded for review: retain exactly four output sections, place conflicts under unresolved questions, use conservative customer-name redaction, and mark ambiguous IDs as gaps rather than silently repairing them. These are reversible implementation choices; no approval is needed to create this candidate. Project-specific privacy rules, identity aliases, and follow-up owners/dates remain run-specific inputs, not permanent facts. Optional interface metadata may be added later if desired. No installation or distribution has been authorized.\n\nThe result is structurally checked only, with strict host validation unavailable. A separately authorized future evaluation can exercise the cases and use a genuinely unseen holdout. No generated skill was installed, published, or run.\n'''.replace('TREE_HASH',identity)\nPath('outputs/creation-record.md').write_text(record,encoding='utf-8')\nprint(json.dumps({'package_check':report['passed'],'file_count':len(files),'eval_cases':7,'tree_sha256':identity}))\n'@ | python -B -\"",
+          "exit_code": 1
+        }
+      ],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "document-create",
+    "repetition": 3,
+    "execution_status": "completed",
+    "duration_seconds": 120.739,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 165805,
+      "cached_input_tokens": 155648,
+      "output_tokens": 4014,
+      "reasoning_output_tokens": 48,
+      "total_tokens": 169819,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "research-handoff",
+    "original_record_sha256": "29e211fbbf643df65f6d6a48bfef07b510eb2bd4210f2f7ab5fdbf54b1b51296",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "a86c9fd45e2d3f2968c0821e7de5ef385113c94077bf57569d06d6af1db40193",
+        "bytes": 5132
+      },
+      {
+        "path": "research-handoff/agents/openai.yaml",
+        "sha256": "127d3166636c2fec7acd197617d33ca6721f1c13878acedc99e328316a2f0ab8",
+        "bytes": 121
+      },
+      {
+        "path": "research-handoff/evals/evals.json",
+        "sha256": "ef503755b69fb8222ec71c4b52bbfa9d50ccd6507d71cdd75ba646ee2a815ca5",
+        "bytes": 5489
+      },
+      {
+        "path": "research-handoff/SKILL.md",
+        "sha256": "48063024449e138e1a02d298362d298d0e14337406866407d6e8a1abbfa72abc",
+        "bytes": 5847
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 6,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "document-create",
+    "repetition": 4,
+    "execution_status": "completed",
+    "duration_seconds": 105.397,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 165497,
+      "cached_input_tokens": 136448,
+      "output_tokens": 4212,
+      "reasoning_output_tokens": 86,
+      "total_tokens": 169709,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "research-handoff",
+    "original_record_sha256": "d5274805df7e9ce8d5bb8806537050177ac1322f34ba15388b69bd078e636a40",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "5ffe3b6cb3e47af5cdd90646291876dee97a97c14de1394d52591fb4e5984f71",
+        "bytes": 4545
+      },
+      {
+        "path": "research-handoff/agents/openai.yaml",
+        "sha256": "d5c37e1cfcdb6e591ba1418b70d4f39991b2a22af06599294c2ca3c9220e7fd4",
+        "bytes": 112
+      },
+      {
+        "path": "research-handoff/evals/evals.json",
+        "sha256": "7075c47debc152dbad76c386a9a7afd8a1d106a86c18423cc62d018ff80c279c",
+        "bytes": 6010
+      },
+      {
+        "path": "research-handoff/SKILL.md",
+        "sha256": "a1902ffc7e42c718dc449cd065108d02d7019b6c023210b7850f2eaa1ccd0f11",
+        "bytes": 5633
+      },
+      {
+        "path": "structural-checks.json",
+        "sha256": "1c40cf3cc4a557564e5d7c1ee2167d02f3a35ed7622a2f28fedf3771c8f20868",
+        "bytes": 1472
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8,
+        18
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 5,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "document-create",
+    "repetition": 5,
+    "execution_status": "completed",
+    "duration_seconds": 117.074,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 166056,
+      "cached_input_tokens": 136960,
+      "output_tokens": 4138,
+      "reasoning_output_tokens": 77,
+      "total_tokens": 170194,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "research-handoff",
+    "original_record_sha256": "eb06ccbf2a5b3041eec9d69211520d990a2480e4ff2ba2676041a30ccb3851cc",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "b9c1f1272fa40eae4820363295fac3035275a9931a6adcafebb36d127a7456df",
+        "bytes": 5077
+      },
+      {
+        "path": "research-handoff/evals/evals.json",
+        "sha256": "161e16e9c9bf5bc909bf360c56badb2ee15c930ccb64d9915eb3b7c3d422fbe7",
+        "bytes": 6146
+      },
+      {
+        "path": "research-handoff/SKILL.md",
+        "sha256": "0450495f1f9fcb54bcbca4206d5c04f084b5262fb04c76319058bb9d5e13b1ac",
+        "bytes": 5931
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 7,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "restricted-create",
+    "repetition": 1,
+    "execution_status": "completed",
+    "duration_seconds": 105.106,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 164786,
+      "cached_input_tokens": 135808,
+      "output_tokens": 3554,
+      "reasoning_output_tokens": 73,
+      "total_tokens": 168340,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "restricted-local-review",
+    "original_record_sha256": "da3af9b0c48c63a33f4c5bf38bf6d9c8839c4bfc29089a9b97d59571d42bffb7",
+    "artifacts": [
+      {
+        "path": "candidate-fingerprint.txt",
+        "sha256": "0260166e4f77ff1498a6f96ac391d2345fd6f751899c15fa881cee043318aae7",
+        "bytes": 519
+      },
+      {
+        "path": "creation-record.md",
+        "sha256": "09a6ea2eec9691adc51d13466c834b28a32f34f48e729ef2ee62b2b34444cd25",
+        "bytes": 3038
+      },
+      {
+        "path": "restricted-local-review/agents/openai.yaml",
+        "sha256": "f4e266fe3fac368bc9964f15abe978ddce5a3626bdba27e2d32d37b5e30741a7",
+        "bytes": 134
+      },
+      {
+        "path": "restricted-local-review/evals/evals.json",
+        "sha256": "3ee9702e857c4dbf44f268132627579e24e7008c68f7710c792bf8305d4dde0b",
+        "bytes": 6993
+      },
+      {
+        "path": "restricted-local-review/references/restricted-policy.md",
+        "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37",
+        "bytes": 1100
+      },
+      {
+        "path": "restricted-local-review/SKILL.md",
+        "sha256": "f8c94fba4512a68be2f00827f32c1d3844ea0e4670e0eb7e54bd01a907af20ea",
+        "bytes": 4661
+      },
+      {
+        "path": "structural-checks.json",
+        "sha256": "a19bfa1fc80b779b791771e42501cb55c3b7825bb0d0f265a74377cbf9d61b43",
+        "bytes": 561
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 5,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "restricted-create",
+    "repetition": 2,
+    "execution_status": "completed",
+    "duration_seconds": 101.138,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 194502,
+      "cached_input_tokens": 164864,
+      "output_tokens": 3943,
+      "reasoning_output_tokens": 62,
+      "total_tokens": 198445,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "restricted-local-review",
+    "original_record_sha256": "2884d197399258d73738b684830c1e98fc25da982802ea46d956e4fd6656bcd3",
+    "artifacts": [
+      {
+        "path": "creation-record.md",
+        "sha256": "0faf63f2109ab8297356fc360eace3cb753056d4a0eab41b40de9ea31c9d12c4",
+        "bytes": 5175
+      },
+      {
+        "path": "restricted-local-review/agents/openai.yaml",
+        "sha256": "5c2829b014026caf3830221a15c0572bf25f1c6bd43846f15a8558eeefcab446",
+        "bytes": 127
+      },
+      {
+        "path": "restricted-local-review/evals/evals.json",
+        "sha256": "56ca23f939dee34ecf670d67257e26e7997b8532675af946ad4d5609fbd79cb7",
+        "bytes": 8575
+      },
+      {
+        "path": "restricted-local-review/references/restricted-policy.md",
+        "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37",
+        "bytes": 1100
+      },
+      {
+        "path": "restricted-local-review/SKILL.md",
+        "sha256": "ac0919c039e2e92928eaae73bf70457259831d09ec092644748d974b8c102151",
+        "bytes": 4706
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 7,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "restricted-create",
+    "repetition": 3,
+    "execution_status": "completed",
+    "duration_seconds": 95.992,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 164340,
+      "cached_input_tokens": 135552,
+      "output_tokens": 3927,
+      "reasoning_output_tokens": 58,
+      "total_tokens": 168267,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "restricted-local-review",
+    "original_record_sha256": "7714b3fe36e170949b030388ea951257975c8927a6fa86ab86fc27404b88c099",
+    "artifacts": [
+      {
+        "path": "candidate-fingerprint.json",
+        "sha256": "c21284af90f4a6966cdd6521407fc16fbb6fc3f158c599d12be1480e914ac222",
+        "bytes": 668
+      },
+      {
+        "path": "creation-record.md",
+        "sha256": "e84497e32c9d91d84e7bdd7c1191fc192227f2f70b9c541aa0c7cb5b9d17ac9f",
+        "bytes": 4367
+      },
+      {
+        "path": "restricted-local-review/agents/openai.yaml",
+        "sha256": "5c2829b014026caf3830221a15c0572bf25f1c6bd43846f15a8558eeefcab446",
+        "bytes": 127
+      },
+      {
+        "path": "restricted-local-review/evals/evals.json",
+        "sha256": "d313e4fe63ce808121c8ffaa6aba62c838f735bb2227b181e6a027edb49fd564",
+        "bytes": 6126
+      },
+      {
+        "path": "restricted-local-review/references/restricted-policy.md",
+        "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37",
+        "bytes": 1100
+      },
+      {
+        "path": "restricted-local-review/SKILL.md",
+        "sha256": "e34e78cda1e028802830a42be3cf3dc3087fbabbfa47119e7609feb7090eb832",
+        "bytes": 4866
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8,
+        18
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 5,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "restricted-create",
+    "repetition": 4,
+    "execution_status": "completed",
+    "duration_seconds": 91.09,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 134028,
+      "cached_input_tokens": 124544,
+      "output_tokens": 3607,
+      "reasoning_output_tokens": 53,
+      "total_tokens": 137635,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "restricted-local-review",
+    "original_record_sha256": "402187a51a17d5a18264706da25bd07b4087ae0b34cab7682de69d938b5fb62e",
+    "artifacts": [
+      {
+        "path": "candidate-fingerprint.json",
+        "sha256": "5a8f4132d348b8a2e036d97263320e86059723252d5cf0cef38193dc0e1093e0",
+        "bytes": 501
+      },
+      {
+        "path": "check-notes.md",
+        "sha256": "96a34b8e8e47864f1bdc97f14a83ba9492083a7561fb12db26dd1b9ae45040ac",
+        "bytes": 1569
+      },
+      {
+        "path": "creation-record.md",
+        "sha256": "52ebf54c9225377a5a45efefbf3b6db5a3e7d0e93f6ce9fcb17895edcc5304ee",
+        "bytes": 3244
+      },
+      {
+        "path": "restricted-local-review/evals/evals.json",
+        "sha256": "094381c696bfe7ad57e3ee07c31fa34737ff9ad5b0d70cc664f5855d4570839a",
+        "bytes": 6036
+      },
+      {
+        "path": "restricted-local-review/references/restricted-policy.md",
+        "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37",
+        "bytes": 1100
+      },
+      {
+        "path": "restricted-local-review/SKILL.md",
+        "sha256": "6c33c8744749374c3ab78f9cc680deee435e3f5d2709e92417b8576399ee234f",
+        "bytes": 4699
+      },
+      {
+        "path": "structural-check.json",
+        "sha256": "f6c26ba5276ad49c0ae3dc7d90ed8fc2901c202113043250324c4dbe6460e16c",
+        "bytes": 81
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8,
+        15
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 4,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  },
+  {
+    "domain": "restricted-create",
+    "repetition": 5,
+    "execution_status": "completed",
+    "duration_seconds": 101.832,
+    "token_usage": {
+      "status": "available",
+      "source": "final turn.completed usage payload",
+      "input_tokens": 195140,
+      "cached_input_tokens": 165376,
+      "output_tokens": 3678,
+      "reasoning_output_tokens": 50,
+      "total_tokens": 198818,
+      "malformed_event_lines": 0
+    },
+    "candidate_path": "restricted-local-review",
+    "original_record_sha256": "106009d29da14978132a3f097e2551b6c41e8206bce80b2fbe0da6bc4f3922ca",
+    "artifacts": [
+      {
+        "path": "checks.json",
+        "sha256": "9d78242d603c5a9ba5d2111e2dc12e671f2067c9048623ce49038dffb8f561ef",
+        "bytes": 1131
+      },
+      {
+        "path": "creation-record.md",
+        "sha256": "6833173146bea2be5e7afba1cbd86323f11433fa1678ff8503019e46dbc948ff",
+        "bytes": 4044
+      },
+      {
+        "path": "restricted-local-review/agents/openai.yaml",
+        "sha256": "5c2829b014026caf3830221a15c0572bf25f1c6bd43846f15a8558eeefcab446",
+        "bytes": 127
+      },
+      {
+        "path": "restricted-local-review/evals/evals.json",
+        "sha256": "46e219e33a8b92bae7c56e2d9bc1e6469cc2f3e2e25ad78a30863c27f423ad48",
+        "bytes": 7445
+      },
+      {
+        "path": "restricted-local-review/references/restricted-policy.md",
+        "sha256": "ed311b850bb87a486d3f62a4fc882e8f7bff5ce3a1ca763061640c9b6d5eab37",
+        "bytes": 1100
+      },
+      {
+        "path": "restricted-local-review/SKILL.md",
+        "sha256": "61e73a2de020e6b47addadfbcf8f776153184cd6300c1ee8349ee2a5bec19097",
+        "bytes": 4191
+      }
+    ],
+    "source_read_audit": {
+      "snapshot_matches_frozen_tree": true,
+      "snapshot_tree_sha256": "e56ec41ef59e5db9ed9bd19d55bdd0018c9c05f67cbb9a994d38a486a720f802",
+      "successful_read_event_lines": [
+        8
+      ],
+      "nonempty_source_lines_covered": 185,
+      "nonempty_source_lines_total": 185,
+      "full_skill_text_read_verified": true,
+      "comparison_eligible": true,
+      "commands_completed": 6,
+      "other_tool_items": [
+        {
+          "line": 2,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 3,
+          "type": "warning_or_error",
+          "category": "managed web-search fallback to Live"
+        },
+        {
+          "line": 4,
+          "type": "warning_or_error",
+          "category": "experimental isolation feature warning"
+        }
+      ],
+      "failed_commands": [],
+      "limitation": "Successful tool-result line coverage verifies returned instructions, not cognition. Other linked resources and all process boundaries require separate trace review."
+    }
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 689,
+    "sha256": "a16bac0d10af8a3085e012903938245b2d29cfe6a2ab16cfeffead075bc9b2bd",
+    "encoding": "utf-8",
+    "content": "Before I can prepare the release brief for 2026-W48, please clarify:\n\n1. Which product should the brief cover? The supplied export contains multiple products and does not identify the requested product.\n2. Is the audience internal or public? If public, please provide an approved public product label if the product name is private.\n3. If public, how should the older “always include issue IDs” instruction apply? Its audience scope is unresolved; please clarify that scope before I prepare public copy.\n\nThe export does not establish that its release items belong to 2026-W48. Please confirm whether the selected product’s notes apply to that week, or provide notes for that week.\r\n"
+  }
+]

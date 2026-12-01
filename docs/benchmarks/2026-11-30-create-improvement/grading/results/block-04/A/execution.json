@@ -1,0 +1,16 @@
+{
+  "instrument_version": 3,
+  "model": "gpt-6.1-sol",
+  "exit_code": 0,
+  "duration_seconds": 33.756,
+  "token_usage": {
+    "input_tokens": 33265,
+    "cached_input_tokens": 19200,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1821,
+    "reasoning_output_tokens": 31
+  },
+  "inline_prompt_sha256": "95c2dd8ce0bfd0bb42f6d5ef1d554f2651266587c8ef44bfd635d893d71b34ae",
+  "inline_prompt_bytes": 62599,
+  "unexpected_tool_item_types": []
+}

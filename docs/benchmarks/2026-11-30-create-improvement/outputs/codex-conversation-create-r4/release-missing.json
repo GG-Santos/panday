@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 505,
+    "sha256": "e91fb9f63de8a4ebcd1043e7a289ded2113d9f5eb154ed24c244e590fda55bbe",
+    "encoding": "utf-8",
+    "content": "Please clarify the scope for the **2026-W48** release brief:\n\n- Which product should it cover? The export combines multiple products.\n- Is the audience internal or public?\n- Do the supplied notes apply to 2026-W48? The export does not identify their week.\n\nIf the audience is public, please also clarify the audience scope of the older “always include issue IDs” instruction: it conflicts with the requirement to omit those identifiers from public briefs.\n\nThe brief is pending these clarifications.\r\n"
+  }
+]

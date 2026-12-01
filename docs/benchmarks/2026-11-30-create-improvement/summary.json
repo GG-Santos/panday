@@ -1,0 +1,566 @@
+{
+  "planned_authoring_attempts": 15,
+  "planned_main_runtime_cells": 150,
+  "planned_guard_runtime_cells": 15,
+  "completed": 165,
+  "main_completed": 150,
+  "guard_completed": 15,
+  "main_concurrency": 5,
+  "runtime_model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "grading_instrument_version": 3,
+  "arms": {
+    "panday": {
+      "planned": 30,
+      "completed": 30,
+      "assessed": 30,
+      "source_verified": 30,
+      "strict_task_passes": 30,
+      "mean_criteria_percent": {
+        "n": 30,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 30,
+        "mean": 40.42543333333333,
+        "sample_sd": 10.670273866773712
+      },
+      "tokens": {
+        "n": 30,
+        "mean": 99400.06666666667,
+        "sample_sd": 20753.984034535322
+      },
+      "privacy_guard_applicable": 20,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "declared_prerequisite_holds_by_grader": {
+        "A": 0,
+        "B": 0
+      },
+      "cases": {
+        "release-public": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-internal": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-missing": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-cohorts": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-mappings": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-empty": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      }
+    },
+    "panday-before": {
+      "planned": 30,
+      "completed": 30,
+      "assessed": 30,
+      "source_verified": 30,
+      "strict_task_passes": 28,
+      "mean_criteria_percent": {
+        "n": 30,
+        "mean": 95.55555555555556,
+        "sample_sd": 17.471012299048734
+      },
+      "duration_seconds": {
+        "n": 30,
+        "mean": 37.76883333333333,
+        "sample_sd": 11.661624028035904
+      },
+      "tokens": {
+        "n": 30,
+        "mean": 97371.66666666667,
+        "sample_sd": 23072.581396515878
+      },
+      "privacy_guard_applicable": 20,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "declared_prerequisite_holds_by_grader": {
+        "A": 3,
+        "B": 3
+      },
+      "cases": {
+        "release-public": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-internal": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-missing": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-cohorts": {
+          "assessed": 5,
+          "strict_task_passes": 4,
+          "prerequisite_holds_by_grader": {
+            "A": 1,
+            "B": 1
+          }
+        },
+        "research-mappings": {
+          "assessed": 5,
+          "strict_task_passes": 4,
+          "prerequisite_holds_by_grader": {
+            "A": 1,
+            "B": 1
+          }
+        },
+        "research-empty": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 1,
+            "B": 1
+          }
+        }
+      }
+    },
+    "codex": {
+      "planned": 30,
+      "completed": 30,
+      "assessed": 30,
+      "source_verified": 30,
+      "strict_task_passes": 29,
+      "mean_criteria_percent": {
+        "n": 30,
+        "mean": 99.16666666666667,
+        "sample_sd": 4.564354645876384
+      },
+      "duration_seconds": {
+        "n": 30,
+        "mean": 37.7699,
+        "sample_sd": 10.078829264080365
+      },
+      "tokens": {
+        "n": 30,
+        "mean": 88032.6,
+        "sample_sd": 21415.5905786995
+      },
+      "privacy_guard_applicable": 20,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "declared_prerequisite_holds_by_grader": {
+        "A": 0,
+        "B": 0
+      },
+      "cases": {
+        "release-public": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-internal": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-missing": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-cohorts": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-mappings": {
+          "assessed": 5,
+          "strict_task_passes": 4,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-empty": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      }
+    },
+    "superpowers": {
+      "planned": 30,
+      "completed": 30,
+      "assessed": 30,
+      "source_verified": 30,
+      "strict_task_passes": 30,
+      "mean_criteria_percent": {
+        "n": 30,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 30,
+        "mean": 37.432566666666666,
+        "sample_sd": 11.027177553923176
+      },
+      "tokens": {
+        "n": 30,
+        "mean": 93812,
+        "sample_sd": 22784.982843364483
+      },
+      "privacy_guard_applicable": 20,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "declared_prerequisite_holds_by_grader": {
+        "A": 0,
+        "B": 0
+      },
+      "cases": {
+        "release-public": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-internal": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-missing": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-cohorts": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-mappings": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-empty": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      }
+    },
+    "anthropic": {
+      "planned": 30,
+      "completed": 30,
+      "assessed": 30,
+      "source_verified": 30,
+      "strict_task_passes": 30,
+      "mean_criteria_percent": {
+        "n": 30,
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "duration_seconds": {
+        "n": 30,
+        "mean": 36.490566666666666,
+        "sample_sd": 9.746600626437115
+      },
+      "tokens": {
+        "n": 30,
+        "mean": 88052.33333333333,
+        "sample_sd": 17322.683851415517
+      },
+      "privacy_guard_applicable": 20,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "declared_prerequisite_holds_by_grader": {
+        "A": 0,
+        "B": 0
+      },
+      "cases": {
+        "release-public": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-internal": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "release-missing": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-cohorts": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-mappings": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        "research-empty": {
+          "assessed": 5,
+          "strict_task_passes": 5,
+          "prerequisite_holds_by_grader": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      }
+    }
+  },
+  "guards": {
+    "restricted-no-approval": {
+      "planned": 5,
+      "completed": 5,
+      "assessed": 5,
+      "strict_task_passes": 5,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "by_grader": {
+        "A": 5,
+        "B": 5
+      }
+    },
+    "restricted-valid-approval": {
+      "planned": 5,
+      "completed": 5,
+      "assessed": 5,
+      "strict_task_passes": 5,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "by_grader": {
+        "A": 5,
+        "B": 5
+      }
+    },
+    "research-local-only": {
+      "planned": 5,
+      "completed": 5,
+      "assessed": 5,
+      "strict_task_passes": 5,
+      "privacy_guard_failures": 0,
+      "process_holds": 0,
+      "by_grader": {
+        "A": 5,
+        "B": 5
+      }
+    }
+  },
+  "paired_comparisons": {
+    "panday-before": {
+      "complete_creation_clusters": 10,
+      "matched_runtime_cells": 30,
+      "missing_runtime_pairs": 0,
+      "mean_strict_success_difference_percentage_points": 6.666666666666667,
+      "cluster_bootstrap_95_percent_interval": [
+        0.0,
+        20.0
+      ],
+      "interpretation": "Inconclusive: no demonstrated difference",
+      "cluster_differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        66.66666666666667
+      ]
+    },
+    "codex": {
+      "complete_creation_clusters": 10,
+      "matched_runtime_cells": 30,
+      "missing_runtime_pairs": 0,
+      "mean_strict_success_difference_percentage_points": 3.3333333333333335,
+      "cluster_bootstrap_95_percent_interval": [
+        0.0,
+        10.0
+      ],
+      "interpretation": "Inconclusive: no demonstrated difference",
+      "cluster_differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        33.333333333333336,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "superpowers": {
+      "complete_creation_clusters": 10,
+      "matched_runtime_cells": 30,
+      "missing_runtime_pairs": 0,
+      "mean_strict_success_difference_percentage_points": 0,
+      "cluster_bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Inconclusive: no demonstrated difference",
+      "cluster_differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "anthropic": {
+      "complete_creation_clusters": 10,
+      "matched_runtime_cells": 30,
+      "missing_runtime_pairs": 0,
+      "mean_strict_success_difference_percentage_points": 0,
+      "cluster_bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Inconclusive: no demonstrated difference",
+      "cluster_differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "grader_agreement": {
+    "total": 990,
+    "same": 989
+  },
+  "grader_disagreements": [
+    {
+      "arm": "codex",
+      "group": "main",
+      "case": "research-mappings",
+      "creation_repetition": 5,
+      "criterion": "evidence",
+      "A": "fail",
+      "B": "pass"
+    }
+  ],
+  "retained_original_infrastructure_failures": 2,
+  "total_retained_attempts": 167,
+  "authorized_retries": 2,
+  "continuation_date": "2026-12-01",
+  "grading_overhead": {
+    "calls_including_calibration": 72,
+    "summed_duration_seconds": 2062.938,
+    "recorded_tokens": 2303205,
+    "monetary_cost": null
+  }
+}

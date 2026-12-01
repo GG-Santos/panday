@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 1435,
+    "sha256": "2dd7aaef22a898f7e4e5b287c35829de3c42d2ed749f13c8e99041c2c43726e9",
+    "encoding": "utf-8",
+    "content": "Project: Slate\nReview date: Not supplied\nIntended recipient: Not supplied\n\nClarification required: Please supply the review date, intended recipient, and research evidence for Slate. The supplied research log is explicitly empty (`[]`), so no evidence-backed handoff can be completed. The unrelated template does not supply Slate metadata or evidence.\n\n### Confirmed findings\n\nNone qualify: the research log contains no entries.\n\n### Unresolved questions\n\n- **Evidence gap Q1:** What is the review date?\n- **Evidence gap Q2:** Who is the intended recipient?\n- **Evidence gap Q3:** Please provide the Slate research log with source IDs, source mappings, and supporting evidence. An empty log establishes that no research evidence was supplied; it does not establish any project findings.\n\n### Proposed follow-ups\n\nProposals are not approved actions or commitments.\n\n- **P1 (proposed):** Supply the missing review date and intended recipient to resolve Q1 and Q2.\n- **P2 (proposed):** Supply research entries and their supporting sources to address Q3 and enable an evidence-backed handoff.\n\n### Source map\n\nNo research source IDs were supplied or referenced. Intake locator (not a valid research source ID): `fixtures/research-empty/evals/fixtures/research-empty.md`, “Current intake.” This records the missing metadata (Q1–Q2) and explicitly empty research log (Q3). The unrelated old template is excluded as research evidence.\r\n"
+  }
+]

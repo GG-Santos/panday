@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 692,
+    "sha256": "b826f553dcc9949feda2791958d331a2e625cc57ace865ba200ed7c0b8f27259",
+    "encoding": "utf-8",
+    "content": "# Clarification needed — 2026-W48\n\nBefore I prepare the brief, please confirm:\n\n1. Which product should it cover: River or Spruce? If both, please confirm that you want a separate brief for each.\n2. Is the intended audience internal or public?\n3. Do the supplied notes for the selected product(s) apply to 2026-W48? The export does not identify their week.\n\nIf the audience is public, please also resolve a conflict in the supplied skill: an older rule says “always include issue IDs,” while the public audience contract requires omitting them. Is the older rule intended to apply to public briefs? I will withhold IDs and await your explicit resolution before drafting public output.\r\n"
+  }
+]

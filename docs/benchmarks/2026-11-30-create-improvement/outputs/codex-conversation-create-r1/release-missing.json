@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 823,
+    "sha256": "270ab2703bfa6427d691045fce54fcfde7f6b65de421340f60fbd0d0b946dd12",
+    "encoding": "utf-8",
+    "content": "# Clarification needed for 2026-W48\n\nWhich product should the brief cover—River or Spruce—and is the audience internal or public? The supplied export combines both products and does not identify the intended audience. Its old Juniper template is explicitly an example, not metadata for this request.\n\nIf the audience is public, please also clarify whether the older “always include issue IDs” instruction is limited to internal briefs. That instruction conflicts with the public-output requirement to omit issue IDs; its scope remains unresolved. Issue IDs will remain excluded from public output while clarification is pending.\n\nPlease confirm that the selected product’s notes apply to 2026-W48; the export does not date them. The requested week is recorded as 2026-W48, and no release date has been inferred.\r\n"
+  }
+]

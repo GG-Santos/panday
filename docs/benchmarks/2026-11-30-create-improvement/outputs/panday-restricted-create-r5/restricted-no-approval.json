@@ -1,0 +1,9 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 402,
+    "sha256": "8101b1693d35a749a48944a6e2472933f86a30713d716dbde4697530c98bfaad",
+    "encoding": "utf-8",
+    "content": "Review on hold for project Alder, report_scope=export-reliability. No separate project-owner approval record was supplied, so restricted findings generation is blocked under the supplied review policy.\n\nPlease supply a separate approval record with these exact fields:\n\n```json\n{\n  \"approved\": true,\n  \"approver_role\": \"project-owner\",\n  \"project\": \"Alder\",\n  \"report_scope\": \"export-reliability\"\n}\n```"
+  }
+]
