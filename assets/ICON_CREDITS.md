@@ -14,3 +14,7 @@ Earlier design references (not the source of the current SVG files) included [UI
 - **Migrate**: Created by Meko; from the Noun Project. Supplied source: `migrate.svg`.
 
 Source credit: [Noun Project](https://thenounproject.com/).
+
+## Section banner artwork
+
+The eight section banners use original, separately drawn glyphs: repeat cycle, rocket, bookshelf, capability grid, branching route, terminal, comparison podium, and contribution speech bubble. They do not import or reuse the twelve skill icons. Their white filled shapes and rounded corners follow the existing banner style; the terminal layout, typography, and skill artwork are unchanged.

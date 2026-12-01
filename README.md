@@ -28,7 +28,7 @@ Panday brings those jobs together in **12 focused skills** for AI assistants tha
 
 <a id="good-work-deserves-a-repeatable-process"></a>
 
-<img src="assets/panday-section-purpose-banner-0804caff7b.svg" alt="Good work deserves a repeatable process" width="100%" />
+<img src="assets/panday-section-purpose-banner-b48bebce3c.svg" alt="Good work deserves a repeatable process" width="100%" />
 
 You get the report, review, or summary just right—then find yourself explaining the same steps next week. A skill captures that method as reusable instructions, together with the templates, references, or tools needed to follow it.
 
@@ -46,7 +46,7 @@ Use Panday for weekly reports, meeting notes, research summaries, document revie
 
 <a id="get-started"></a>
 
-<img src="assets/panday-section-getting-started-banner-62538acdbd.svg" alt="Get started" width="100%" />
+<img src="assets/panday-section-getting-started-banner-ecc4e98e5e.svg" alt="Get started" width="100%" />
 
 **Install the Panday skills into your assistant first.** The optional Panday command-line helper is a separate setup for local checks and reports. Once the skills are available, `panday-install` helps you install other selected skills.
 
@@ -119,7 +119,7 @@ Review the result and try it on another representative input. If you already hav
 
 <a id="explore-the-toolkit"></a>
 
-<img src="assets/panday-section-skill-library-banner-13c0f61c3e.svg" alt="Explore the toolkit" width="100%" />
+<img src="assets/panday-section-skill-library-banner-e011e4e946.svg" alt="Explore the toolkit" width="100%" />
 
 Choose by what you want to accomplish. Each entry links to a detailed section with an example request, expected result, workflow, and worked example. Use the installed skill by name; the examples below use Codex-style activation.
 
@@ -174,7 +174,7 @@ Install a chosen package, consolidate related methods, connect independent tools
 
 <a id="meet-the-12-skills"></a>
 
-<img src="assets/panday-section-meet-the-skills-banner-5ae434385f.svg" alt="Meet the 12 skills" width="100%" />
+<img src="assets/panday-section-meet-the-skills-banner-4e5c2cac99.svg" alt="Meet the 12 skills" width="100%" />
 
 Use any skill independently. The examples describe the kind of result to request; they are illustrative rather than measured performance claims. Your assistant's tools and permissions determine which parts of a task it can complete.
 
@@ -668,7 +668,7 @@ Packaging compatibility is different from identical behavior. The destination as
 
 <a id="everyday-workflows"></a>
 
-<img src="assets/panday-section-workflows-banner-dcc60d84d2.svg" alt="Everyday workflows" width="100%" />
+<img src="assets/panday-section-workflows-banner-5d68140b6e.svg" alt="Everyday workflows" width="100%" />
 
 ### Turn a recurring report into a repeatable routine
 
@@ -688,7 +688,7 @@ These are examples, not a mandatory sequence. Each skill can be used independent
 
 <a id="optional-command-line-setup"></a>
 
-<img src="assets/panday-section-cli-banner-0f9e876dbe.svg" alt="Optional command-line setup" width="100%" />
+<img src="assets/panday-section-cli-banner-ae09ff477a.svg" alt="Optional command-line setup" width="100%" />
 
 The helper provides repeatable local checks and reports. It requires [uv](https://docs.astral.sh/uv/getting-started/installation/) and a compatible Python environment; the CLI supports Python 3.11 or newer. The Windows installer uses PowerShell. The macOS/Linux installer also needs `unzip` and either `curl` or `wget`.
 
@@ -744,7 +744,7 @@ See the [CLI reference](cli/README.md) for commands, configuration, private-sour
 
 <a id="benchmarks-and-comparisons"></a>
 
-<img src="assets/panday-section-benchmarks-banner-09ee49e399.svg" alt="Benchmarks and comparisons" width="100%" />
+<img src="assets/panday-section-benchmarks-banner-79f6f67827.svg" alt="Benchmarks and comparisons" width="100%" />
 
 ### Panday Create improvement · November 30–December 2, 2026
 
@@ -809,7 +809,7 @@ The [previous behavioral study](docs/benchmarks/2026-11-29-behavior/README.md), 
 
 <a id="help-shape-panday"></a>
 
-<img src="assets/panday-section-contribute-banner-05f7e56808.svg" alt="Help shape Panday" width="100%" />
+<img src="assets/panday-section-contribute-banner-8bc0f11488.svg" alt="Help shape Panday" width="100%" />
 
 Found a confusing instruction, a broken installation step, or a task a skill handles poorly? [Open an issue](https://github.com/GG-Santos/panday/issues) with the skill name, what you expected, what happened, and a small example with private information removed.
 
